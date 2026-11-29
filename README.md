@@ -12,101 +12,89 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-11-28
-*Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-11-29
+*Fetched and summarized 22 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Fully Synthetic Extracellular Vesicle-like Lipid Nanoparticles Recapitulate the Tumor Accumulation of Native Vesicles in NRAS-Mutant Melanoma.](https://pubmed.ncbi.nlm.nih.gov/43102964/)** (PMID: 43102964)
+*   **[New drug delivery systems in periodontal regenerative medicine.](https://pubmed.ncbi.nlm.nih.gov/43106211/)** (PMID: 43106211)
+    *   **简明总结（约5句）**
+    *   牙周炎是常见慢性炎症性疾病和全球牙丧失的主要原因，常规非手术和手术治疗虽能控制感染、延缓进展，但牙周组织可预测再生仍是临床难题。本文综述了用于促进牙周再生的局部药物递送（LDD）平台，旨在克服牙周袋的解剖和生物学屏障。作者系统分析了骨移植载体、聚合物支架、水凝胶、纳米颗粒、微针贴片和生物黏附基质等生物材料LDD系统，并从组成、释放动力学、生物活性保持、宿主反应调控及可制造
+
+*   **[Performance and evaluation of the CL-2600i immunochemistry analyzer.](https://pubmed.ncbi.nlm.nih.gov/43106197/)** (PMID: 43106197)
     *   
 
-*   **[Cardiomyocyte-derived signalling molecules, 'concerting the orchestra?'.](https://pubmed.ncbi.nlm.nih.gov/43102963/)** (PMID: 43102963)
-    *   **简明总结（4–6句）**
-    *   该综述指出，心脏的动态调控不仅依赖外在心脏神经与内分泌信号，也越来越被认为涉及心肌细胞自身作为信号分子来源。近期证据支持特定“信号心肌细胞”亚群可产生儿茶酚胺和乙酰胆碱等主要自主神经信号分子，从而参与心内及心
-
-*   **[Online Acceptance and Commitment Therapy With Contingency Management for Women With Methamphetamine Use Disorder: Mixed Methods Feasibility Study.](https://pubmed.ncbi.nlm.nih.gov/43102957/)** (PMID: 43102957)
+*   **[Antineoplastic drug exposure across B-cell precursor acute lymphoblastic leukaemia initiation and relapse.](https://pubmed.ncbi.nlm.nih.gov/43106179/)** (PMID: 43106179)
     *   
 
-*   **[Chemical speciation disparity underlies apparent preferential bioaccumulation of anthropogenic radioiodine in marine ecosystems.](https://pubmed.ncbi.nlm.nih.gov/43102955/)** (PMID: 43102955)
-    *   **简明总结（4–6句）**
-    *   该研究关注海洋生物对碘及放射性碘的富集
-
-*   **[Small-molecule targeting of CMTM6 induces dual degradation of PD-L1 and SLC1A5 to enhance cancer immunotherapy.](https://pubmed.ncbi.nlm.nih.gov/43102954/)** (PMID: 43102954)
-    *   
-
-*   **[A spatial peroxisomal switch of AGPS drives ether lipid-induced ferroptosis in vascular calcification.](https://pubmed.ncbi.nlm.nih.gov/43102948/)** (PMID: 43102948)
+*   **[AKBA phytosomes: a novel lipid-based nanoformulation for anti-tubercular drug-induced hepatotoxicity.](https://pubmed.ncbi.nlm.nih.gov/43106171/)** (PMID: 43106171)
     *   **简明中文总结（5句）**
-    *   1. 血管钙化是慢性肾脏病（CKD）的致命并发症，但其代谢驱动机制尚不明确。
-    *   2. 研究发现，脂质合成酶AGPS异常增强地向过氧化物酶体转位，是血管钙化的关键驱动因素；该过程由PKCη触发，导致特定脂质积累，进而促进细胞死亡和血管矿物沉积。
-    *   3. 为干预该过程，作者利用生成式人工智能设计了一种定制肽，用于阻断AGPS与PKCη的相互作用。
-    *   4. 该肽通过脂质纳米颗粒系统递送后，在CKD小鼠中成功抑制AGPS过度转位、减少毒性脂质积累，并显著减轻主动脉钙化。
-    *   5. 该研究揭示了血管钙化的重要代谢触发机制，并证明AI辅助设计的纳米肽疗法在血管疾病治疗中具有潜力，与药物科学中靶向蛋白相互作用、亚细胞定位及纳米递
+    *   1. 异烟肼和利福平作为一线抗结核药可引起肝坏死、肝硬化及肝炎等肝毒性，限制其临床应用。
+    *   2. 本研究针对具有抗炎、抗氧化活性但生物利用度差的AKBA，采用薄膜水合法制备AKBA磷脂复合物（phytosomes），并评价其对药物性肝损伤的保护作用。
+    *   3. 制备物经SEM、TEM、粒径、Zeta电位、FTIR及体外溶出等表征，并在雄性Wistar大鼠中设置正常、疾病对照
 
-*   **[Mosquito-inspired gentle vibration enhances oral absorption of macromolecular drugs at the mucoadhesive interface.](https://pubmed.ncbi.nlm.nih.gov/43102944/)** (PMID: 43102944)
-    *   **中文总结（4–6句）**
-    *   该研究针对极性、亲水及大分子药物难以跨肠上皮吸收的问题，受蚊子口器插入时小振幅振动降低组织阻力的启发，提出以局部温和机械振动增强肠道药物吸收的物理策略。离体肠吸收评价显示，机械振动对药物转运的调节具有分子依赖性：可选择性增强强极性和亲水性药物及生物大分子的吸收，同时降低固有渗透性较高药物的组织转运。作者进一步开发了软口服药丸（SOP），整合磁引导、黏膜黏附、局部
-
-*   **[Cardioprotective effects of AMPK activation in H1N1 influenza virus infection.](https://pubmed.ncbi.nlm.nih.gov/43102943/)** (PMID: 43102943)
+*   **[Discrimination, Community Belongingness, and Substance Use Among Sexual and Gender Minority Adults.](https://pubmed.ncbi.nlm.nih.gov/43106168/)** (PMID: 43106168)
     *   
 
-*   **[Melanocortin-responsive arcuate Kiss1 neurons drive BAT thermogenesis through glutamatergic input to the dorsomedial hypothalamus.](https://pubmed.ncbi.nlm.nih.gov/43102938/)** (PMID: 43102938)
+*   **[Pharmacogenetics knowledge, attitudes, and confidence among pharmacy and medicine students in Jordan: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43106164/)** (PMID: 43106164)
     *   
 
-*   **[Drug candidate CT7-1 promotes antitumor immunity by targeting SETMAR to activate cGAS-STING-IFN signaling in breast cancer.](https://pubmed.ncbi.nlm.nih.gov/43102936/)** (PMID: 43102936)
+*   **[Menopause Counseling: Perspectives on Best Practices and a Proposed Menopause Health Counseling Framework for Health Care Practitioners.](https://pubmed.ncbi.nlm.nih.gov/43106158/)** (PMID: 43106158)
+    *   **简明中文总结（5句）**
+    *   1. 该文指出，更年期咨询是中年女性综合照护的重要组成部分，需由医疗保健从业者主动
+
+*   **[A precision acetate-producing probiotic alters brain metabolism, reduces neuroinflammation, and modifies brain gene expression in pre-symptomatic APOE4 mice.](https://pubmed.ncbi.nlm.nih.gov/43106157/)** (PMID: 43106157)
+    *   
+
+*   **[Palliative reoperation with corpus callosotomy and vagus nerve stimulation in drug-resistant epilepsy: A Bayesian meta-analysis of efficacy, safety, and reoperation order.](https://pubmed.ncbi.nlm.nih.gov/43106153/)** (PMID: 43106153)
+    *   
+
+*   **[From Multimodality Imaging to Cardiac Digital Twins for Ventricular Tachycardia Ablation.](https://pubmed.ncbi.nlm.nih.gov/43106141/)** (PMID: 43106141)
+    *   **简明总结（约5句）**
+    *   该综述聚焦瘢痕相关室性心动过速（VT）导管消融中“影像—分割—电解剖标测（EAM）—心脏数字孪生”的工作流程。多模态影像（LGE-CMR、心脏CT、PET、超声）可刻画瘢痕异质性、心室几何及邻近结构，但分割阈值会显著改变瘢痕核心区与边界区估计。影像与EAM整合还存在全局表面对齐不等于局部靶点准确的问题，可能影响消融靶点定位。计算电生理“数字孪生”可模拟激动与折返环路并测试候选消融策略，现有研究支持机制合理性和早期可行性，但验证方法和靶点定义高度异质。综述强调需明确分割、配准和建模不确定性对预测性能的贡献，并建立一致的靶点定义与空间匹配标准，以推动从结构底物定位走向功能靶点
+
+*   **[Acupuncture for chemotherapy-induced peripheral neuropathy in real-world practice: A retrospective cohort study on intervention timing, dosage, and long-term neurophysiological outcomes.](https://pubmed.ncbi.nlm.nih.gov/43106128/)** (PMID: 43106128)
+    *   
+
+*   **[Wearable Electrochemical Microneedle Biosensors for Continuous Metabolic Monitoring in Interstitial Fluid: Challenges in Clinical Translation.](https://pubmed.ncbi.nlm.nih.gov/43106116/)** (PMID: 43106116)
+    *   **简明中文总结（约4–6句）**
+    *   该综述指出，代谢功能障碍相关标志物（葡萄糖、乳酸、酮体）会随进食、运动、应激和昼夜节律快速波动，常规间歇测量可能漏检短期变化，连续监测有望实现更早期发现、更高时间分辨率和个体化管理。间质液（ISF）中的微
+
+*   **[Creatine supplementation patterns and self-reported academic and cognitive perceptions among university students in Saudi Arabia: a cross-sectional comparison of current and former users.](https://pubmed.ncbi.nlm.nih.gov/43106113/)** (PMID: 43106113)
+    *   
+
+*   **[False-positive catamenial epilepsy classification: A simulation study.](https://pubmed.ncbi.nlm.nih.gov/43106108/)** (PMID: 43106108)
+    *   
+
+*   **[Concordance of Medical Consultation Recommendations for Antithrombotic Management Before Dental Surgery With the 2022 SDCEP and 2024 AHA/ACC Guidelines: A Retrospective Comparative Study.](https://pubmed.ncbi.nlm.nih.gov/43106102/)** (PMID: 43106102)
+    *   
+
+*   **[Targeted Therapy for Ameloblastoma: A Scoping Review of Clinical Outcomes and Molecular Correlates.](https://pubmed.ncbi.nlm.nih.gov/43106100/)** (PMID: 43106100)
+    *   **简明总结（5句）**
+    *   该范围综述纳入16项研究、29例经病理确诊的成釉细胞瘤患者，发现BRAF V600E突变占82.8%，主要见于下颌原发瘤，而SMO/FGFR2改变仅见于上颌瘤。常用方案为达拉非尼联合曲美替尼，26例可评估患者中96.2%出现可测量的影像学缓解。术前治疗的11例中10例（91%）由计划节段性切除转为摘除术，复发率11.5%，3–4级毒性仅6.9%且经减量可逆。然而，治疗后标本仍可见纤维化内残留活
+
+*   **[Multi-omics integration maps the molecular architecture and clinical vulnerabilities of the MGUS-SMM-myeloma continuum.](https://pubmed.ncbi.nlm.nih.gov/43106082/)** (PMID: 43106082)
+    *   
+
+*   **[RNA therapeutics: emerging frontiers in precision medicine.](https://pubmed.ncbi.nlm.nih.gov/43106068/)** (PMID: 43106068)
     *   ## 简明中文总结
-    *   该研究通过药物重定位与结构修饰策略，将抗阿尔茨海默病药物美金刚与和厚朴酚
+    *   该综述系统批判性分析了主要RNA治疗模态，包括siRNA、miRNA、反义寡核苷酸（ASO）、mRNA、RNA适配体及RNA疫苗及其亚型在精准医学中的应用。文章从作用机制、递送策略、脱靶效应、临床应用和转化局限等方面对这些模态进行了比较分析。其重点在于生物标志物指导治疗、分子诊断、患者分层和个体化治疗策略。综述还讨论了免疫原性、生产制造和监管框架等关键挑战。总体而言，这些进展凸显了RNA治疗在遗传性、代谢性和肿瘤疾病个体化治疗中的潜力，对药物科学中递送、安全性和转化开发具有重要相关性。
+    *   
+    *   ## 创新性总结
+    *   - 对多种RNA治疗模态及其亚型进行系统性比较，而非聚焦单一技术。
+    *   - 将作用机制、递送、脱靶效应
 
-*   **[Structural basis for Ca2+-dependent and RyR2-selective modulation by Ryanozole.](https://pubmed.ncbi.nlm.nih.gov/43102934/)** (PMID: 43102934)
+*   **[TAK-341 in Multiple System Atrophy: A Randomized, Double-Blind, Placebo-Controlled, Phase 2 Study.](https://pubmed.ncbi.nlm.nih.gov/43106059/)** (PMID: 43106059)
     *   
 
-*   **[Nanos remodels Drosophila germ granules into multiphase condensates for germ cell specification.](https://pubmed.ncbi.nlm.nih.gov/43102932/)** (PMID: 43102932)
+*   **[A preclinical pilot study exploring E1R and fenfluramine as early interventions following an epileptogenic insult.](https://pubmed.ncbi.nlm.nih.gov/43106051/)** (PMID: 43106051)
     *   
 
-*   **[Whole-plant visualization of endogenous RNA with an RNA-sensing fluorescence reporter toward single-molecule imaging.](https://pubmed.ncbi.nlm.nih.gov/43102931/)** (PMID: 43102931)
-    *   
+*   **[Endogenous oleoylethanolamide and bilirubin co-delivered nanoparticles synergistically reprogram macrophage polarization for rheumatoid arthritis therapy.](https://pubmed.ncbi.nlm.nih.gov/43106034/)** (PMID: 43106034)
+    *   **简明总结（4–6句）**
+    *   该研究针对类风湿关节炎（RA）中滑膜炎症、氧化应激与M1型巨噬细胞活化形成的恶性循环，开发了叶酸偶联、ROS响应型纳米载体FA-BONPs，共载内源性抗炎分子油酰乙醇胺（OEA）和抗氧化分子胆红素（BR）。FA-BONPs可经叶酸受体识别在炎症关节优先蓄积，并在高ROS微环境中触发药物释放，从而改善OEA和BR溶解性差、生物利用度低的问题。体外结果显示，FA-BONPs能清除LPS活化巨噬细胞内的ROS、维持线粒体膜电位，并促进
 
-*   **[Designing tunable, low-toxicity zwitterionic solvents to overcome DMSO limitations in in vivo applications.](https://pubmed.ncbi.nlm.nih.gov/43102930/)** (PMID: 43102930)
-    *   
-
-*   **[Community and metabolic cues gate arsenate uptake via a promiscuous glycerol-3-phosphate transporter.](https://pubmed.ncbi.nlm.nih.gov/43102927/)** (PMID: 43102927)
-    *   
-
-*   **[Hyperactive alternative RNA splicing facilitates immune escape in small cell lung cancer.](https://pubmed.ncbi.nlm.nih.gov/43102925/)** (PMID: 43102925)
-    *   
-
-*   **[SAP30BP links aberrant splicing and metabolic reprogramming to drive T cell leukemogenesis.](https://pubmed.ncbi.nlm.nih.gov/43102920/)** (PMID: 43102920)
+*   **[Tough Wet-Adhesive Silk Fibroin Hydrogel Enabled by α-Lipoic Acid Self-Polymerization for Endogenous Therapeutic Repair of Oral Ulcers.](https://pubmed.ncbi.nlm.nih.gov/43104816/)** (PMID: 43104816)
     *   **简明中文总结：**
-    *   该研究聚焦T细胞急性淋巴细胞白血病（T-ALL）中异常剪接的机制与治疗潜力。研究发现，T细胞恶性肿瘤在各癌种中表现出最普遍且高度异质的剪接改变，导致剪接变体大量过度产生。SAP30BP在T-ALL中常过表达，可促进肿瘤发生；其与U2复合物协同，通过抑制内含子保留生成有利的DDX39B剪接变体。SAP30BP还连接剪接失调与代谢重编程，增强糖酵解并削弱线粒体氧化代谢。小分子靶向剪接和代谢过程可抑制侵袭性T细胞恶性肿瘤，并提高化疗敏感性，提示剪接-代谢轴是潜在治疗靶点。
-
-*   **[Chromatin association promotes UBR5-mediated degradation of Rb.](https://pubmed.ncbi.nlm.nih.gov/43102916/)** (PMID: 43102916)
-    *   
-
-*   **[Interpretable Continuous Glucose Monitoring Patterns of Type 1 and Type 2 Diabetes Across Cohorts and Sensors: Development and External Validation Study.](https://pubmed.ncbi.nlm.nih.gov/43102906/)** (PMID: 43102906)
-    *   
-
-*   **[Omega-3 polyunsaturated fatty acids in brain aging and dementia: an update on the evidence from recent observational studies and clinical trials.](https://pubmed.ncbi.nlm.nih.gov/43102892/)** (PMID: 43102892)
-    *   **简明中文总结（约4-6句）**
-    *   该综述更新了2024—2026年间关于omega-3多不饱和脂肪酸（PUFAs）在脑衰老和痴呆中潜在保护作用的观察性研究和临床试验证据。近期前瞻性队列研究支持：较高血液DHA及其他omega-3 PUFA水平与较慢认知下降和较低痴呆风险相关。低omega-3状态是全球性问题，且被视为低成本、可改变
-
-*   **[Co-Delivery of Doxorubicin and Curcumin by a Graphene Oxide-β-Cyclodextrin-Based Drug Delivery System: In Vitro Anticancer Activity and In Vivo Pharmacokinetic, Biodistribution, and Toxicity Evaluation.](https://pubmed.ncbi.nlm.nih.gov/43102886/)** (PMID: 43102886)
-    *   
-
-*   **[Cell-type identity, topography, and connectivity distinguish μ-opioid receptor neurons in prefrontal and somatosensory cortex.](https://pubmed.ncbi.nlm.nih.gov/43102875/)** (PMID: 43102875)
-    *   **简明总结（4–6句）**
-    *   该研究聚焦μ阿片受体（MOR，由*Oprm1*编码）在疼痛感知和动机行为关键脑区——大脑皮层中的表达细胞身份。作者结合交叉遗传学、单细胞RNA测序、病毒示踪和电生理，系统表征了小鼠皮层*Oprm1*表达神经元。结果显示，*Oprm1*主要表达于深层抑制性神经元和锥体神经元亚型，这些细胞投射至不同丘脑核及皮层内第1层。*Oprm1*+神经元集中在外侧皮层（如躯体感觉皮层），而非内侧前额叶皮层，挑战了此前关于MOR局部来源的假设。研究提示内侧前额叶的MOR丰度可能主要来自丘脑输入而非局部神经元。该工作界定了阿片敏感的皮层回路，为研究其在阿片镇痛与成瘾中的作用提供了框架。
-    *   
-    *   **创新性总结**
-    *   - 系统绘制了小鼠皮层*
-
-*   **[CRYAB drives ER-mitochondria crosstalk to escape therapy-induced senescence in lung cancer brain metastases.](https://pubmed.ncbi.nlm.nih.gov/43102874/)** (PMID: 43102874)
-    *   **简明总结（4–6句）**
-    *   1. 该研究关注EGFR突变肺癌脑转移中EGFR-TKI疗效有限、易出现治疗耐受的问题，发现颅内微环境可促使肿瘤细胞进入一种代谢活跃的衰老“持留”状态，并在初始治疗后恢复增殖。
-    *   2. 机制上，CRYAB通过结合VDAC2增强内质网—线粒体接触和线粒体钙内流，并促进DRP1依赖的线粒体分裂，从而维持该衰老持留状态。
-
-*   **[FARS: Frequency-Aware Radial Subgraph Learning for Drug Repositioning.](https://pubmed.ncbi.nlm.nih.gov/43102857/)** (PMID: 43102857)
-    *   **简明总结：**
-    *   该研究针对药物重定位中图学习方法对子图频率成分刻画不足、未充分利用目标药物-疾病对周围径向层级结构的问题，提出频率感知径向子图学习框架FARS。FARS为每个候选药物-疾病对构建包围子图，并用频率门控图注意力联合建模低频平滑模式和高频差异线索，以兼顾局部一致性与结构异质性。模型还引入语义注意力自适应重校准多层表示，并按跳距和双侧角色身份将节点组织为径向壳，利用径向状态空间模块建模跨壳层级依赖。在三个基准数据集上，FARS的AUROC和AUPR优于代表性基线，案例研究支持其在发现潜在药物-疾病关联方面的实际价值。总体而言，该工作提升了计算药物重定位的关联预测
-
-*   **[Diastereoselective Reduction of Chiral γ-Sulfinyl Furyl Ketones: Lanthanoid-Controlled Stereodivergent Synthesis of Furfuryl Alcohols.](https://pubmed.ncbi.nlm.nih.gov/43102833/)** (PMID: 43102833)
-    *   
+    *   针对现有口腔溃疡生物材料主要依赖外源药物递送、黏附不足、口腔滞留短、疗效有限及药物毒性风险等问题，作者在温和条件下设计了一种低α-硫辛酸（LA）负载的丝素蛋白（SF）/LA复合水凝胶（SFLA）。SF与原位自聚合的聚α-硫辛酸通过分子间氢键协同作用稳定聚合物网络，并诱导SF向β-折叠主导构象转变，从而显著增强水凝胶的结构完整性和力学性能。优化后的SFLA水凝胶集湿组织黏附、内在抗菌、活性氧清除和靶向炎症调节于一体。大鼠口腔
 
 
 <!-- DAILY_PAPERS_END -->
