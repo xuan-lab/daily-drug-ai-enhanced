@@ -12,79 +12,99 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-04
-*Fetched and summarized 20 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-05
+*Fetched and summarized 24 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Echinocandin-Resistant and Panresistant Candida auris Infections, United States, 2023-2024.](https://pubmed.ncbi.nlm.nih.gov/43132745/)** (PMID: 43132745)
+*   **[Health Information Seeking Among Romanian Adults Aged 20 to 65 Years: Dual-Mode, Quota-Based Cross-Sectional Survey Study.](https://pubmed.ncbi.nlm.nih.gov/43138613/)** (PMID: 43138613)
     *   
 
-*   **[Clozapine management in a patient with concurrent schizoaffective disorder, bipolar type and Brugada pattern, type 1.](https://pubmed.ncbi.nlm.nih.gov/43132744/)** (PMID: 43132744)
+*   **[The ADEPT (A Digitally Enabled Pharmacist) Service to Detect Medicine-Related Harms in Residential Aged Care: Pre-Post Feasibility Study.](https://pubmed.ncbi.nlm.nih.gov/43138612/)** (PMID: 43138612)
     *   
 
-*   **[Gravity-responsive metabolism improves space biomanufacturing in Saccharomyces cerevisiae.](https://pubmed.ncbi.nlm.nih.gov/43132722/)** (PMID: 43132722)
+*   **[Bone marrow mesenchymal stem cell-derived exosomes coated with siTRAF6 alleviate pyroptosis and intervertebral disc degeneration in rats.](https://pubmed.ncbi.nlm.nih.gov/43138576/)** (PMID: 43138576)
     *   
 
-*   **[Candidate Drivers of Treatment Decision-making in Metastatic Prostate Cancer: A Systematic Review.](https://pubmed.ncbi.nlm.nih.gov/43132687/)** (PMID: 43132687)
+*   **[Digital Clock Drawing, Subjective Cognitive Decline, and Risk for Mild Cognitive Impairment and All-Cause and Alzheimer Disease Dementia.](https://pubmed.ncbi.nlm.nih.gov/43138536/)** (PMID: 43138536)
     *   
 
-*   **[Effects of glucagon-like peptide-1 receptor agonists in adults with steatotic liver disease and overweight/obesity: A retrospective cohort study.](https://pubmed.ncbi.nlm.nih.gov/43132666/)** (PMID: 43132666)
+*   **[Supporting Shared Decision Making in DPYD Pharmacogenomic Testing: An Electronic Health Record Alert Implementation Study.](https://pubmed.ncbi.nlm.nih.gov/43138532/)** (PMID: 43138532)
+    *   
+
+*   **[Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing.](https://pubmed.ncbi.nlm.nih.gov/43138519/)** (PMID: 43138519)
+    *   **简明总结（约5句）**
+    *   该系统综述评估了激素受体阳性早期乳腺癌术后内分泌治疗（ET）与放疗（RT）同步或序贯使用的安全性及最佳顺序。历史研究曾提示他莫昔芬与放疗同步可能增加影像学或亚临床乳腺及肺纤维化改变，但当代研究显示临床相关放疗不良事件发生率低，且延迟他莫昔芬并未减少有临床意义的不良事件。现有前瞻性和回顾性数据一致表明，芳香化酶抑制剂（AIs）与放疗同步不增加急性或晚期放疗相关不良事件，也不影响放疗实施。比较研究未发现同步与序贯ET在局部控制、无病生存或总生存方面存在一致差异；SERD证据有限，但未发现放疗特异性安全信号。总体而言，现有证据不支持仅为减少放疗相关不良事件而常规推迟ET，多数接受现代乳腺癌放疗的患者可默认同步使用他莫昔芬或AIs，具体顺序应依据复发风险、治疗优先级、内分泌症状
+
+*   **[Network pharmacology-based prediction and in vitro evaluation of the anti-inflammatory activity of chamazulene from Artemisia selengensis Turcz. ex Besser essential oil.](https://pubmed.ncbi.nlm.nih.gov/43138509/)** (PMID: 43138509)
+    *   
+
+*   **[Synergistic Antibacterial Activity of Iron Ions and Cysteine against Gram-Positive and Drug-Resistant Pathogens.](https://pubmed.ncbi.nlm.nih.gov/43138459/)** (PMID: 43138459)
+    *   ### 简明中文总结
+    *   该研究针对以MRSA为代表的耐药菌问题，构建了一个由三价铁离子（Fe³⁺）和半胱氨酸组成的简单氧化还原驱动抗菌系统。两者联用后，最低抑菌浓度较单用任一成分降低约16–32倍。半胱氨酸通过介导Fe³⁺/Fe²⁺氧化还原循环并生成胱氨酸，持续经Fenton和Haber–Weiss反应产生ROS，从而选择性抑制革兰阳性
+
+*   **[SpiroSperm: Magnetically Controlled Autofluorescent Flexible Algae-Based Sperm Microrobots and Their In Vitro Multienvironmental Adaptability.](https://pubmed.ncbi.nlm.nih.gov/43138457/)** (PMID: 43138457)
     *   **简明中文总结（约5句）**
-    *   该回顾性队列基于TriNetX电子健康记录，纳入442
+    *   该研究受精子形态与生物功能启发，利用天然藻类作为生物模板，简便构建了仿精子柔性微机器人“Spi
 
-*   **[High-Precision In Situ Multimodal Laser Sensing System for Urine Analysis.](https://pubmed.ncbi.nlm.nih.gov/43132621/)** (PMID: 43132621)
+*   **[The relationship between serum citrulline as a marker of intestinal mucositis and beta-D-glucan in AML patients without documented IFD undergoing remission induction chemotherapy and fluconazole prophylaxis: a secondary analysis of a randomized trial.](https://pubmed.ncbi.nlm.nih.gov/43138419/)** (PMID: 43138419)
     *   
 
-*   **[Mind and Metabolism: Interpreting the Evidence About Glucose-Lowering Medications and Delirium-A Narrative Review.](https://pubmed.ncbi.nlm.nih.gov/43132596/)** (PMID: 43132596)
-    *   **中文总结（约5句）**
-    *   该叙述性综述聚焦谵妄这一常见且严重的老年综合征
-
-*   **[Safety, Pharmacokinetics and Pharmacodynamics of HDM1005 in Adults With Overweight or Obesity: A Randomised, Double-Blind, Placebo-Controlled Phase 1b Dose-Finding Study.](https://pubmed.ncbi.nlm.nih.gov/43132595/)** (PMID: 43132595)
+*   **[Postmarketing safety evaluation of avacopan using FAERS and JADER databases.](https://pubmed.ncbi.nlm.nih.gov/43138408/)** (PMID: 43138408)
     *   
 
-*   **[Tumor and Organ-at-Risk Dosimetry in 90Y-FAPI-46 Radiopharmaceutical Therapy: A Single-Center Retrospective Study of Advanced Treatment-Refractory Solid Tumors.](https://pubmed.ncbi.nlm.nih.gov/43132522/)** (PMID: 43132522)
+*   **[Single-cell and bulk transcriptomics reveal immune-telomere biomarkers in colorectal cancer.](https://pubmed.ncbi.nlm.nih.gov/43138407/)** (PMID: 43138407)
+    *   ### 简明中文总结
+    *   该研究针对结直肠癌（CRC）的长端粒亚组，整合公共转录组数据识别端粒相关免疫生物标志物，并构建预后风险模型。最终筛选出 CCNA2、CHEK1、BRCA1、SNAI1、TERT、PLCB4、PLCG2 七个标志物，风险模型可将患者分为高/低风险组，高风险组预后较差。功能分析显示两组与丙酸代谢通路及多种免疫细胞差异相关，且168种药物的IC50存在显著差异，尤其乙胺嘧啶。单细胞分析提示T细胞为关键细胞，差异表达PLCG2、CCNA2和CHEK1；RT-qPCR验证了七个标志物的表达模式与生信预测一致。总体而言，该研究为CRC的端粒/免疫相关风险分层、靶向治疗及药敏预测提供了候选基础。
+    *   
+    *   ### 创新性总结
+    *   - 将“长端粒”特征与免疫相关基因结合，
+
+*   **[Outcomes of recurrent ischemic stroke in patients on oral anticoagulants: A single-center retrospective cohort study in Vietnam.](https://pubmed.ncbi.nlm.nih.gov/43138392/)** (PMID: 43138392)
     *   
 
-*   **[18F-FDG PET in the Era of Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists and Related Agents: A Consensus Statement of the SNMMI/EANM/ACNM.](https://pubmed.ncbi.nlm.nih.gov/43132521/)** (PMID: 43132521)
-    *   **摘要总结（约4–6句）**
-    *   1. 该共识声明指出，GLP-1受体激动剂、GIP/GLP-1双受体激动剂以及胰岛素/GLP-1受体激动剂固定比例组合的使用日益增多，可能对18F-FDG PET显像产生重要影响。
-    *   2. 这些药物可影响葡萄糖代谢、胰岛素分泌、胃排空和体成分，并可能改变组织特异性18F-FDG生物分布及定量影像指标。
-    *   3. 因此，影像上可能出现非典型表现，如弥漫性骨骼肌或心肌摄取/滞留，以及胃内容物滞留。
-    *   4. 但目前临床证据仍有限，上述效应的大小、发生频率和临床相关性尚未完全明确。
-    *   5. 共识建议在扫描前系统筛查患者是否使用GLP-1 RA、GIP/GLP-1 RA及胰岛素/GLP-1 RA组合，并对可能相关的
+*   **[AI-assisted classification of colorectal lesions in colonoscopy using attention enhanced CNN.](https://pubmed.ncbi.nlm.nih.gov/43138388/)** (PMID: 43138388)
+    *   **简明中文总结（4–6句）**
+    *   该研究评估
 
-*   **[HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design.](https://pubmed.ncbi.nlm.nih.gov/43132515/)** (PMID: 43132515)
-    *   **简明总结（5句）**
-    *   该研究探索利用从头蛋白质设计（de novo protein design）快速生成小型蛋白结合剂，并验证其作为HER2靶向放射性药物的体内可行性。研究者设计并筛选出靶向HER2的50–75个氨基酸小结合剂，其中V4n0为6.4 kDa蛋白，具纳摩尔级亲和力、高热稳定性和高效重组表达。V4n0经NOTA偶联并^64Cu标记后，在HER2阳性细胞中显示特异性结合，并在小鼠异种移植模型中快速蓄
+*   **[Large Language Models in Drug-Related Substance Use Disorder Research and Care: Scoping Review.](https://pubmed.ncbi.nlm.nih.gov/43138386/)** (PMID: 43138386)
+    *   **简明中文总结（约4–6句）**
+    *   该范围综述依据PRISMA-ScR系统梳理了LLM在药物相关物质使用障碍（SUD）研究与照
 
-*   **[Dosimetry-Guided Optimization of [177Lu]Lu-DOTATATE Therapy Using a Virtual Trial Framework.](https://pubmed.ncbi.nlm.nih.gov/43132514/)** (PMID: 43132514)
+*   **[HIV viral non-suppression and drug resistance among persons who inject drugs on dolutegravir antiretroviral therapy in Kenya.](https://pubmed.ncbi.nlm.nih.gov/43138385/)** (PMID: 43138385)
+    *   **简明中文总结（4–6句）**
+    *   该研究在肯尼亚随访了250名已从依非韦伦（EFV）方案转为替诺福韦+拉米夫定+多替拉韦（TLD）≥6个月的注射吸毒HIV感染者（PWID），每6个月检测病毒载量并持续2年。完成全部5次随访的194人中，
+
+*   **[Reducing the economic burden of tuberculosis on households in Viet Nam: Evidence from two national household cost surveys.](https://pubmed.ncbi.nlm.nih.gov/43138372/)** (PMID: 43138372)
+    *   ## 简明总结（5句）
     *   
-
-*   **[Reducing Appointment No-Shows in an Occupational Medicine Clinic: A Quality Improvement Project.](https://pubmed.ncbi.nlm.nih.gov/43132496/)** (PMID: 43132496)
+    *   越南2016年和2023年开展了全国结核病家庭费用调查，2023年纳入1375例患者，评估直接医疗、直接非医疗和间接成本。结果显示，2023年药物敏感结核病每例平均总费用为1601美元，耐药结核病为3811美元。灾难性总费用（超过家庭年收入20%）发生率由2016年的63%降至2023年的51%，但仍较普遍，尤其在耐药结核病患者中更高。收入损失仍是最大费用来源，额外食物和营养补充也占较大比例，而针对性社会保护措施的利用率极低。作者认为费用负担下降反映政策变化和经济增长，但为实现“终止结核病战略”目标，仍需推广短程治疗方案并加强社会保护。
     *   
-
-*   **[Discriminative accuracy of prebronchodilator simplified spirometry for identifying mild chronic obstructive pulmonary disease.](https://pubmed.ncbi.nlm.nih.gov/43132438/)** (PMID: 43132438)
-    *   **简明总结（4–6句）**
-    *   本研究基于两项独立诊断研究（小样本ECOPD研究和大型多中心Respiratory Health Cohort研究），评估支气管舒张前简化肺量计与COPD筛查问卷（COPD-SQ）对轻度COPD的筛查/鉴别能力。轻度COPD定义为支气管舒张后FEV1/FVC<0.70且
-
-*   **[Helicobacter pylori management in East Asia and Europe: a comparative review of updated guidelines and future perspectives.](https://pubmed.ncbi.nlm.nih.gov/43132429/)** (PMID: 43132429)
+    *   ## 创新性总结
     *   
+    *   - 采用全国重复横断面调查，直接比较2016与2023年
 
-*   **[Theranostic Radioembolization: Radiation Dosimetry-Guided Treatment Planning and Delivery.](https://pubmed.ncbi.nlm.nih.gov/43132399/)** (PMID: 43132399)
-    *   
-
-*   **[Magnetic nanoparticles as therapeutics: applications in cancer and infectious diseases.](https://pubmed.ncbi.nlm.nih.gov/43132398/)** (PMID: 43132398)
-    *   
-
-*   **[Cost-Effectiveness of Prophylactic Intramuscular Methylergonovine at Planned Cesarean Delivery for Twin Gestations: A Decision-Analytic Model.](https://pubmed.ncbi.nlm.nih.gov/43132391/)** (PMID: 43132391)
-    *   
-
-*   **[The biomarker landscape for measuring treatment effect in tuberculosis clinical trials: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43132382/)** (PMID: 43132382)
+*   **[Serum 25-hydroxyvitamin D and type 2 diabetes in Bangladesh: An analytical cross-sectional study with demographic stratification.](https://pubmed.ncbi.nlm.nih.gov/43138362/)** (PMID: 43138362)
     *   **简明中文总结（5句）**
-    *   1. 该系统综述旨在寻找可用于结核病（TB）治疗监测和疗效优先级
+    *   1. 该研究在孟加拉国人群中开展分析性横断面研究，纳入158人（121例T2DM患者、37名健康志愿者），采用化学发光免疫法测定血清25(OH)D水平。
+    *   2. 结果显示，T2DM
 
-*   **[When Clinical Recommendations Conflict with Drug Labeling: Ethical Considerations in Dermatology.](https://pubmed.ncbi.nlm.nih.gov/43132370/)** (PMID: 43132370)
-    *   **简明中文总结：**
-    *   本文讨论临床推荐与产品标签不一致所引发的伦理困境，例如女性型脱发推荐5
+*   **[Genomic and transcriptomic determinants of ELN2017-induction-response discordance in acute myeloid leukemia.](https://pubmed.ncbi.nlm.nih.gov/43138353/)** (PMID: 43138353)
+    *   
+
+*   **[Conformationally Constrained Psychedelic Phenethylamines.](https://pubmed.ncbi.nlm.nih.gov/43138350/)** (PMID: 43138350)
+    *   
+
+*   **[Health-related quality of life and its determinants among patients with hypertension attending a tertiary facility in Ghana.](https://pubmed.ncbi.nlm.nih.gov/43138342/)** (PMID: 43138342)
+    *   **中文总结（5句）**
+    *   本研究在加纳一家三级医院及糖尿病研究中心对364名成人高血压患者开展横断面调查，评估其健康相关生活质量（HRQoL）及其影响因素。结果显示，22.8%患者自评总体HRQoL较差，四个HRQoL领域中位/均值以心理领域最高、身体健康领域最低。失业、缺乏医疗保险和卒中史与较低心理HRQoL相关，而糖尿病/糖尿病前期与较高的心理和环境领域评分相关。抑郁和躯体
+
+*   **[Enantioselective Total Synthesis of (-)-TAN-67.](https://pubmed.ncbi.nlm.nih.gov/43138341/)** (PMID: 43138341)
+    *   
+
+*   **[Mitochondrial energy metabolism-related transcriptional states are associated with mucosal inflammation and immune features in Ulcerative colitis.](https://pubmed.ncbi.nlm.nih.gov/43138334/)** (PMID: 43138334)
+    *   
+
+*   **[Autoreactive T cell engagers: A precision immunotherapy for antigen-specific elimination of pathogenic T cells in type 1 diabetes.](https://pubmed.ncbi.nlm.nih.gov/43138308/)** (PMID: 43138308)
+    *   
 
 
 <!-- DAILY_PAPERS_END -->
