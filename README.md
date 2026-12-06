@@ -12,99 +12,98 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-05
-*Fetched and summarized 24 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-06
+*Fetched and summarized 23 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Health Information Seeking Among Romanian Adults Aged 20 to 65 Years: Dual-Mode, Quota-Based Cross-Sectional Survey Study.](https://pubmed.ncbi.nlm.nih.gov/43138613/)** (PMID: 43138613)
+*   **[How can online dashboards aid clinicians in reducing inappropriate direct oral anticoagulant dosing to reduce thromboembolic risks?](https://pubmed.ncbi.nlm.nih.gov/43140378/)** (PMID: 43140378)
+    *   **简明总结（5句）**
+    *   1. 抗血栓药物可预防卒中、静脉血栓栓塞和冠状动脉血栓事件，但会升高出血风险，尤其当用药不符合循证处方建议时出血风险显著增加。
+    *   2. 本文讨论一种新兴的“抗血栓管理（antithrombotic stewardship）”方法，利用电子健康记录中的大数据识别可能存在抗血栓处方问题的患者。
+    *   3. 来自美国退伍健康管理系统（VHA）的证据显示，实施门诊人群健康dashboard与监督效率提高、不适当直接口服抗凝药（DOAC）处方减少以及卒中和静脉血栓栓塞并发症发生率降低相关。
+    *   4. 密歇根州多个不同医疗系统也实施了类似工具，并已扩展至急性护理场景。
+    *   5. 人群健康dashboard可通过利用大型医疗数据和赋能药师、护士及高级实践提供
+
+*   **[GDF-15 as a prognostic biomarker and predictor of immunotherapy response in patients with solid tumors.](https://pubmed.ncbi.nlm.nih.gov/43140374/)** (PMID: 43140374)
     *   
 
-*   **[The ADEPT (A Digitally Enabled Pharmacist) Service to Detect Medicine-Related Harms in Residential Aged Care: Pre-Post Feasibility Study.](https://pubmed.ncbi.nlm.nih.gov/43138612/)** (PMID: 43138612)
-    *   
-
-*   **[Bone marrow mesenchymal stem cell-derived exosomes coated with siTRAF6 alleviate pyroptosis and intervertebral disc degeneration in rats.](https://pubmed.ncbi.nlm.nih.gov/43138576/)** (PMID: 43138576)
-    *   
-
-*   **[Digital Clock Drawing, Subjective Cognitive Decline, and Risk for Mild Cognitive Impairment and All-Cause and Alzheimer Disease Dementia.](https://pubmed.ncbi.nlm.nih.gov/43138536/)** (PMID: 43138536)
-    *   
-
-*   **[Supporting Shared Decision Making in DPYD Pharmacogenomic Testing: An Electronic Health Record Alert Implementation Study.](https://pubmed.ncbi.nlm.nih.gov/43138532/)** (PMID: 43138532)
-    *   
-
-*   **[Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing.](https://pubmed.ncbi.nlm.nih.gov/43138519/)** (PMID: 43138519)
+*   **[Formulation development and characterization of nanolipogel-based topical drug delivery of Aegle marmelos leaf extract for wound healing.](https://pubmed.ncbi.nlm.nih.gov/43140353/)** (PMID: 43140353)
     *   **简明总结（约5句）**
-    *   该系统综述评估了激素受体阳性早期乳腺癌术后内分泌治疗（ET）与放疗（RT）同步或序贯使用的安全性及最佳顺序。历史研究曾提示他莫昔芬与放疗同步可能增加影像学或亚临床乳腺及肺纤维化改变，但当代研究显示临床相关放疗不良事件发生率低，且延迟他莫昔芬并未减少有临床意义的不良事件。现有前瞻性和回顾性数据一致表明，芳香化酶抑制剂（AIs）与放疗同步不增加急性或晚期放疗相关不良事件，也不影响放疗实施。比较研究未发现同步与序贯ET在局部控制、无病生存或总生存方面存在一致差异；SERD证据有限，但未发现放疗特异性安全信号。总体而言，现有证据不支持仅为减少放疗相关不良事件而常规推迟ET，多数接受现代乳腺癌放疗的患者可默认同步使用他莫昔芬或AIs，具体顺序应依据复发风险、治疗优先级、内分泌症状
+    *   本研究考察了Aegle marmelos叶水醇提取物（AML）的植物成分、抗菌及促伤口愈合潜力，并采用薄膜水合法制备AML负载纳米脂质体。优化处方L2呈球形，平均粒径143.8 nm、PDI
 
-*   **[Network pharmacology-based prediction and in vitro evaluation of the anti-inflammatory activity of chamazulene from Artemisia selengensis Turcz. ex Besser essential oil.](https://pubmed.ncbi.nlm.nih.gov/43138509/)** (PMID: 43138509)
-    *   
-
-*   **[Synergistic Antibacterial Activity of Iron Ions and Cysteine against Gram-Positive and Drug-Resistant Pathogens.](https://pubmed.ncbi.nlm.nih.gov/43138459/)** (PMID: 43138459)
-    *   ### 简明中文总结
-    *   该研究针对以MRSA为代表的耐药菌问题，构建了一个由三价铁离子（Fe³⁺）和半胱氨酸组成的简单氧化还原驱动抗菌系统。两者联用后，最低抑菌浓度较单用任一成分降低约16–32倍。半胱氨酸通过介导Fe³⁺/Fe²⁺氧化还原循环并生成胱氨酸，持续经Fenton和Haber–Weiss反应产生ROS，从而选择性抑制革兰阳性
-
-*   **[SpiroSperm: Magnetically Controlled Autofluorescent Flexible Algae-Based Sperm Microrobots and Their In Vitro Multienvironmental Adaptability.](https://pubmed.ncbi.nlm.nih.gov/43138457/)** (PMID: 43138457)
-    *   **简明中文总结（约5句）**
-    *   该研究受精子形态与生物功能启发，利用天然藻类作为生物模板，简便构建了仿精子柔性微机器人“Spi
-
-*   **[The relationship between serum citrulline as a marker of intestinal mucositis and beta-D-glucan in AML patients without documented IFD undergoing remission induction chemotherapy and fluconazole prophylaxis: a secondary analysis of a randomized trial.](https://pubmed.ncbi.nlm.nih.gov/43138419/)** (PMID: 43138419)
-    *   
-
-*   **[Postmarketing safety evaluation of avacopan using FAERS and JADER databases.](https://pubmed.ncbi.nlm.nih.gov/43138408/)** (PMID: 43138408)
-    *   
-
-*   **[Single-cell and bulk transcriptomics reveal immune-telomere biomarkers in colorectal cancer.](https://pubmed.ncbi.nlm.nih.gov/43138407/)** (PMID: 43138407)
-    *   ### 简明中文总结
-    *   该研究针对结直肠癌（CRC）的长端粒亚组，整合公共转录组数据识别端粒相关免疫生物标志物，并构建预后风险模型。最终筛选出 CCNA2、CHEK1、BRCA1、SNAI1、TERT、PLCB4、PLCG2 七个标志物，风险模型可将患者分为高/低风险组，高风险组预后较差。功能分析显示两组与丙酸代谢通路及多种免疫细胞差异相关，且168种药物的IC50存在显著差异，尤其乙胺嘧啶。单细胞分析提示T细胞为关键细胞，差异表达PLCG2、CCNA2和CHEK1；RT-qPCR验证了七个标志物的表达模式与生信预测一致。总体而言，该研究为CRC的端粒/免疫相关风险分层、靶向治疗及药敏预测提供了候选基础。
-    *   
-    *   ### 创新性总结
-    *   - 将“长端粒”特征与免疫相关基因结合，
-
-*   **[Outcomes of recurrent ischemic stroke in patients on oral anticoagulants: A single-center retrospective cohort study in Vietnam.](https://pubmed.ncbi.nlm.nih.gov/43138392/)** (PMID: 43138392)
-    *   
-
-*   **[AI-assisted classification of colorectal lesions in colonoscopy using attention enhanced CNN.](https://pubmed.ncbi.nlm.nih.gov/43138388/)** (PMID: 43138388)
-    *   **简明中文总结（4–6句）**
-    *   该研究评估
-
-*   **[Large Language Models in Drug-Related Substance Use Disorder Research and Care: Scoping Review.](https://pubmed.ncbi.nlm.nih.gov/43138386/)** (PMID: 43138386)
-    *   **简明中文总结（约4–6句）**
-    *   该范围综述依据PRISMA-ScR系统梳理了LLM在药物相关物质使用障碍（SUD）研究与照
-
-*   **[HIV viral non-suppression and drug resistance among persons who inject drugs on dolutegravir antiretroviral therapy in Kenya.](https://pubmed.ncbi.nlm.nih.gov/43138385/)** (PMID: 43138385)
-    *   **简明中文总结（4–6句）**
-    *   该研究在肯尼亚随访了250名已从依非韦伦（EFV）方案转为替诺福韦+拉米夫定+多替拉韦（TLD）≥6个月的注射吸毒HIV感染者（PWID），每6个月检测病毒载量并持续2年。完成全部5次随访的194人中，
-
-*   **[Reducing the economic burden of tuberculosis on households in Viet Nam: Evidence from two national household cost surveys.](https://pubmed.ncbi.nlm.nih.gov/43138372/)** (PMID: 43138372)
-    *   ## 简明总结（5句）
-    *   
-    *   越南2016年和2023年开展了全国结核病家庭费用调查，2023年纳入1375例患者，评估直接医疗、直接非医疗和间接成本。结果显示，2023年药物敏感结核病每例平均总费用为1601美元，耐药结核病为3811美元。灾难性总费用（超过家庭年收入20%）发生率由2016年的63%降至2023年的51%，但仍较普遍，尤其在耐药结核病患者中更高。收入损失仍是最大费用来源，额外食物和营养补充也占较大比例，而针对性社会保护措施的利用率极低。作者认为费用负担下降反映政策变化和经济增长，但为实现“终止结核病战略”目标，仍需推广短程治疗方案并加强社会保护。
-    *   
-    *   ## 创新性总结
-    *   
-    *   - 采用全国重复横断面调查，直接比较2016与2023年
-
-*   **[Serum 25-hydroxyvitamin D and type 2 diabetes in Bangladesh: An analytical cross-sectional study with demographic stratification.](https://pubmed.ncbi.nlm.nih.gov/43138362/)** (PMID: 43138362)
+*   **[Implementation Practices Among Pharmacogenomics Global Research Network (PGRN) Sites: Global Landscape Survey by the PGRN Implementation Working Group.](https://pubmed.ncbi.nlm.nih.gov/43140342/)** (PMID: 43140342)
     *   **简明中文总结（5句）**
-    *   1. 该研究在孟加拉国人群中开展分析性横断面研究，纳入158人（121例T2DM患者、37名健康志愿者），采用化学发光免疫法测定血清25(OH)D水平。
-    *   2. 结果显示，T2DM
+    *   
+    *   1. 该研究由药物基因组学全球研究网络实施工作组开展，旨在填补全球范围内药物基因组学（PGx）临床实施策略数据缺乏的空白，系统描述各医疗机构在检测方式、服务类型、计费模式、知情同意和教育等方面的实践。
+    *   2. 分析纳入43个处于实施或维持阶段的站点，其中79%位于北美、81%属于非营利卫生系统；检测主要由内部实验室（35%）、外部实验室（28%）或两者联合（37%）
 
-*   **[Genomic and transcriptomic determinants of ELN2017-induction-response discordance in acute myeloid leukemia.](https://pubmed.ncbi.nlm.nih.gov/43138353/)** (PMID: 43138353)
+*   **[Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser for the Leukocyte Module.](https://pubmed.ncbi.nlm.nih.gov/43140331/)** (PMID: 43140331)
     *   
 
-*   **[Conformationally Constrained Psychedelic Phenethylamines.](https://pubmed.ncbi.nlm.nih.gov/43138350/)** (PMID: 43138350)
+*   **[Curcumin-loaded nanoparticles reduce α-synuclein aggregation and mitochondrial dysfunction in an in vitro model of Parkinson's disease.](https://pubmed.ncbi.nlm.nih.gov/43140329/)** (PMID: 43140329)
     *   
 
-*   **[Health-related quality of life and its determinants among patients with hypertension attending a tertiary facility in Ghana.](https://pubmed.ncbi.nlm.nih.gov/43138342/)** (PMID: 43138342)
-    *   **中文总结（5句）**
-    *   本研究在加纳一家三级医院及糖尿病研究中心对364名成人高血压患者开展横断面调查，评估其健康相关生活质量（HRQoL）及其影响因素。结果显示，22.8%患者自评总体HRQoL较差，四个HRQoL领域中位/均值以心理领域最高、身体健康领域最低。失业、缺乏医疗保险和卒中史与较低心理HRQoL相关，而糖尿病/糖尿病前期与较高的心理和环境领域评分相关。抑郁和躯体
-
-*   **[Enantioselective Total Synthesis of (-)-TAN-67.](https://pubmed.ncbi.nlm.nih.gov/43138341/)** (PMID: 43138341)
+*   **[High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.](https://pubmed.ncbi.nlm.nih.gov/43140243/)** (PMID: 43140243)
     *   
 
-*   **[Mitochondrial energy metabolism-related transcriptional states are associated with mucosal inflammation and immune features in Ulcerative colitis.](https://pubmed.ncbi.nlm.nih.gov/43138334/)** (PMID: 43138334)
+*   **[The C. elegans endonuclease NUC-1 acts in engulfing cells to degrade apoptotic cell DNA.](https://pubmed.ncbi.nlm.nih.gov/43140221/)** (PMID: 43140221)
+    *   **简明总结（4–6句）**
+    *   该研究以秀丽隐杆线虫为模型，解析凋亡细胞染色质DNA降解机制，发现DNase II同源物NUC-1是完成该降解的关键酶。活体延时显微观察显示，*nuc-1*突变胚胎中凋亡细胞染色质DNA持续未降解，且凋亡细胞必须先被邻近细胞吞噬，其染色质DNA才会被降解。仅在吞噬细胞而非凋亡细胞中表达NUC-1即可挽救
+
+*   **[Desensitization in HLA-Incompatible Kidney Transplants: A Retrospective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43140212/)** (PMID: 43140212)
+    *   **简明总结（4–6句）**
+    *   该研究评估了标准化脱敏方案（血浆置换、低剂量IVIG、抗CD20治疗）后HLA不相容活体肾移植的临床结局
+
+*   **[Scanning Electron Microscopy and Energy Dispersive Spectroscopy Reveal Amorphous Calcium Phosphate Cores in Ductal Plugs Bearing Calcium Oxalate Stone Overgrowths.](https://pubmed.ncbi.nlm.nih.gov/43140203/)** (PMID: 43140203)
+    *   **简明中文总结（关键发现与药物科学
+
+*   **[[Expert consensus on the diagnosis and targeted treatment for human epidermal growth factor receptor 2-altered colorectal cancer (2026 edition)].](https://pubmed.ncbi.nlm.nih.gov/43140032/)** (PMID: 43140032)
+    *   **简明中文总结（4-6句）**
+    *   1. 结直肠癌是全球第三常见癌症及第二大致死癌症，HER2基因扩增、过表达或突变患者通常预后较差。
+    *   2. 近年来，双特异性抗体、酪氨酸激酶抑制剂及尤其是抗体偶联药物（ADC）等抗HER2靶向治疗，为HER2过表达/扩增型结直肠癌提供了新的治疗选择。
+    *   3. 但临床实践中HER2检测开展不足、检测结果一致性欠佳、抗HER2治疗使用不规范，制约了精准治疗落地。
+    *   4. 为此，中国临床肿瘤学会结直肠癌专家委员会牵头制定《HER2变异结直肠癌诊断与靶向治疗专家共识（2026版）》，基于现有最佳证据形成9条建议。
+    *   5. 该共识同时覆盖HER2检测与抗HER2治疗，旨在为临床
+
+*   **[Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.](https://pubmed.ncbi.nlm.nih.gov/43140029/)** (PMID: 43140029)
+    *   ### 简明中文总结
+    *   外泌体miRNA是参与自身免疫病发生和免疫反应调节的重要生物活性分子，可通过外泌体在细胞间转移脂质、miRNA和蛋白。miRNA失调与多发性硬化、1型糖尿病、类风湿关节炎和系统性红斑狼疮等自身免疫病相关，并正在被探索作为疾病预测、诊断、预后及治疗反应监测的标志物。外泌体对miRNA的选择性包装涉及序列基序、脂质代谢和RNA结合蛋白等复杂机制，囊泡包裹可能提高其在生物体液中的稳定性，但诊断特异性和临床实用性仍需验证。治疗方面，工程化外泌体尤其是负载miRNA的囊泡在临床前模型中可通过调节炎症通路和恢复免疫稳态显示潜力。然而，其临床转化仍面临脱靶效应、组织靶向效率低、囊泡组成变异、大规模生产困难、可重复性及监管批准等挑战，需通过标准化生产、安全性评估和临床验证加以
+
+*   **[Puerarin associated modulation of inflammatory cytokine expression and serum redox markers in experimental arthritis.](https://pubmed.ncbi.nlm.nih.gov/43140025/)** (PMID: 43140025)
     *   
 
-*   **[Autoreactive T cell engagers: A precision immunotherapy for antigen-specific elimination of pathogenic T cells in type 1 diabetes.](https://pubmed.ncbi.nlm.nih.gov/43138308/)** (PMID: 43138308)
+*   **[Predicting [225Ac]Ac-PSMA-CY313 and decay progeny dosimetry using a population pharmacokinetic framework informed by [64Cu]Cu-PSMA-CY313 PET/CT.](https://pubmed.ncbi.nlm.nih.gov/43139976/)** (PMID: 43139976)
     *   
+
+*   **[Hypersensitivity reactions to PD-1 inhibitors: a case series of rapid desensitization and individualized re-administration strategies.](https://pubmed.ncbi.nlm.nih.gov/43139975/)** (PMID: 43139975)
+    *   
+
+*   **[Adverse event-driven therapeutic drug monitoring of lorlatinib: exposure and clinical outcomes following dose reduction.](https://pubmed.ncbi.nlm.nih.gov/43139971/)** (PMID: 43139971)
+    *   ### 简明中文总结
+    *   该单中心回顾性研究纳入45例ALK阳性NSCLC患者
+
+*   **[Global Occurrence of Potentially Toxic Elements in Honey: A Systematic Review and Quality-Controlled Element-Specific Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43139970/)** (PMID: 43139970)
+    *   
+
+*   **[Glaucoma and the risk of incident dementia: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43139954/)** (PMID: 43139954)
+    *   
+
+*   **[The active metabolite N-desmethyl-imatinib adds little to imatinib forgiveness of missed doses: a pharmacokinetic simulation in chronic myeloid leukemia.](https://pubmed.ncbi.nlm.nih.gov/43139950/)** (PMID: 43139950)
+    *   
+
+*   **[Effects of portable low-level laser therapy on running kinematics in recreational runners following a quadriceps-dominant fatiguing task: a randomized, sham-controlled crossover study.](https://pubmed.ncbi.nlm.nih.gov/43139948/)** (PMID: 43139948)
+    *   
+
+*   **[CSF-tissue discordance of sotorasib exposure in resected KRAS G12C NSCLC brain metastases.](https://pubmed.ncbi.nlm.nih.gov/43139946/)** (PMID: 43139946)
+    *   **中文总结（约5句）**
+    *   该研究针对KRAS G12C突变非小细胞肺癌脑转移患者，探索sotorasib在中枢神经系统多腔室的药物分布。两名患者术前接受5天sotorasib治疗后行脑转移灶切除，采用经验证的LC-MS/MS测定血浆、脑脊液、脑转移瘤及瘤周手术通道脑组织中的药物浓度。结果显示，脑转移瘤内sotorasib浓度（224–654 ng/mL）显著高于脑脊液（7–20 ng/mL），肿瘤/血浆浓度比为0.15–0.41。脑脊液浓度低于包括瘤周脑组织在内的其他CNS腔室，提示CSF不能充分代表脑转移灶内药物暴露。研究证明多腔室CNS药代动力学采样在脑转移切除患者中可行，但因样本量仅2例，结果属探索性，
+
+*   **[Coenzyme Q10 attenuates melamine-induced nephrotoxicity in rats by modulating oxidative stress and p38 MAPK-related inflammatory responses.](https://pubmed.ncbi.nlm.nih.gov/43139912/)** (PMID: 43139912)
+    *   
+
+*   **[Comparative pharmacokinetics of itopride orally disintegrating tablets and conventional tablets: in vivo evaluation and PBPK-based translational assessment.](https://pubmed.ncbi.nlm.nih.gov/43139911/)** (PMID: 43139911)
+    *   **简明中文总结（5句）**
+    *   1. 该研究比较伊托必利口崩片（ODT）与常规片剂在兔体内的药代动力学，并结合PBPK模型外推至亚洲和欧洲人群。
+    *   2. 兔单次口服50 mg后，ODT的Cmax显著更高（312.5 vs 258.9 ng/mL，p=0.004），Tmax更短（60 vs 90 min，p=0.01），AUC0-t也更大（68,950 vs 54,870 ng·
 
 
 <!-- DAILY_PAPERS_END -->
