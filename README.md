@@ -12,98 +12,97 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-06
-*Fetched and summarized 23 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-07
+*Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[How can online dashboards aid clinicians in reducing inappropriate direct oral anticoagulant dosing to reduce thromboembolic risks?](https://pubmed.ncbi.nlm.nih.gov/43140378/)** (PMID: 43140378)
-    *   **简明总结（5句）**
-    *   1. 抗血栓药物可预防卒中、静脉血栓栓塞和冠状动脉血栓事件，但会升高出血风险，尤其当用药不符合循证处方建议时出血风险显著增加。
-    *   2. 本文讨论一种新兴的“抗血栓管理（antithrombotic stewardship）”方法，利用电子健康记录中的大数据识别可能存在抗血栓处方问题的患者。
-    *   3. 来自美国退伍健康管理系统（VHA）的证据显示，实施门诊人群健康dashboard与监督效率提高、不适当直接口服抗凝药（DOAC）处方减少以及卒中和静脉血栓栓塞并发症发生率降低相关。
-    *   4. 密歇根州多个不同医疗系统也实施了类似工具，并已扩展至急性护理场景。
-    *   5. 人群健康dashboard可通过利用大型医疗数据和赋能药师、护士及高级实践提供
-
-*   **[GDF-15 as a prognostic biomarker and predictor of immunotherapy response in patients with solid tumors.](https://pubmed.ncbi.nlm.nih.gov/43140374/)** (PMID: 43140374)
+*   **[Isolation of two new amides from the fungus Talaromyces neorugulosus BTBU20216105.](https://pubmed.ncbi.nlm.nih.gov/43144602/)** (PMID: 43144602)
     *   
 
-*   **[Formulation development and characterization of nanolipogel-based topical drug delivery of Aegle marmelos leaf extract for wound healing.](https://pubmed.ncbi.nlm.nih.gov/43140353/)** (PMID: 43140353)
+*   **[Bioassay-guided fractionation and tentative identification of antimicrobial phytoconstituents from Protium serratum (Wall. ex Colebr.) Engl. leaves, with additional anthelmintic and cytotoxic activities.](https://pubmed.ncbi.nlm.nih.gov/43144601/)** (PMID: 43144601)
+    *   
+
+*   **[Ergot alkaloids in the convolvulaceae-Periglandula symbiosis: integrating biosynthesis, evolution, ecology and multi-omics for future biotechnological applications.](https://pubmed.ncbi.nlm.nih.gov/43144598/)** (PMID: 43144598)
+    *   
+
+*   **[Screening for pathogenic genomic microimbalances: modeling risk-reduction capacity of non-invasive prenatal screening technologies.](https://pubmed.ncbi.nlm.nih.gov/43144597/)** (PMID: 43144597)
+    *   
+
+*   **[Quorum-sensing inhibitory potential of cyanobacterium Lyngbya sp. (VBCCA 23001) extract against Chromobacterium violaceum and Pseudomonas aeruginosa by targeting autoinducers.](https://pubmed.ncbi.nlm.nih.gov/43144593/)** (PMID: 43144593)
+    *   
+
+*   **[Design and synthesis of coumarin-azo derivatives: integrated in vitro antimicrobial evaluation, in silico molecular docking and ADMET profiling.](https://pubmed.ncbi.nlm.nih.gov/43144591/)** (PMID: 43144591)
     *   **简明总结（约5句）**
-    *   本研究考察了Aegle marmelos叶水醇提取物（AML）的植物成分、抗菌及促伤口愈合潜力，并采用薄膜水合法制备AML负载纳米脂质体。优化处方L2呈球形，平均粒径143.8 nm、PDI
+    *   针对抗菌耐药/耐受性上升导致传统药物疗效下降的问题，该研究采用天然产物药物重定位策略，设计并合成了一系列
 
-*   **[Implementation Practices Among Pharmacogenomics Global Research Network (PGRN) Sites: Global Landscape Survey by the PGRN Implementation Working Group.](https://pubmed.ncbi.nlm.nih.gov/43140342/)** (PMID: 43140342)
+*   **[Evaluation of the pH-responsive drug delivery potential of chitosan/gelatin/dialdehyde cellulose composites.](https://pubmed.ncbi.nlm.nih.gov/43144572/)** (PMID: 43144572)
+    *   **简明中文总结（约4–6句）**
+    *   本研究构建并评价了一种pH敏感核壳水凝胶，作为胃抵抗、pH触发口服给药的第一阶段平台。其核心由壳聚糖（CS）与明胶（Gel）共混、经二醛纤维素（DAC）绿色交联而成；DAC由细菌纤维素经高碘酸钠选择性氧化制备，平均醛含量31.5%，外壳为藻酸盐（Alg）经钙离子交联形成
+
+*   **[Production, characterization and in vitro electrically triggered drug release of electroactive hydrogel.](https://pubmed.ncbi.nlm.nih.gov/43144571/)** (PMID: 43144571)
+    *   
+
+*   **[Age-related variation in pharmaceutical expenditures and drug selection around the copayment threshold in breast cancer care: a nationwide analysis using NDB open data.](https://pubmed.ncbi.nlm.nih.gov/43144553/)** (PMID: 43144553)
+    *   
+
+*   **[Natural History of IgE-Mediated Food Allergy Across the Lifespan-An EAACI Task Force Report.](https://pubmed.ncbi.nlm.nih.gov/43144537/)** (PMID: 43144537)
     *   **简明中文总结（5句）**
-    *   
-    *   1. 该研究由药物基因组学全球研究网络实施工作组开展，旨在填补全球范围内药物基因组学（PGx）临床实施策略数据缺乏的空白，系统描述各医疗机构在检测方式、服务类型、计费模式、知情同意和教育等方面的实践。
-    *   2. 分析纳入43个处于实施或维持阶段的站点，其中79%位于北美、81%属于非营利卫生系统；检测主要由内部实验室（35%）、外部实验室（28%）或两者联合（37%）
+    *   该叙述性综述系统总结了IgE介导食物过敏的自然史，涵盖婴儿至成人全生命周期。关键发现是食物过敏的转归高度依赖过敏原：牛奶和鸡蛋过敏通常在儿童期缓解，而花生、树坚果、鱼和芝麻过敏常持续至成年。成人既可表现为儿童期过敏持续，也可出现新发过敏，尤其是贝类、肉类（α-Gal综合征）及水果蔬菜；小麦过敏呈中间模式，儿童期常缓解，但成人可出现小麦依赖
 
-*   **[Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser for the Leukocyte Module.](https://pubmed.ncbi.nlm.nih.gov/43140331/)** (PMID: 43140331)
+*   **[Hemodynamic Effects of Sedative Medications in Mechanically Ventilated Patients With Shock in the ICU.](https://pubmed.ncbi.nlm.nih.gov/43144535/)** (PMID: 43144535)
     *   
 
-*   **[Curcumin-loaded nanoparticles reduce α-synuclein aggregation and mitochondrial dysfunction in an in vitro model of Parkinson's disease.](https://pubmed.ncbi.nlm.nih.gov/43140329/)** (PMID: 43140329)
-    *   
+*   **[Impaired spz5/NT2 signaling causes systemic growth retardation.](https://pubmed.ncbi.nlm.nih.gov/43144523/)** (PMID: 43144523)
+    *   **简明中文总结（4–6句）**
+    *   该研究利用果蝇在体模型，发现神经元表达激活型RasG12V诱导脑肿瘤发生时可导致明显的全身生长迟缓，表现为体重和器官体积减小。其机制由spz5/NT2–Toll-
 
-*   **[High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.](https://pubmed.ncbi.nlm.nih.gov/43140243/)** (PMID: 43140243)
-    *   
-
-*   **[The C. elegans endonuclease NUC-1 acts in engulfing cells to degrade apoptotic cell DNA.](https://pubmed.ncbi.nlm.nih.gov/43140221/)** (PMID: 43140221)
-    *   **简明总结（4–6句）**
-    *   该研究以秀丽隐杆线虫为模型，解析凋亡细胞染色质DNA降解机制，发现DNase II同源物NUC-1是完成该降解的关键酶。活体延时显微观察显示，*nuc-1*突变胚胎中凋亡细胞染色质DNA持续未降解，且凋亡细胞必须先被邻近细胞吞噬，其染色质DNA才会被降解。仅在吞噬细胞而非凋亡细胞中表达NUC-1即可挽救
-
-*   **[Desensitization in HLA-Incompatible Kidney Transplants: A Retrospective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43140212/)** (PMID: 43140212)
-    *   **简明总结（4–6句）**
-    *   该研究评估了标准化脱敏方案（血浆置换、低剂量IVIG、抗CD20治疗）后HLA不相容活体肾移植的临床结局
-
-*   **[Scanning Electron Microscopy and Energy Dispersive Spectroscopy Reveal Amorphous Calcium Phosphate Cores in Ductal Plugs Bearing Calcium Oxalate Stone Overgrowths.](https://pubmed.ncbi.nlm.nih.gov/43140203/)** (PMID: 43140203)
-    *   **简明中文总结（关键发现与药物科学
-
-*   **[[Expert consensus on the diagnosis and targeted treatment for human epidermal growth factor receptor 2-altered colorectal cancer (2026 edition)].](https://pubmed.ncbi.nlm.nih.gov/43140032/)** (PMID: 43140032)
-    *   **简明中文总结（4-6句）**
-    *   1. 结直肠癌是全球第三常见癌症及第二大致死癌症，HER2基因扩增、过表达或突变患者通常预后较差。
-    *   2. 近年来，双特异性抗体、酪氨酸激酶抑制剂及尤其是抗体偶联药物（ADC）等抗HER2靶向治疗，为HER2过表达/扩增型结直肠癌提供了新的治疗选择。
-    *   3. 但临床实践中HER2检测开展不足、检测结果一致性欠佳、抗HER2治疗使用不规范，制约了精准治疗落地。
-    *   4. 为此，中国临床肿瘤学会结直肠癌专家委员会牵头制定《HER2变异结直肠癌诊断与靶向治疗专家共识（2026版）》，基于现有最佳证据形成9条建议。
-    *   5. 该共识同时覆盖HER2检测与抗HER2治疗，旨在为临床
-
-*   **[Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation.](https://pubmed.ncbi.nlm.nih.gov/43140029/)** (PMID: 43140029)
-    *   ### 简明中文总结
-    *   外泌体miRNA是参与自身免疫病发生和免疫反应调节的重要生物活性分子，可通过外泌体在细胞间转移脂质、miRNA和蛋白。miRNA失调与多发性硬化、1型糖尿病、类风湿关节炎和系统性红斑狼疮等自身免疫病相关，并正在被探索作为疾病预测、诊断、预后及治疗反应监测的标志物。外泌体对miRNA的选择性包装涉及序列基序、脂质代谢和RNA结合蛋白等复杂机制，囊泡包裹可能提高其在生物体液中的稳定性，但诊断特异性和临床实用性仍需验证。治疗方面，工程化外泌体尤其是负载miRNA的囊泡在临床前模型中可通过调节炎症通路和恢复免疫稳态显示潜力。然而，其临床转化仍面临脱靶效应、组织靶向效率低、囊泡组成变异、大规模生产困难、可重复性及监管批准等挑战，需通过标准化生产、安全性评估和临床验证加以
-
-*   **[Puerarin associated modulation of inflammatory cytokine expression and serum redox markers in experimental arthritis.](https://pubmed.ncbi.nlm.nih.gov/43140025/)** (PMID: 43140025)
-    *   
-
-*   **[Predicting [225Ac]Ac-PSMA-CY313 and decay progeny dosimetry using a population pharmacokinetic framework informed by [64Cu]Cu-PSMA-CY313 PET/CT.](https://pubmed.ncbi.nlm.nih.gov/43139976/)** (PMID: 43139976)
-    *   
-
-*   **[Hypersensitivity reactions to PD-1 inhibitors: a case series of rapid desensitization and individualized re-administration strategies.](https://pubmed.ncbi.nlm.nih.gov/43139975/)** (PMID: 43139975)
-    *   
-
-*   **[Adverse event-driven therapeutic drug monitoring of lorlatinib: exposure and clinical outcomes following dose reduction.](https://pubmed.ncbi.nlm.nih.gov/43139971/)** (PMID: 43139971)
-    *   ### 简明中文总结
-    *   该单中心回顾性研究纳入45例ALK阳性NSCLC患者
-
-*   **[Global Occurrence of Potentially Toxic Elements in Honey: A Systematic Review and Quality-Controlled Element-Specific Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43139970/)** (PMID: 43139970)
-    *   
-
-*   **[Glaucoma and the risk of incident dementia: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43139954/)** (PMID: 43139954)
-    *   
-
-*   **[The active metabolite N-desmethyl-imatinib adds little to imatinib forgiveness of missed doses: a pharmacokinetic simulation in chronic myeloid leukemia.](https://pubmed.ncbi.nlm.nih.gov/43139950/)** (PMID: 43139950)
-    *   
-
-*   **[Effects of portable low-level laser therapy on running kinematics in recreational runners following a quadriceps-dominant fatiguing task: a randomized, sham-controlled crossover study.](https://pubmed.ncbi.nlm.nih.gov/43139948/)** (PMID: 43139948)
-    *   
-
-*   **[CSF-tissue discordance of sotorasib exposure in resected KRAS G12C NSCLC brain metastases.](https://pubmed.ncbi.nlm.nih.gov/43139946/)** (PMID: 43139946)
-    *   **中文总结（约5句）**
-    *   该研究针对KRAS G12C突变非小细胞肺癌脑转移患者，探索sotorasib在中枢神经系统多腔室的药物分布。两名患者术前接受5天sotorasib治疗后行脑转移灶切除，采用经验证的LC-MS/MS测定血浆、脑脊液、脑转移瘤及瘤周手术通道脑组织中的药物浓度。结果显示，脑转移瘤内sotorasib浓度（224–654 ng/mL）显著高于脑脊液（7–20 ng/mL），肿瘤/血浆浓度比为0.15–0.41。脑脊液浓度低于包括瘤周脑组织在内的其他CNS腔室，提示CSF不能充分代表脑转移灶内药物暴露。研究证明多腔室CNS药代动力学采样在脑转移切除患者中可行，但因样本量仅2例，结果属探索性，
-
-*   **[Coenzyme Q10 attenuates melamine-induced nephrotoxicity in rats by modulating oxidative stress and p38 MAPK-related inflammatory responses.](https://pubmed.ncbi.nlm.nih.gov/43139912/)** (PMID: 43139912)
-    *   
-
-*   **[Comparative pharmacokinetics of itopride orally disintegrating tablets and conventional tablets: in vivo evaluation and PBPK-based translational assessment.](https://pubmed.ncbi.nlm.nih.gov/43139911/)** (PMID: 43139911)
+*   **[Development and Validation of a Pharmacokinetic Method to Convert Random Lamotrigine Concentrations to Standardized Reference Concentrations in Mood and Affective Disorders.](https://pubmed.ncbi.nlm.nih.gov/43144517/)** (PMID: 43144517)
     *   **简明中文总结（5句）**
-    *   1. 该研究比较伊托必利口崩片（ODT）与常规片剂在兔体内的药代动力学，并结合PBPK模型外推至亚洲和欧洲人群。
-    *   2. 兔单次口服50 mg后，ODT的Cmax显著更高（312.5 vs 258.9 ng/mL，p=0.004），Tmax更短（60 vs 90 min，p=0.01），AUC0-t也更大（68,950 vs 54,870 ng·
+    *   该研究开发并验证了一种稳态一室药动学方法，可将拉莫三嗪
+
+*   **[Evaluation of Bexicaserin as a Precipitant of Drug-Drug Interactions Using a Cocktail of Cytochrome P450 1A2, UDP-Glucuronosyltransferase Enzyme, and Transporter Probes.](https://pubmed.ncbi.nlm.nih.gov/43144516/)** (PMID: 43144516)
+    *   
+
+*   **[Design, synthesis, and mechanism of novel coumarin-based inhibitors of the tryptophan-kynurenine pathway for neuroinflammatory depression.](https://pubmed.ncbi.nlm.nih.gov/43144503/)** (PMID: 43144503)
+    *   
+
+*   **[Design, synthesis and biological evaluation of 1, 3, 4-oxadiazolyl moiety-containing betulinic acid derivatives as α-glucosidase inhibitors.](https://pubmed.ncbi.nlm.nih.gov/43144498/)** (PMID: 43144498)
+    *   **简明中文总结**
+    *   本研究合成了一系列含1,3,4-恶二唑骨架的白桦脂酸衍生物（f1–f39），并系统评价其α-葡萄糖苷酶抑制活性。所有化合物均表现出较强抑制作用，其中f25活性最佳（IC50 = 5.70 ± 0.55 µM）。抑制动力学表明f25为非竞争性抑制剂；荧光猝灭、三维荧光和圆二色谱结果提示其可诱导酶构象改变。分子对接和分子动力学模拟进一步显示f25通过与活性位点关键残基形成氢键及疏水相互作用发挥作用。体内口服葡萄糖耐量试验中，f25显著改善葡萄糖耐量。综上，f25可作为2型糖尿病α-葡萄糖苷酶抑制治疗的潜在先导化合物，具有进一步药物开发价值。
+    *   
+    *   **
+
+*   **[Design and synthesis of benzofuran-based acylhydrazide and 1,3,4-oxadiazole derivatives as promising antifungal agents.](https://pubmed.ncbi.nlm.nih.gov/43144488/)** (PMID: 43144488)
+    *   **简明中文总结（4–6句）**
+    *   该研究以苯并呋喃骨架为基础进行结构修饰，设计并合成了65个含酰肼和1,3,4-噁二唑片段的衍生物，旨在发现新型植物病原真菌抑制剂。体外活性筛选发现化合物E19具有优异广谱抗真菌活性，对10种植物病原真菌的EC50为0.17–3.55 µg/mL。体内实验显示，E19对马铃薯块茎、甜椒果实、水稻叶片和苹果枝条上的多种病原真菌感染具有优于商业杀菌剂的
+
+*   **[Chemical diversity within a conserved scaffold: cellular disposition and metal-chelation propensity, rather than quinone redox descriptors, track cytotoxic potency across 325 anthraquinones.](https://pubmed.ncbi.nlm.nih.gov/43144485/)** (PMID: 43144485)
+    *   
+
+*   **[Unveiling the conformational landscape of HTLV-1 surface glycoprotein (gp46): a computational study of domain- specific structural dynamics.](https://pubmed.ncbi.nlm.nih.gov/43144482/)** (PMID: 43144482)
+    *   **简明总结（约4-6句）**
+    *   该研究针对缺乏全长实验结构的HTLV-1包膜表面亚基gp46，采用长时程分子动力学、副本交换分子动力学（300–400 K）、主成分分析、自由能景观分析及糖基化模型，系统解析其构象动态与无序倾向。结果显示gp46具有明显的结构域特异性动态：受体结合域（RBD）保持稳定的β折叠骨架并伴局部柔性，脯氨酸富集域（PRD）呈现显著构象可塑性并符合无序倾向，C端域（CTD）则维持核心有序结构并伴局部柔性。副本交换模拟进一步表明RBD在较宽温度范围内仍保持整体有序折叠，仅存在适度局部柔性。糖基化模拟显示N-连接聚糖有助于维持gp46整体结构完整性，同时调节局部柔性和溶剂可及性。该工作为理解gp46在受体识别、膜融合及病毒进入早期阶段的构象景观提供了结构框架，对靶向
+
+*   **[Discovery of novel thiazolopyrimidines as potent PI3K/AKT/mTOR inhibitors: synthesis, antiproliferative evaluation, apoptosis induction and molecular modelling analyses.](https://pubmed.ncbi.nlm.nih.gov/43144480/)** (PMID: 43144480)
+    *   
+
+*   **[Emphasizing the structural and computational characterisation of an HIV-1 IN binding interface against potential inhibitors for a promising drug strategy.](https://pubmed.ncbi.nlm.nih.gov/43144479/)** (PMID: 43144479)
+    *   
+
+*   **[LGBM-BBB: a web-server for blood-brain barrier permeability prediction using winsorized feature engineering and Matthews correlation coefficient based threshold optimisation.](https://pubmed.ncbi.nlm.nih.gov/43144475/)** (PMID: 43144475)
+    *   ## 简明中文总结
+    *   
+    *   中枢神经系统药物开发受血脑屏障限制，多数化合物难以入脑并作用于神经靶点，因此BBB通透性预测是神经治疗药物研发的关键瓶颈。现有实验方法通量低、耗时长且涉及伦理问题，而已有计算模型常依赖SMOTE、one-hot词表或图描述符，增加预测复杂度。本研究基于B3DB数据集，通过距离相关和Spearman筛选优化出114个特征，并评估六种算法。结果显示梯度提升方法最有效
+
+*   **[Identification of 6-hydroxyflavone as a natural product-derived tryptophan hydroxylase 1 (Tph-1) inhibitory scaffold for osteoporosis-related drug discovery.](https://pubmed.ncbi.nlm.nih.gov/43144474/)** (PMID: 43144474)
+    *   **简明中文总结（约5句）**
+    *   该研究针对现有骨质疏松治疗多抑制骨吸收、难以直接恢复成
+
+*   **[Identification and Structural Basis of a Chloroflexus Protein with Homology to Bacillus Quorum Sensing-Related Prenyltransferase.](https://pubmed.ncbi.nlm.nih.gov/43144471/)** (PMID: 43144471)
+    *   
+
+*   **[D2O-enabled de novo synthesis of structurally diverse C2-deuterated quinazolin-4-ones with antiproliferative activity.](https://pubmed.ncbi.nlm.nih.gov/43144469/)** (PMID: 43144469)
+    *   **简明总结（4–6句）：**
+    *   该研究开发了一种无金属、一锅法策略，以易得胺类和2-异氰基苯甲醛为原料，从头构建C2-氘代喹唑啉-4-
 
 
 <!-- DAILY_PAPERS_END -->
