@@ -12,69 +12,94 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-08
-*Fetched and summarized 18 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-09
+*Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Characterization of Novel 16-Oxidized and Sulfated Long-Term Metabolite Candidates of 17α-Methyltestosterone Using Complementary GC-MS Techniques.](https://pubmed.ncbi.nlm.nih.gov/43149521/)** (PMID: 43149521)
+*   **[Acceptability of Application-Focused and Mixed-Cognitive-Level Assessments Among Physicians: Protocol for a Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43153635/)** (PMID: 43153635)
     *   
 
-*   **[Computational Simulations Suggest That Q40R Attenuates SQ109-Induced Conformational Restriction of MmpL3 Through Allosteric Remodeling.](https://pubmed.ncbi.nlm.nih.gov/43149520/)** (PMID: 43149520)
+*   **[Patient Perspectives on Embodied Conversational Agents in a Recovery Support App: Focus Group Study.](https://pubmed.ncbi.nlm.nih.gov/43153617/)** (PMID: 43153617)
+    *   **简明中文总结：**
+
+*   **[Not just pain relief, but a life-changer. A qualitative study of mirror treatment for post-amputation pain where poverty is endemic.](https://pubmed.ncbi.nlm.nih.gov/43153610/)** (PMID: 43153610)
     *   
 
-*   **[[Associations of bidirectional intergenerational support intensity and quality with physical function among rural older adults].](https://pubmed.ncbi.nlm.nih.gov/43149516/)** (PMID: 43149516)
+*   **[Mitigation of the toxic effects of cadmium by Saccharomyces cerevisiae through the Allium cepa assay.](https://pubmed.ncbi.nlm.nih.gov/43153609/)** (PMID: 43153609)
+    *   
+
+*   **[Toward a Common Risk Stratification for Localized Rhabdomyosarcoma: Results of an International Soft Tissue Sarcoma Consortium Pooled Analysis From North American and European Collaborative Groups.](https://pubmed.ncbi.nlm.nih.gov/43153594/)** (PMID: 43153594)
+    *   **简明总结（约5句）**
+    *   该研究汇总了5个国际合作组、10项试验（1990–2016）中4,621例局限性横纹肌肉瘤患者，旨在建立统一的风险分层系统。多因素分析确定6个独立预后因素：年龄、原发部位、肿瘤侵袭性、肿瘤大小、IRS分期和FOXO1融合状态。其中<3岁或>12岁患者无事件生存较差，FOXO1融合阳性亦为不良预后因素（HR 1.61）。模型区分度中等（平均C指数0.65）但校准良好，并将
+
+*   **[Improving New Inpatient Cancer Diagnosis Communication With a Human-Centered, Multimodal Intervention.](https://pubmed.ncbi.nlm.nih.gov/43153583/)** (PMID: 43153583)
+    *   **简明中文总结**
+    *   本研究针对住院期间新诊断癌症患者信息需求高、决策冲突明显的问题，开发并评估了一项改善书面与口头沟通的多模式干预。研究采用Stanford设计思维
+
+*   **[Tyramide Signal Amplification Coupled with Gold Nanobipyramid Etching for Multicolor ELISA of Carcinoembryonic Antigen.](https://pubmed.ncbi.nlm.nih.gov/43153564/)** (PMID: 43153564)
+    *   
+
+*   **[Effects of FODMAP Restriction on Gut Microbiota and Gut Barrier Function in Patients With Functional Gastrointestinal Disorders: Protocol for a Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43153548/)** (PMID: 43153548)
+    *   
+
+*   **[Dual-Function Verteporfin-Albumin Nanoparticles Enable Multilayered PD-L1 Elimination and Tumor Microenvironment Remodeling for Triple-Negative Breast Cancer Immunotherapy.](https://pubmed.ncbi.nlm.nih.gov/43153535/)** (PMID: 43153535)
+    *   ### 简明中文总结（4–6句）
+    *   1. 该研究针对三阴性乳腺癌（TNBC）对免疫检查点抑制剂响应差的核心问题——免疫冷肿瘤微环境（TME）及治疗中PD-L1适应性上调，构建了人血清白
+
+*   **[Identification of a distinct IL-9 receptor complex in airway epithelial cells.](https://pubmed.ncbi.nlm.nih.gov/43153531/)** (PMID: 43153531)
+    *   
+
+*   **[HIV persistence and antiretroviral therapy are associated with distinct immune aging trajectories.](https://pubmed.ncbi.nlm.nih.gov/43153523/)** (PMID: 43153523)
+    *   **简明中文总结**
+    *   
+    *   该研究构建了基于血浆蛋白质组的“免疫衰老时钟”，并在接受有效抗逆转录病毒治疗（ART）的HIV感染者及非HIV对照中，与表观遗传、转录组和流式细胞术免疫细胞特征进行交叉验证。结果显示，HIV感染者的免疫衰老显著加速，且与基于DNA甲基化的衰老时钟相一致。蛋白质组免疫衰老时钟的加速与免疫衰老的流式细胞术特征密切相关，并与潜伏HIV储存库标志物相关，提示病毒持续存在会在免疫衰老轨迹上留下持久印记。ART暴露与免疫衰老的关联具有异质性：核苷类逆转录酶抑制剂（NRTI）和蛋白酶抑制剂（PI）呈现相反效应；其中拉米夫定的累积暴露与较低的免疫年龄加速相关，并伴随一组与自然年龄增长方向相反的转录
+
+*   **[PRISM: A conserved transcription factor module diversifies plant phytoalexin metabolism.](https://pubmed.ncbi.nlm.nih.gov/43153522/)** (PMID: 43153522)
+    *   
+
+*   **[G proteins of the G12 family function as key regulators of the activity of mouse AgRP neurons.](https://pubmed.ncbi.nlm.nih.gov/43153521/)** (PMID: 43153521)
+    *   
+
+*   **[Extrasynaptic GABAergic inhibition scales with extracellular space volume.](https://pubmed.ncbi.nlm.nih.gov/43153515/)** (PMID: 43153515)
+    *   
+
+*   **[USP8 deubiquitinates Neuroligin 2 to control inhibitory synapse stability and autism-like behavior.](https://pubmed.ncbi.nlm.nih.gov/43153513/)** (PMID: 43153513)
+    *   
+
+*   **[Decoding bispecific antibody developability: Design rules and predictive models from a 160-member library.](https://pubmed.ncbi.nlm.nih.gov/43153512/)** (PMID: 43153512)
+    *   
+
+*   **[Sulfide is a keystone metabolite for gut immunity and oral immunization.](https://pubmed.ncbi.nlm.nih.gov/43153507/)** (PMID: 43153507)
+    *   **简明总结（约4–6句）**
+    *   该研究发现硫化氢（H₂S）在肠道免疫稳态中具有非冗余的关键作用。通过药物和饮食干预耗竭肠道硫化物后，小肠回肠固有层CD4 T细胞显著减少并活化状态改变，增殖能力下降、IFN-γ产生减少。因此，肠道硫化物降低的小鼠对口服免疫难以产生T细胞依赖性抗体应答。机制上，硫化物可能直接作用于CD4 T细胞，通过增强AP-1活化促进其增殖和细胞因子产生。研究揭示硫化物是肠道生态的关键基石，并建立了饮食、肠道硫化物生成与黏膜免疫之间的联系，对黏膜免疫调节和口服疫苗策略具有药物科学相关性。
+    *   
+    *   **创新性总结**
+    *   - 揭示
+
+*   **[Determination of effective meropenem and gentamicin doses in a silkworm infection model using a clinical Klebsiella aerogenes isolate.](https://pubmed.ncbi.nlm.nih.gov/43153499/)** (PMID: 43153499)
     *   **简明中文总结（约4–6句）**
-    *   该研究基于CHARLS 2020数据（N=4467），考察中国农村老年人双向代际支持强度与质量对身体功能（ADL受限）的影响，并检验主观幸福感的中介作用。结果显示，子代→父母和父母→子代的代际支持强度均与ADL受限呈显著U型关联（二次项B=0.784、0.148，均P<0.01），即支持过少或过多均可能不利于身体功能。代际支持质量与ADL受限显著负相关（B=-0.
+    *   本研究针对碳青霉烯耐药治疗选择有限的医院相关病原体——产气克雷伯菌（*Klebsiella aerogenes*），从日本医院患者中分离临床株并建立家蚕感染模型。所用非金属β-内酰胺酶产生株TUM25562体外对美罗培南（MEPM）和庆大霉素（GM）敏感，但治疗过程中出现了对MEPM耐药、随后对MEPM和GM均耐药的分离株。该临床株可使家蚕出现剂量依赖性死亡；按临床等效体重剂量给予MEPM或GM未能治愈感染家蚕。研究进一步测定了MEPM和GM的半数有效剂量（ED50），给予相当于4倍ED50的较高剂量可显著延长感染家蚕生存。作者认为，采用临床产气克雷伯菌分离株的家蚕感染
 
-*   **[Dose-Dependent Hepatotoxicity of Semaglutide-Epigallocatechin-3-Gallate Co-Administration in Rats: Biochemical, Histopathological and In Silico Evidence.](https://pubmed.ncbi.nlm.nih.gov/43149514/)** (PMID: 43149514)
+*   **[A PI3K-AKT-mTOR transcript score and pathologic complete response in HER2-positive breast cancer in the I-SPY2 platform trial.](https://pubmed.ncbi.nlm.nih.gov/43153498/)** (PMID: 43153498)
     *   
 
-*   **[Direct KRAS targeting in pancreatic ductal adenocarcinoma: from undruggable oncogene to clinically validated target.](https://pubmed.ncbi.nlm.nih.gov/43149502/)** (PMID: 43149502)
+*   **[Healthcare professionals' and health facilities' readiness for tuberculosis infection control: A cross-sectional review of public healthcare facilities in Southern Ethiopia.](https://pubmed.ncbi.nlm.nih.gov/43153497/)** (PMID: 43153497)
     *   
 
-*   **[Alpha-Ketoglutarate-Functionalized Poly-Lysine-Conjugated Nanohydroxyapatite Modulates Bone Metabolic Homeostasis and Enhances Osteoporotic Bone Regeneration.](https://pubmed.ncbi.nlm.nih.gov/43149500/)** (PMID: 43149500)
+*   **[Stellera chamaejasme L. attenuates high-fat diet-induced obesity and improves glucose homeostasis in mice.](https://pubmed.ncbi.nlm.nih.gov/43153496/)** (PMID: 43153496)
     *   
 
-*   **[Comparative efficacy of first-line panitumumab versus bevacizumab in RAS wild-type metastatic colorectal cancer with or without HER2 amplification: insights from the phase III PARADIGM trial biomarker analysis.](https://pubmed.ncbi.nlm.nih.gov/43149490/)** (PMID: 43149490)
+*   **[Hybrid genome reassembly and in silico mining of the Maize Weevil (Sitophilus zeamais) frass-associated Comamonas sediminis FS4_11 for candidate poultry feed enzymes.](https://pubmed.ncbi.nlm.nih.gov/43153494/)** (PMID: 43153494)
     *   
 
-*   **[Antipsychotic-like effects of cannabidiol in animal models of schizophrenia: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43149474/)** (PMID: 43149474)
+*   **[In Vitro evaluation of tannin-binding agents for improving fermentation and digestibility of tannin-rich tropical tree leaves in ruminant nutrition.](https://pubmed.ncbi.nlm.nih.gov/43153491/)** (PMID: 43153491)
     *   
 
-*   **[Redefining artificial intelligence scaling laws in medicine and global health.](https://pubmed.ncbi.nlm.nih.gov/43149469/)** (PMID: 43149469)
-    *   **简明中文总结（4-6句）**
-    *   该观点文章指出，大语言模型（LLM）在临床医学和全球健康中的应用潜力随训练数据、模型规模和算力提升而扩大，但将传统“规模扩展规律”直接外推到医疗场景存在悖论：医疗系统的高度复杂性、数据代表性与可及性不平等、碎片化工作流与治理、技术管理能力不足，以及电力、连接和算力基础设施限制，都会阻碍LLM落地。作者强调，医学中的“智能”不应只看模型能生成什么，而应看整个系统能否安全、可靠地完成临床任务。仅依赖AI规模扩展定律不足以应对临床和全球健康挑战，需重新定义医学与全球健康中的扩展原则。新原则应优先考虑本地化、节俭与可持续设计、受治理的影响、双向知识合作、AI效率的公平分配，以及以临床有意义结局为导向的公平评价。其核心意义在于推动医疗AI从“模型和应用数量丰富”转向可问责、本地
-
-*   **[Pharmacotherapy for the Treatment of Tinnitus.](https://pubmed.ncbi.nlm.nih.gov/43149441/)** (PMID: 43149441)
+*   **[Clinical and genetic characterization of primary ciliary dyskinesia in a Chinese cohort: An observational cohort study.](https://pubmed.ncbi.nlm.nih.gov/43153480/)** (PMID: 43153480)
     *   
 
-*   **[[Rehabilitation of the coronary patient after angioplasty].](https://pubmed.ncbi.nlm.nih.gov/43149414/)** (PMID: 43149414)
+*   **[Leveraging pharmacogenomic signals to augment genomic-treatment representations for prognostic prediction of 1-year mortality in lung cancer.](https://pubmed.ncbi.nlm.nih.gov/43153475/)** (PMID: 43153475)
     *   **简明中文总结（5句）**
-    *   该文回顾了冠脉血管成形
-
-*   **[Chloroquine-induced phospholipidosis: A case report.](https://pubmed.ncbi.nlm.nih.gov/43149409/)** (PMID: 43149409)
-    *   **简明中文总结（约5句）**
-    *   本文报道一例长期暴露于氯喹的系统性红斑狼疮（SLE）患者，在出现蛋白尿后怀疑药物相关肾损害。氯喹诱导的磷脂质沉积症（PLD）以足细胞内髓样小体堆积为特征，组织学上难以与Fabry病区分。该病例显示，正常α-半乳糖苷酶A活性是确认氯喹毒性、排除Fabry病的关键依据。因此，对于长期使用氯喹且出现蛋白尿的SLE患者，应警惕药物诱导性PLD并进行鉴别诊断。该研究对药物性肾毒性识别、氯喹长期用药监测及避免误诊具有重要药物科学相关性。
-    *   
-    *   **创新性
-
-*   **[Dual-targeting radiopharmaceuticals in oncology.](https://pubmed.ncbi.nlm.nih.gov/43149397/)** (PMID: 43149397)
-    *   
-
-*   **[Object Detection With Adaptive Annotation Styles in Ultrasound Videos Via Teacher-Student Learning.](https://pubmed.ncbi.nlm.nih.gov/43149393/)** (PMID: 43149393)
-    *   
-
-*   **[[Translated article] Quality indicators of the pharmaceutical preparation process in the hospital pharmacy service.](https://pubmed.ncbi.nlm.nih.gov/43149390/)** (PMID: 43149390)
-    *   
-
-*   **[Spleen-targeted nanomedicine strategies for enhanced cancer immunotherapy.](https://pubmed.ncbi.nlm.nih.gov/43149388/)** (PMID: 43149388)
-    *   **简明总结（4–6句）**
-    *   该文指出，脾脏正被重新认识为系统性
-
-*   **[Sensory cortex participation in human motor learning and memory.](https://pubmed.ncbi.nlm.nih.gov/43149383/)** (PMID: 43149383)
-    *   
-
-*   **[Nicotinamide riboside treatment restores cardiac function in a Barth syndrome mouse model.](https://pubmed.ncbi.nlm.nih.gov/43149341/)** (PMID: 43149341)
-    *   
+    *   该研究探讨在单中心真实世界肿瘤电子健康记录（EHR）队列中，将外部来源的药物基因组学（PGx）知识作为模块化增强特征，能否改善1年全因死亡预测。分析纳入184例接受FoundationOne CDx全景基因组检测且具备90天landmark窗口内完整
 
 
 <!-- DAILY_PAPERS_END -->
