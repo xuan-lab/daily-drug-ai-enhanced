@@ -12,100 +12,120 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-14
-*Fetched and summarized 23 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-15
+*Fetched and summarized 24 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Microvascular pathology of proteotoxic endothelial signature characterizes progressive supranuclear palsy.](https://pubmed.ncbi.nlm.nih.gov/43181420/)** (PMID: 43181420)
+*   **[Sinefungin biosynthesis featuring B12-dependent C-adenosylation and cryptic phosphorylation steps.](https://pubmed.ncbi.nlm.nih.gov/43189964/)** (PMID: 43189964)
+    *   
+
+*   **[The effect of vitamin D supplementation on bone mineral density in postmenopausal women: evidence from randomized controlled trials.](https://pubmed.ncbi.nlm.nih.gov/43189945/)** (PMID: 43189945)
     *   **简明总结（4–6句）**
-    *   该研究系统评估了178例神经退行性疾病及对照脑组织，发现脑微血管病理具有疾病特异性，其中进行性核上性麻痹（PSP）表现为最显著且广泛的小动脉壁增厚。MSA和PSP早期受累基底节的铁负荷升高与更严重的血管壁增厚相关，提示铁稳态异常与微血管病变可能存在病理机制联系。单核RNA测序显示，PSP内皮细胞和周细胞中热休克蛋白及缺氧相关基因显著上调，且这种“蛋白毒性”转录特征与更严重的小动脉硬化相关，将微血管形态改变与内皮功能障碍联系起来。研究据此提出，PSP特异性的小动脉增厚及内皮蛋白毒性状态是候选致病机制，脑小
+    *   该Meta分析纳入截至2024年9月25日四个数据库中的7项随机对照试验、共1783名绝经后女性，评估维生素D补充对骨密度（BMD）的影响。结果显示，维生素D补充可使BMD出现幅度较小但具有统计学意义的增加（MD=0.006 g/cm²，95%CI 0.0001–0.012，p=0.046），但总体异质性较高（I²=75.8%）。亚组分析提示，在联合补钙（MD=0.0043 g/cm²，p=0.005，I²=0%）及干预超过24个月（MD=0.0052，p=0.004，I²=0%）的研究中效应显著且异质性消失。Meta回归未发现显著调节因素。总体而言，
 
-*   **[Microphysiological Systems for Preclinical Evaluation of Cell Therapy.](https://pubmed.ncbi.nlm.nih.gov/43181400/)** (PMID: 43181400)
-    *   **中文总结（5句）**
-    *   细胞疗法在组织再生、免疫调节和靶向细胞活性方面具有传统药物难以实现的优势，但其作为活细胞，疗效和
-
-*   **[Aptamer-quantum dot system for cancer diagnostics and therapy: most recent advancements and future perspectives.](https://pubmed.ncbi.nlm.nih.gov/43181397/)** (PMID: 43181397)
-    *   **简明中文总结：**
-    *   该文综述了过去5年量子点-适配体（QD-aptamer）系统在癌症成像、传感和治疗中的研究进展。适配体为单链短DNA/RNA，可高选择性结合特定癌症生物标志物；与量子点结合后，可构建兼具精确识别与信号检测能力的生物成像/生物传感平台。该系统在癌症治疗中可用于药物或基因递送、辅助光热和光动力治疗及疗效监测，且靶向作用可减少对正常细胞的损伤、降低毒性，并支持同时递送多种治疗剂。用于生物传感时，该纳米系统可在较低检测限和较宽线性范围内检测癌症标志物，显示出早期诊断
-
-*   **[Integrating the OdonAssist™ device for assisted vaginal birth in a resource-limited healthcare setting: a pilot feasibility investigation-the ASSIST Ethiopia study.](https://pubmed.ncbi.nlm.nih.gov/43181394/)** (PMID: 43181394)
+*   **[Unlocking the fast excited-state charge dynamics in naphthalimide-based covalent organic frameworks via a lock-and-key strategy for efficient H2O2 photosynthesis.](https://pubmed.ncbi.nlm.nih.gov/43189926/)** (PMID: 43189926)
     *   
 
-*   **[Efficacy and Safety of Orforglipron in Japanese Participants With Obesity or Overweight: Subpopulation Analysis of the ATTAIN-1 Trial.](https://pubmed.ncbi.nlm.nih.gov/43181387/)** (PMID: 43181387)
-    *   
+*   **[Alginate-coated gauze loaded with Ceiba pentandra leaf extract: a multifunctional approach for advanced wound healing applications.](https://pubmed.ncbi.nlm.nih.gov/43189910/)** (PMID: 43189910)
+    *   **简明中文总结（5句）**
+    *   1. 本研究开发了藻酸盐涂层纱布及掺入 *Ceiba pentandra* 甲醇叶提取物（AGMECP）的藻酸盐复合纱布，旨在构建兼具渗液管理、抗氧化、抗菌和促再生功能的多功能伤口敷料。
+    *   2. 研究系统评价了不同藻酸盐浓度和提取物浓度（0.1–0.5%）对理化性质、溶胀
 
-*   **[CCAR2 exacerbates diabetic cognitive dysfunction by inhibiting hippocampal neuronal mitophagy through interaction with LARS2.](https://pubmed.ncbi.nlm.nih.gov/43181367/)** (PMID: 43181367)
-    *   
-
-*   **[Per-conditioning electrical stimulation of denervated hindlimb muscles confers neuroprotection in ischemic mice.](https://pubmed.ncbi.nlm.nih.gov/43181365/)** (PMID: 43181365)
+*   **[Tetrazolo[1,5-α]quinoline Schiff base derivatives as potential dual-acting antidiabetic and anti-Alzheimer's agents: in vitro and computational studies.](https://pubmed.ncbi.nlm.nih.gov/43189907/)** (PMID: 43189907)
     *   **简明总结（5句）**
-    *   1. 该研究在小鼠大脑中动脉闭塞/再灌注（MCAO/R）模型中，对去神经后肢肌肉施加条件化电刺激（PCES），以探讨肌肉来源内分泌因子是否介导其神经保护作用。
-    *   2. 结果显示，与单纯缺血再灌注组相比，PCES组梗死体积减小、神经元凋亡减少、运动功能改善。
-    *   3. 同时，血清和脑组织中irisin水平升高，抗氧化能力增强（SOD活性升高、MDA降低）。
-    *   4. 机制上，PCES上调SIRT1表达并降低
+    *   本研究合成并表征了一系列四唑并-1,5-喹啉席夫碱衍生物，并系统评价其对乙酰胆碱酯酶（AChE）、丁酰胆碱酯酶（BChE）、α
 
-*   **[Nanotechnology-driven phloroglucinol delivery: Surface-modified phloroglucinol-loaded polymeric PLGA nanoparticles as promising carriers for enhanced therapeutic application.](https://pubmed.ncbi.nlm.nih.gov/43181356/)** (PMID: 43181356)
-    *   **简明总结（5句）**
-    *   1. 该研究针对天然酚类化合物间苯三酚（PG）水溶性差、体内代谢快而限制其神经保护应用的问题，设计并评价了两种表面功能化聚合物纳米载体。
-    *   2. 两种系统分别为吸附涂层PEG-壳聚糖（PEG-CH）和PEG-乳铁蛋白（PEG-LF）的聚合物纳米粒，用于包封PG并实现潜在的选择性和靶向递送。
-    *   3. 研究采用Box-Behnken设计优化纳米粒，并系统表征其形貌、光学性质、官能团、表面电荷和结晶性，同时评价体外释放动力学及抗氧化能力。
-    *   4. 在谷氨酸兴奋性毒性神经
-
-*   **[Ester-crosslinked pH-responsive carboxymethyl chitosan/oxidized gellan gum encapsulating thyme essential oil nanoemulsion for strawberry double-layer coatings.](https://pubmed.ncbi.nlm.nih.gov/43181353/)** (PMID: 43181353)
+*   **[Integrated valorisation of Japanese quince by-products: antioxidant-active phenolics and pectin as bioactive and carrier materials.](https://pubmed.ncbi.nlm.nih.gov/43189894/)** (PMID: 43189894)
     *   
 
-*   **[DNA G-quadruplex recognition by a benzimidazole derivative: Insights into molecular targeting of the c-kit oncogene promoter.](https://pubmed.ncbi.nlm.nih.gov/43181351/)** (PMID: 43181351)
+*   **[A label-free homogeneous method for detecting DAAO-reactive d-amino acids based on rolling circle amplification-generated DNAzyme.](https://pubmed.ncbi.nlm.nih.gov/43189872/)** (PMID: 43189872)
+    *   该研究构建了一种均相、无标记荧光生物传感平台，通过将D-氨基酸氧化酶（DAAO）催化的底物氧化与H₂O₂响应的滚环扩增（RCA）及
+
+*   **[Facial Neuromuscular Training in the Rehabilitation of Facial Paralysis: A Narrative Review.](https://pubmed.ncbi.nlm.nih.gov/43189850/)** (PMID: 43189850)
+    *   **简明中文总结（4-6句）**
+    *   该文综述面神经肌肉训练在面瘫康复中的进展，涵盖手法治疗、高科技辅助训练及患者教育。作者系统检索多个中英文数据库，最终纳入27篇文献进行回顾性
+
+*   **[Clinical relevance of bronchial mucosa "inflammometry" in severe oral corticosteroid-dependent refractory asthma.](https://pubmed.ncbi.nlm.nih.gov/43189807/)** (PMID: 43189807)
     *   **简明总结（4–6句）**
-    *   该研究以c-kit癌基因启动子来源的G四链体形成序列c-Kit2为对象，利用NMR结合分子动力学模拟和NOE引导计算，研究苯并咪唑衍生物BPBA的分子识别机制。结合分析显示BPBA与c-Kit2主要以2:1的配体:DNA化学计量比结合，分子间NOE将BPBA定位在5′和3′两个外部G四分体位点。配体结合态的NMR结构表明，c-Kit2的中间环和末端区域发生局部构象重排，但G四链体整体折叠未被破坏。由于NMR数据不能唯一确定BPBA的原子级取向，作者用计算模拟探索与实验相容的配体排列，提示两个外部G四分体位点存在不同的位置采样。该工作深化了对小分子识别c-Kit2 G四链体的分子基础的理解，并提示配体结合可伴随G四链体结构元件的重塑而不改变
-
-*   **[Surface chemistry shapes the therapeutic performance of Bortezomib-Loaded PLGA nanoparticles in multiple myeloma.](https://pubmed.ncbi.nlm.nih.gov/43181349/)** (PMID: 43181349)
-    *   **简明中文总结（约5句）**
-    *   该研究针对多发性骨髓瘤（MM）一线药物硼替佐米（BTZ）稳定性差、系统毒性及耐药等局限，构建并比较了三种表面化学修饰的BTZ负载PLGA纳米粒：未修饰、PEG修饰和PMOXA修饰。纳米粒采用微流控制备，粒径均小于200 nm且分布窄；不同表面修饰显著影响包封效率、酸性pH下释放及细胞活性。未修饰PLGA包封率最高，PEG-PLGA在酸性条件下释放最快；所有BTZ纳米制剂均较游离BTZ增强抗MM活性，表观效力提高1.8–3.1倍，并较好保持HS-5骨髓基质细胞存活。PMOXA-PL
-
-*   **[Prospective evaluation of late conversion from Sirolimus to Everolimus in stable long-term liver transplant recipients.](https://pubmed.ncbi.nlm.nih.gov/43181346/)** (PMID: 43181346)
+    *   该研究关注严重口服糖皮质激素（OCS）依赖型难治性哮喘患者，发现其气道炎症呈混合粒细胞性模式，同时持续存在T2驱动的嗜酸性粒细胞增多。研究提示，此类患者的糖皮质激素抵抗可能涉及IL-1β/炎症小体信号通路激活，以及嗜酸性粒细胞中糖皮质激素受体β（GR-β）过表达。上述发现将混合粒细胞炎症、持续T2炎症与激素抵抗机制联系起来，对难治性哮喘的机制分型和靶向治疗具有药物科学相关性。总体而言，该研究支持OCS依赖型难治性哮喘并非单一T2表型，而是存在T2与非T2炎症并存及受体/炎症小体相关抵抗机制。
     *   
-
-*   **[Machine learning-based sex steroid metabolomics in paired serum-prostate tissue: diagnostic signatures for BPH patients.](https://pubmed.ncbi.nlm.nih.gov/43181342/)** (PMID: 43181342)
-    *   ### 简明中文总结
-    *   1. 摘要指出，PSA升高常导致BPH诊断不明确和过度侵入性活检，而性激素稳态失衡及雄激素-雌激素平衡紊乱是BPH进展的关键驱动因素。
-    *   2. 研究在临床BPH标本中验证了病理性增殖和纤维化，并采用靶向LC-MS/MS代谢组学定量健康对照与BPH患者配对血清和前列腺组织中的7种性激素。
-    *   3. 结果显示，BPH患者组织与血清中的性激素谱均发生显著改变，且失调模式具有组织特异性；组织中以A4和E2为突出标志物，血清中以E2和DHT为关键标志物。
-    *   4. 通过机器学习和多变量分析，整合临床指标与组织/血清来源的E2、DHT和A4构建
-
-*   **[Diabetes differentially constrains axon regeneration in peripheral sensory neurons and retinal ganglion cells.](https://pubmed.ncbi.nlm.nih.gov/43181337/)** (PMID: 43181337)
+    *   **创新性总结**
+    *   - 揭示严重OCS依赖难治性哮喘中“混合粒细胞性炎症＋持续T2嗜酸性炎症”并存表型。
+    *   - 提出IL-1β/炎症小体信号和嗜酸性粒细胞GR-β过表达可能是糖皮质激素抵抗的关键机制。
+    *   - 将气道炎症表型与激素抵抗的分子机制进行关联，为机制分层提供线索。
     *   
+    *   **药学启示**
+    *   - 提示需对OCS依赖难治性
 
-*   **[Unraveling the circular RNA code of temozolomide resistance to uncover next-generation therapeutic targets in glioblastoma.](https://pubmed.ncbi.nlm.nih.gov/43181331/)** (PMID: 43181331)
-    *   
+*   **[Progression-survival dissociation in connective tissue disease (CTD)-associated interstitial lung disease (ILD): CTD-ILD versus non-CTD ILD in real-world practice.](https://pubmed.ncbi.nlm.nih.gov/43189778/)** (PMID: 43189778)
+    *   该前瞻性德国INSIGHTS-ILD登记研究比较了结缔组织病相关间质性肺病（CTD-ILD）与非CTD-ILD患者的基线特征、治疗模式
 
-*   **[Stimuli-responsive peptide-based drug delivery systems: Mechanisms, payloads, and biomedical applications.](https://pubmed.ncbi.nlm.nih.gov/43181330/)** (PMID: 43181330)
-    *   ### 简明中文总结
-    *   该综述聚焦刺激响应型多肽药物递送系统（SRP-DDS），其可响应pH、酶活性、氧化还原等生物信号，以及光、温度、磁场、超声等外源刺激，改变载体性质或载荷活性。通过多肽序列设计，单一多肽系统可整合刺激响应、自组装、靶向、屏蔽和治疗活性等多种功能。关键发现是：刺激响应的治疗价值取决于响应发生的时空位置及其是否产生载荷所需的变化；不同载荷需求
-
-*   **[sdLG and TyG family indices in relation to incident sarcopenia in CHARLS with a supplementary cross-sectional analysis of NHANES.](https://pubmed.ncbi.nlm.nih.gov/43181329/)** (PMID: 43181329)
+*   **[Tramadol Is Not a Prodrug Unless Forced to Be One: A Narrative Review of the Primary Evidence.](https://pubmed.ncbi.nlm.nih.gov/43189760/)** (PMID: 43189760)
     *   **简明总结（约5句）：**
-    *   该研究基于CHARLS 3475名≥45岁中老年人（2011—2015年纵向随访），发现基线糖脂代谢指数与肌少
+    *   该文系统梳理曲马多自1962年合成以来的受体结合、体内及临床药理学证据，质疑“曲马多只是前药”的流行说法。治疗剂量（约25–100 mg/日）下，M1（O-去甲基）代谢物仅部分贡献镇痛，曲马多本身的多机制作用仍重要；只有更高或超治疗剂量时M1才逐渐主导，呈现类似单机制阿片的效应。纳洛酮仅部分逆转其镇痛（人体≤50%），CYP2D6慢代谢者尽管M1生成很少仍有有意义镇痛，MOR敲除也不能消除其镇痛作用。长期滴定剂量下身体依赖和耐受并不显著，与经典阿片交叉耐受低，且完全镇痛需数天，这与经典阿片不同。作者结论是：曲马多的“前药样”特征主要在超治疗剂量出现，此时其相对于单机制阿片的临床优势大多丧失。
+    *   
+    *   **创新性总结：**
+    *   - 整合早期德文资料
 
-*   **[Terminological Heterogeneity in the Anterior Loop of the Mental Nerve: A Critical Mini-Review.](https://pubmed.ncbi.nlm.nih.gov/43181328/)** (PMID: 43181328)
+*   **[Survey exploring clinical practice and perceptions regarding hydroxyurea use in pregnant women with sickle cell disease.](https://pubmed.ncbi.nlm.nih.gov/43189100/)** (PMID: 43189100)
+    *   **摘要总结（5句）**
+    *   羟基脲是镰状细胞病（SCD）最常用的疾病修饰治疗，但孕期使用仍不确定：动物研究提示致畸风险，而包括567例暴露妊娠的系统综述尚未证实人类风险。国际指南存在分歧，英国血液学会建议孕前停药，WHO则建议考虑孕早期后重新启用。该国际横断面电子调查（2025年4–10月）
+
+*   **[Artificial Intelligence Enters the Legislative Architecture of European Medicines Regulation.](https://pubmed.ncbi.nlm.nih.gov/43189075/)** (PMID: 43189075)
+    *   **简明中文总结（5句）**
+    *   该观点文章指出，人工智能正通过立法、药品法与监管科学指南的汇聚进入欧洲药品监管体系。作者主张，监管保证应聚焦于“处于预期使用场景中的AI系统”，而非抽象讨论技术本身。文章同时讨论申办方用于生成证据的AI系统与监管机构用于审评的AI系统，并将其与真实世界数据、模型引导开发和监管沙盒联系起来。作者提出应围绕验证、透明度、监督、监测和问责建立治理要求，并按监管影响进行定制。总体而言，该文为AI在药品全生命周期证据生成与监管审评中的可信应用提供了监管科学框架，与药物科学和药学实践密切相关。
+    *   
+    *   **创新性总结**
+    *   - 从“技术抽象监管”转向“预期使用场景中的AI系统监管”。
+    *   - 同时覆盖申办方证据生成与监管方证据评估两类AI应用。
+    *   - 将
+
+*   **[SpoVG and the Kre-ComK Regulatory Module Orchestrate Production of the EPE Toxin in Bacillus subtilis.](https://pubmed.ncbi.nlm.nih.gov/43189063/)** (PMID: 43189063)
+    *   **简明总结（4–6句）**
+    *   该研究揭示枯草芽孢杆菌第三种同类相食毒素EPE的产生受转录后调控。RNA结合蛋白Kre直接结合epeX转录本并
+
+*   **[Nanoparticle-Based Drug Delivery and Photodynamic Therapy for Breast Cancer: Advances, Challenges, and Clinical Prospects.](https://pubmed.ncbi.nlm.nih.gov/43189044/)** (PMID: 43189044)
+    *   **简明中文总结（4–6句）**
+    *   乳腺癌仍是全球女性最常见恶性肿瘤，亟需更具选择性和局部可控性的治疗策略。光动力治疗（PDT）通过光激活光敏剂产生反应性氧物种实现空间局限的细胞毒性，但受光敏剂溶解度与选择性差、光穿透浅、肿瘤蓄积异质、缺氧及剂量学变异等限制。纳米颗粒赋能PDT（NP-PDT）通过改善光敏剂递送、控释、肿瘤/细胞器靶向、氧调节、影像引导和联合治疗来应对上述障碍。该综述批判性梳理了乳腺癌NP-PDT近期进展，涵盖刺激响应平台、纳米抗体功能化系统、产氧与I型光化学设计、影像引导诊疗一体化，以及与化疗、光热、免疫、代谢和基因治疗的联合策略。作者
+
+*   **[Polygenic risk scores for cardiovascular disease: towards precision medicine.](https://pubmed.ncbi.nlm.nih.gov/43189028/)** (PMID: 43189028)
     *   
 
-*   **[Nanocarriers target and regulate metabolism for tumor therapy.](https://pubmed.ncbi.nlm.nih.gov/43181321/)** (PMID: 43181321)
-    *   **简明中文总结**
-    *   该综述指出，肿瘤代谢重编程是癌细胞快速增殖、适应应激微环境及产生治疗抵抗的重要基础，靶向肿瘤代谢是精准癌症治疗的重要策略。传统小分子代谢抑制剂常受生物利用度差、全身毒性和代谢代偿限制，而纳米载体可通过靶向递送、
-
-*   **[Honokiol inhibits vasculogenic mimicry in head and neck squamous cell carcinoma via targeting the DKK1-mediated PI3K/Akt signaling pathway.](https://pubmed.ncbi.nlm.nih.gov/43181318/)** (PMID: 43181318)
+*   **[A Gut-Skin Multi-Organ-on-a-Chip for Modeling IBD-Driven Psoriasis and Evaluating Drug Efficacy.](https://pubmed.ncbi.nlm.nih.gov/43189021/)** (PMID: 43189021)
     *   
 
-*   **[Post-Marketing Safety Signal Characterization of Dalbavancin: A Large-Scale Real-World Analysis.](https://pubmed.ncbi.nlm.nih.gov/43181312/)** (PMID: 43181312)
-    *   **摘要总结（约5句）**
-    *   1. 该研究基于美国FAERS数据库（2014年7月—2026年3月）对长效脂糖肽类抗生素达巴万星开展大规模上市后药物警戒分析，共纳入1,049份以达巴万星为主要可疑药物的报告。
-    *   2. 采用四种不相称性分析算法后，75个首选术语满足多算法信号标准，主要集中于皮肤及免疫相关事件，包括万古霉素输注反应样反应
+*   **[Core Outcome Sets Developers Should Enhance Users' Awareness of Core Outcome Sets and Reduce Patients' Burden: A Scoping Review.](https://pubmed.ncbi.nlm.nih.gov/43189011/)** (PMID: 43189011)
+    *   **简明中文总结（5句）：**
+    *   该研究系统评价了核心结局集（COS）应用情况的相关文献，共纳入74项研究。COS应用最常通过临床试验中的结局报告来评估（73%，54/74）；在评估COS应用的研究中，75%仅考察单一COS，且358个领域/结局中有52个报告比例低于5%。研究者对COS的认知研究较少（12%），最常见主题是“熟悉COS”；促进应用的最常见因素是“提高用户对COS的认知和理解”（64%），最常见障碍是“结局测量或报告相关的
 
-*   **[Interactions of cyclic and linear siloxanes with the ex vivo human stratum corneum: part 1. From lipid molecular organization to skin barrier remodeling.](https://pubmed.ncbi.nlm.nih.gov/43181302/)** (PMID: 43181302)
-    *   **摘要总结
+*   **[Synthetic Cells as Platforms for Production of Bioactive GLP-1 Analogs With Functional Activity in Human Tissue Models.](https://pubmed.ncbi.nlm.nih.gov/43189009/)** (PMID: 43189009)
+    *   
 
-*   **[DruGUMS: Chewable 3D-printed dosage forms for pediatric precision medicine.](https://pubmed.ncbi.nlm.nih.gov/43181301/)** (PMID: 43181301)
-    *   **简明中文总结（约4–6句）**
-    *   本研究开发了DruGUMS——将载药纳米结构脂质载体（NLC）掺入聚合物墨水，
+*   **[Localization of Interictal Epileptiform Discharges in Mesial Temporal Lobe Epilepsy and Phenocopies: A Narrative Review.](https://pubmed.ncbi.nlm.nih.gov/43188993/)** (PMID: 43188993)
+    *   **简明总结（4-6句）**
+    *   1. 该叙述性综述聚焦成人最常见的
+
+*   **[Establishing a Sputum Microbiome Dataset within a Multicenter COPD Cohort: Preliminary Findings from KOCOSS.](https://pubmed.ncbi.nlm.nih.gov/43188977/)** (PMID: 43188977)
+    *   该研究基于韩国COPD亚组研究（KOCOSS）全国前瞻
+
+*   **[TROP2 immunohistochemical scoring in solid tumours: a simplified categorical scoring system ADC-score.](https://pubmed.ncbi.nlm.nih.gov/43188966/)** (PMID: 43188966)
+    *   **简明中文总结（4–6句）**
+    *   该研究针对TROP2抗体偶联药物（ADC）治疗中H-score评估繁琐的问题，在103例存档实体瘤样本中建立了一种简化的TROP2免疫组化评分系统——ADC-score。ADC-score根据浸润性肿瘤细胞TROP2膜染色的强度和百分比分为0、1+、2+、3+四档，并与H-score的0–9、10–99、100–199、200–300四组一一对应。结果显示ADC-score与H-score范围高度一致，提示该简化评分可用于TROP2表达分层
+
+*   **[Analytical Performance of Urinary Neutrophil Gelatinase-Associated Lipocalin (NGAL) on the Siemens Atellica Solution and Method Comparison with the Roche Cobas c 501.](https://pubmed.ncbi.nlm.nih.gov/43188964/)** (PMID: 43188964)
+    *   **简明总结（4–6句）**
+    *   本研究针对急性肾损伤（AKI）早期生物标志物NGAL，在Siemens Atellica Solution上对The NGAL Test（乳胶颗粒增强透射免疫比浊法）进行了系统分析性能验证，共完成1364次尿液NGAL测量。结果显示其精密度（CV<5.4%）、
+
+*   **[Engineered Living Bacteria (EnLB) for Combination Cancer Therapy.](https://pubmed.ncbi.nlm.nih.gov/43188953/)** (PMID: 43188953)
+    *   **摘要总结（4-6句）**
+    *   该综述指出，肿瘤全身给药常受剂量依赖性毒性限制，导致不良反应并降低疗效。为克服这一瓶颈，基于活细菌的药物递送系统被积极开发，以提高抗癌药物靶向精度、安全性和治疗性能。过去数十年，工程化活菌作为治疗剂或药物载体用于肿瘤靶向治疗取得显著进展，部分系统已进入临床开发。文章系统梳理了基因工程改造、化学修饰及基因-化学联合工程化等活菌改造策略，并总结其在肿瘤联合治疗中的应用进展。作者进一步评估了工程化活菌在肿瘤治疗转化中的优势、局限和未来潜力，为开发安全有效的治疗策略提供指导。
+    *   
+    *   **创新性总结**
+    *   - 系统归纳了基因工程、化学修饰及两者协同的活菌工程化策略，并聚焦肿瘤联合治疗应用。
+    *   - 强调工程化活菌从临床前研究向精准肿瘤学临床转化的发展趋势。
+    *   - 对安全性、可控性和转化潜力进行批判性评估，为后续理性设计提供框架。
+    *   
+    *   **药学启示**
+    *   - 活菌递送可作为提高肿瘤靶向性和
 
 
 <!-- DAILY_PAPERS_END -->
