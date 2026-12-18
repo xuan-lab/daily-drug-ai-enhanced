@@ -12,108 +12,113 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-17
-*Fetched and summarized 23 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-18
+*Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Predicting High Symptom Burden at Discharge After Esophagectomy Using Interpretable Machine Learning: Multicenter Development and Internal-External Validation Study.](https://pubmed.ncbi.nlm.nih.gov/43198021/)** (PMID: 43198021)
-    *   
-
-*   **[Semantic Layer in Health Care: 2 Decades of Evolving Semantic Health Data Infrastructure at a Swiss University Hospital.](https://pubmed.ncbi.nlm.nih.gov/43198020/)** (PMID: 43198020)
+*   **[Perceived Usability and Workload of Medication Adherence Technologies: Usability Study Among Older Adults With Diverse Capabilities.](https://pubmed.ncbi.nlm.nih.gov/43204876/)** (PMID: 43204876)
     *   **简明总结（5句）**
-    *   1. 该文是瑞士某大学医院作者的观点总结，基于20
+    *   1. 该研究纳入96名社区老年人（平均75.1岁，89.6%为常规用药者），评估13种市售药物依从性技术（MATs，如自动分药器、带报警药盒、智能设备）的可用性、有用性、易用性、易学性、满意度和工作负荷。
+    *   2. 不同MATs的感知可用性（SUS调整均值33.5–69.4/100）和工作负荷（NASA-TLX调整均值26.0–80.4
 
-*   **[Electronic Health Record-Based Prediction of Suicide-Related Events Using Loneliness Indicators in Older Adults: Retrospective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43198018/)** (PMID: 43198018)
-    *   **简明中文总结：**
+*   **[Comparing the Effects on Glycemic Control of mHealth Interventions Incorporating Human-Delivered or Automated Personalized Physical Activity Guidance Among Adults With Type 2 Diabetes: Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43204863/)** (PMID: 43204863)
+    *   
 
-*   **[Brain Glycoproteome-Wide Analysis of Associations With Decline in Different Cognitive Abilities in Older Adults.](https://pubmed.ncbi.nlm.nih.gov/43198013/)** (PMID: 43198013)
-    *   **简明总结（4–6句）**
-    *   该研究利用宗教修会研究/Rush记忆与衰老项目队列，在背外侧前额叶皮层（DLPFC）用LC-MS/MS量化了11,012种糖肽形式（糖化与糖基化），并分析其与5项认知能力纵向下降及10种ADRD病理
+*   **[Effectiveness of In-Clinic Sharing of Mobile Patient-Generated Health Data for Lifestyle Guidance Among Outpatients With Noncommunicable Diseases: Pragmatic Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43204862/)** (PMID: 43204862)
+    *   **简明总结（6句）**
+    *   该多中心、开放标签、实用性随机对照试验纳入212例40岁以上、规律就诊的糖尿病/高血压/血脂异常门诊患者，评估在移动PGHD应用（Health Diary）基础上，于门诊就诊时向临床医生共享患者生成健康数据（PGHD）对生活方式指导的效果。两组均使用app自动获取步数并手动录入血压、体重；干预组在就诊时由医患共同查看平板上的PGHD并进行指导，对照组接受常规
 
-*   **[MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics.](https://pubmed.ncbi.nlm.nih.gov/43198000/)** (PMID: 43198000)
-    *   **摘要总结（4–6句）**
-    *   该文指出抗体-抗原结合动力学（尤其是解离速率/驻留时间）对药代动力学和体内疗效至关重要，不能仅由平衡亲和力反映。作者提出全开源机器学习/物理混合方法 MAHLER，用于大规模预测抗体-抗原相对驻留时间。该方法将逆折叠模型融入分子动力学模拟，在一组点突变体中预测相对解离动力学，达到首创的“筛选级”精度。完成抗原特异性初始设置后，单张 NVIDIA A100 GPU 上每次预测仅需约4分钟，而增强型分子动力学模拟通常需数天。MAHLER 为当前以结合亲和力为主的计算抗体设计提供了实用的动力学感知补充。
-    *   **与药物科学的相关性：** 可用于抗体早期突变筛选和可开发性优化，帮助识别具有更优驻留时间、PK及疗效潜力的候选分子，但预测为相对动力学，仍需实验验证。
+*   **[Efficacy and Safety of Tanyutongzhi Antihypertensive Decoction in Patients With High-Normal Blood Pressure: Protocol for a Double-Blind Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43204839/)** (PMID: 43204839)
+    *   **简明中文总结（约5句）：**
+    *   该文报道了一项多中心、双盲、安慰剂对照随机对照试验的设计与实施进展，旨在评估降压中药复方痰瘀通治（TYTZ）对正常高值血压（HNBP）患者的疗效与安全性。研究纳入166例HNBP患者，按1:1随机接受TYTZ或安慰剂治疗3个月，并随访1年；主要结局为降压疗效，次要结局包括1年降压疗效、进展为高血压的比例、中医证候积分及血脂水平，同时系统监测安全性指标。截至2026年
+
+*   **[Clinician Access to Clinical Documents in a Portuguese Hospital Using Routine Electronic Health Record Audit Logs: Retrospective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43204837/)** (PMID: 43204837)
+    *   
+
+*   **[Promoting the Mental Health of Black Children in Alberta: Protocol for Participatory Action Research.](https://pubmed.ncbi.nlm.nih.gov/43204835/)** (PMID: 43204835)
+    *   **简明中文总结（4-6句）**
+    *   该论文介绍了一项在加拿大阿尔伯塔省开展的参与式行动研究（PAR）方案，旨在与黑人父母和儿童共同制定促进黑人儿童心理健康的策略。研究基于交叉性、跨国主义和后殖民女性主义理论，采用半结构化访谈（对7-13岁儿童使用适龄艺术方法）和社区主导的对话圈两种方法。访谈数据收集于2025年11月至2026年3月完成，共纳入44名参与者（20名黑人父母、24名黑人儿童），截至2026年8月已完成编码并正在进行主题分析；对话圈预计2027年1月启动。该研究预期提供定性见解，支持开发社区知情且文化响应性的心理健康促进策略、政策和服务。与药物科学的相关性在于：其关注传统知识与西方医学知识的整合，可为文化响应性药学服务、心理健康干预中的药物依从性支持及种族差异化用药沟通提供依据。
     *   
     *   **创新性总结**
-    *   - 提出全开源、可扩展的机器学习/物理混合框架 MAHLER，用于抗体-抗原解离动力学预测。
-    *   - 将逆折叠
+    *   - 采用参与式行动
 
-*   **[An Injectable Fibrinogen-Thrombin Hydrogel Co-delivering a Hyaluronic Acid-Quercetin Conjugate and Nerve Growth Factor for Postoperative Intestinal Functional Recovery Following Colonic Anastomosis.](https://pubmed.ncbi.nlm.nih.gov/43197993/)** (PMID: 43197993)
-    *   **摘要总结（4–6句）**
-    *   该研究针对结直肠吻合术后炎症、氧化应激、愈合障碍、肠神经损伤和动力恢复延迟等问题，构建了基于纤维蛋白原-凝血酶原位凝胶的可注射NGF+QUE-HA水凝胶。研究将槲皮素经碳二亚胺偶联透明质酸以改善水相容性，再与神经生长因子复合，形成多孔、可缓释QUE/NGF且pH 6.5释放高于pH 7.4的生物大分子平台。体外显示良好细胞相容性，可促进成纤维细胞迁移、降低基础ROS、保护线粒体，并增强DRG细胞GAP43/NGFR表达及TrkA/AKT激活，诱导Arg1+CD206+CD301+修复型巨噬细胞极化。小鼠结肠吻合模型中，局部应用改善运动活性和肠道传输，降低血清CRP及吻合口iNOS/CD86信号，并提高CD206/GAP43信号，且血液学、血清生化和
-
-*   **[Burden of Multiple Sclerosis Across the United States, 1990-2021: A Systematic Analysis for the Global Burden of Disease Study 2021.](https://pubmed.ncbi.nlm.nih.gov/43197976/)** (PMID: 43197976)
-    *   **摘要总结（4–6句）**
-    *   该研究基于GBD 2021数据，分析1990–2021年美国50个州多发性硬化（MS）的年龄标化患病率、DALY率和死亡率，并按州、性别及社会人口学指数（SDI）比较差异。结果显示，1990–2021年MS年龄标化DALY率上升11.35%，高负担集中在蒙大拿、犹他、怀俄明等北部/
-
-*   **[Precise Tumor Immunotherapy via MOTIVE: Motors for Organotropic Transport via Integrated Vesicular Engines.](https://pubmed.ncbi.nlm.nih.gov/43197975/)** (PMID: 43197975)
-    *   **摘要总结（4-6句）：**
-    *   细胞外囊泡（EVs）因生物相容性好、可穿透生理屏障，被视为下一代药物递送载体，但缺乏自主运动和方向控制，递送效率主要依赖被动扩散。该研究提出一种主动靶向策略：通过酶的自组装将EVs转化为趋化微马达（MOTIVE），使其能够分解环境底物产生动能并向信号源定向迁移，模拟免疫细胞向感染部位的趋化运动。不同酶驱动的MOTIVE具有不同组织分布和生物学特性：过氧化氢酶驱动系统可将化疗药有效递送至肿瘤组织，诱导线粒体功能障碍并杀伤肿瘤
-
-*   **[Development and Evaluation of a Privacy-Preserving Domain-Specific Large Language Model for Efficient Radiology Report Quality Control: Multicenter Study on Liver Magnetic Resonance Imaging Reports.](https://pubmed.ncbi.nlm.nih.gov/43197974/)** (PMID: 43197974)
-    *   
-
-*   **[A Randomized Trial of Daratumumab, Dexamethasone and Cyclophosphamide with or without Pomalidomide in Relapsed Myeloma.](https://pubmed.ncbi.nlm.nih.gov/43197973/)** (PMID: 43197973)
-    *   **摘要总结（4–6句）**
-    *   该随机II期研究纳入120例复发难治性多发性骨髓瘤（RRMM）患者，比较达雷妥尤单抗+环磷酰胺+地塞米松+泊马度胺四联方案（DCdP）与达雷妥尤单抗+环磷酰胺+地塞米松三药方案、进展后再加泊马度胺（DCd+P）的策略。主要终点无进展生存期（PFS）在DCdP组为31.
-
-*   **[Competitive Antagonists of the Parathyroid Hormone Receptor 1 Identified through Docking Calculations to an Inactive Receptor Conformation.](https://pubmed.ncbi.nlm.nih.gov/43197930/)** (PMID: 43197930)
-    *   
-
-*   **[Sudden Cardiac Arrests During Italian Marathons and Half Marathons: Findings From the Nationwide ITAL-RACE Registry.](https://pubmed.ncbi.nlm.nih.gov/43197919/)** (PMID: 43197919)
+*   **[Endovascular Thrombectomy vs Medical Management for Acute Vertebrobasilar Tandem Artery Lesions.](https://pubmed.ncbi.nlm.nih.gov/43204811/)** (PMID: 43204811)
     *   **简明中文总结（4–6句）**
-    *   该研究基于意大利全国马拉松/半程马拉松登记（ITAL-RACE），纳入2000年1月至2026年6月官方组织的2149场赛事、3012755名完赛者，系统识别并独立裁定26例耐力跑相关心脏骤停（SCA）。总体SCA发生率为0.86/10万名完赛者，所有事件均发生于男性运动员（中位年龄49岁），84%发生在比赛最后四分之一程或完赛后即刻，总体生存率仅26.9%。单因素分析显示马拉松距离、男性完赛者比例和累计爬升与SCA发生率相关；多因素校正后，仅男性比例（每增加10%的aIRR 1.045）和累计爬升（每增加10米的aIRR 1.080）为独立预测因素。研究提示赛事SCA虽罕见但致死率高，高爬升赛道和男性参与者比例较高者需加强医疗准备。该摘要未直接评估药物干预
+    *   该前瞻性多中心中国注册研究纳入639例急性椎基底动脉串联病变（VBTL）卒中患者，比较血管内取栓（EVT，n=435）与单纯药物治疗（MM，n=204）的90天功能结局。结果显示，EVT组90天mRS 0–3比例显著高于MM组（43.0% vs 17.2%），多
 
-*   **[Pharmacist-led structured medication review in prison primary care: clinical significance of interventions.](https://pubmed.ncbi.nlm.nih.gov/43197918/)** (PMID: 43197918)
+*   **[Prevalence of Chronic Kidney Disease and Risk Factor Control Among US Adults, 2017-2023.](https://pubmed.ncbi.nlm.nih.gov/43204803/)** (PMID: 43204803)
+    *   **简明中文总结（5句）**
+    *   该横断面研究基于2017–2023年美国NHANES成年参与者（n=13,803，代表约2.278亿美国成人），评估慢性肾脏病（CKD）患病率、知晓率及危险因素控制情况。结果显示，实验室证据支持的CKD患病率为14.0%，约每7名美国成人中1人患病。在G1–G4期CKD成人中，仅12.2%自报知晓CKD，仅33.2%同时达到血压<120 mmHg、HbA1c
+
+*   **[Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial.](https://pubmed.ncbi.nlm.nih.gov/43204792/)** (PMID: 43204792)
     *   
 
-*   **[Safety profile of durvalumab and tremelimumab for hepatocellular carcinoma: manageable but be careful.](https://pubmed.ncbi.nlm.nih.gov/43197917/)** (PMID: 43197917)
-    *   **中文总结（4–6句）**
-    *   该叙述性综述聚焦不可切除或晚期肝细胞癌（HCC）一线免疫治疗方案STRIDE（度伐利尤单抗联合替西木单抗）的安全性。基于HIMALAYA试验，该方案可改善长期生存，但其免疫相关不良事件（irAEs）的临床相关性值得重视。综述强调需充分认识潜在不良反应，并重视治疗连续性与患者依从性，以避免因毒性导致治疗中断、优化治疗获益。作者指出，目前仍需更多真实世界研究来更好地刻画irAEs在日常临床实践中的影响。总体而言，该文为STRIDE方案的安全性监测和临床管理提供了综述性框架，而非新的疗效证据。
+*   **[Evaluation of Large Language Model Performance in China's Stomatology Attending Physician Qualification Examination: Cross-Sectional Comparative Study.](https://pubmed.ncbi.nlm.nih.gov/43204779/)** (PMID: 43204779)
+    *   这篇研究系统评估了6个主流大语言模型在中国口腔主治医师资格考试模拟题上的表现，采用400题、3轮独立测试，从准确性、一致性和错误模式三个维度进行量化分析。结果显示，顶级模型（DeepSeek-V3.2、Gemini 3.0 Pro、Doubao-Seed-2.0-Pro）中位分为310–320，组内相关系数为0.73–0.79，基础知识题准确率超过80%，但病例分析题正确率仅约50%（GEE系数=-0.318，P<.001），提示多条件临床推理仍是瓶颈
+
+*   **[Profiles of Generative AI Use and Perceptions Among Health Professional Students During Clinical Placements: Secondary Analysis of a Cross-Sectional Online Survey.](https://pubmed.ncbi.nlm.nih.gov/43204772/)** (PMID: 43204772)
+    *   **摘要总结（5句）**
+    *   1. 该研究对388名医学、药学、护理、助产和物理治疗学生进行横断面二次分析，考察临床实习中使用生成式AI（GenAI）及感知与自感GenAI成熟度、职业之间的关系。
+    *   2. 52.6%的受访者报告在临床实习中使用GenAI；自感成熟度每提高1级，使用几率显著增加（调整OR=2.76），预测使用概率从17.7%升至80.4%。
+    *   3. 调整后，成熟度与“
+
+*   **[Surgical Aortic Valve Replacement compared to Transcatheter Aortic Valve Replacement in Patients With Low Flow, Low Gradient Aortic Stenosis: A Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43204761/)** (PMID: 43204761)
+    *   
+
+*   **[Spherical Nucleic Acid Lipid Nanostructures with TLR9 and cGAS-STING Agonists Enable Synergistic Antitumor Immunity.](https://pubmed.ncbi.nlm.nih.gov/43204758/)** (PMID: 43204758)
+    *   **摘要总结（5句）**
+    *   1. cGAS-STING与TLR9通路是核酸感应介导先天免疫激活的重要靶点，但核酸类激动剂稳定性差、药代动力学不佳，且多激动剂协同递送策略仍不足。
+    *   2. 作者构建了双载脂质纳米颗粒球形核酸（Dual-LNP-SNAs），将cGAS-STING激动剂ISD封装于LNP核心、TLR
+
+*   **[The chemical composition of the aerial parts' essential oil of a totally unexplored Omani Teucrium species: Teucrium nummulariifolium Baker.](https://pubmed.ncbi.nlm.nih.gov/43204757/)** (PMID: 43204757)
+    *   **摘要总结（约5句）**
+    *   本研究首次采用GC-MS分析阿曼特有且此前未研究的唇形科植物 *Teucrium nummulariifolium* Baker 精油化学成分。该精油以倍半萜烃为主（61.76%），主要成分为较罕见的α-panasinsen（14.08%），以及β-caryophyllene（7.33%）、γ-gurjunene（7.27%）、(E)-α-bergamotene（5.55%）和γ-muurolene（5.47%）。含氧倍半萜占16.42%，其中仅α-cadinol（4.73%）较值得关注。作者还比较了 *Teucrium* 属 *Polium* 组 *Rotundifolia* 亚组其他分类群精油组成
+
+*   **[Growth-Coupled Sequence-Activity Mapping Recalibrates a Pretrained Model for Membrane-Active Peptide Design.](https://pubmed.ncbi.nlm.nih.gov/43204756/)** (PMID: 43204756)
+    *   
+
+*   **[Insights Into AI in Medical Education and Future Practice Among Saudi Medical Students: Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43204736/)** (PMID: 43204736)
+    *   **摘要总结（约5句）**
+    *   该研究于2025年5—6月在沙特31所大学455名医学生中开展横断面调查，检验其关于AI在医学教育和未来临床实践看法的22项问卷的因子
+
+*   **[Holding the shape-shifter.](https://pubmed.ncbi.nlm.nih.gov/43204705/)** (PMID: 43204705)
+    *   
+
+*   **[Unlocking drug resistance in epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43204704/)** (PMID: 43204704)
+    *   
+
+*   **[mRNAs undergo 5' nucleotide additions in response to UTP fluctuations.](https://pubmed.ncbi.nlm.nih.gov/43204700/)** (PMID: 43204700)
+    *   
+
+*   **[RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense.](https://pubmed.ncbi.nlm.nih.gov/43204691/)** (PMID: 43204691)
+    *   **摘要总结（5句）**
+    *   1. III-E型CRISPR-Cas系统可将靶RNA识别与Csx29介导的蛋白水解偶联，但其触发抗噬菌体防御的机制尚不清楚。
+    *   2. 本研究在脱硫杆菌科细菌中发现一条新的III-E通路：Cas7-11
+
+*   **[Polyamine dysregulation causes resistance to sodium channel-targeting antiseizure medications.](https://pubmed.ncbi.nlm.nih.gov/43204674/)** (PMID: 43204674)
+    *   **摘要总结（约4-6句）**
+    *   全球癫痫患者超过6500万，约30%患者即使接受药物治疗仍无法控制发作。该研究发现多胺代谢异常是常用钠通道靶向抗癫痫药耐药的重要机制：精胺合酶（SMS）表达降低导致代谢物N1-乙酰亚精胺积累，后者干扰药物与电压门控Na+通道结合，从而削弱药物的抑制作用。在人和小鼠模型中恢复SMS表达可重新恢复药物敏感性。研究揭示了细胞代谢与抗癫痫药分子作用之间的意外联系，说明代谢改变可使已确立的治疗靶点产生耐药。靶向该机制有望为药物难治性癫痫恢复治疗反应提供新策略。
     *   
     *   **创新性总结**
-    *   - 将STRIDE方案的安全性作为独立主题系统梳理，突出irAEs对治疗连续性和依从性的影响。
-    *   - 强调真实世界证据不足，提出需进一步明确irAEs在日常实践中的发生与影响。
-    *   
-    *   **药学启示**
-    *   - 药师应参与STRIDE治疗患者的irAEs监测、分级评估和用药教育，提高早期识别与报告。
-    *   - 关注因免疫毒性导致的停药或减量风险，协助维持治疗连续性和依从性。
-    *   - 结合真实世界数据开展药物警戒
+    *   - 将多胺代谢异常（SMS下调及N1-乙酰亚精胺积累）与钠通道抗癫痫药耐药直接关联。
+    *   - 揭示代谢物可通过干扰药物-靶点结合而削弱药效，
 
-*   **[Embedding research within pharmacy roles: a content analysis of job descriptions and development of exemplar research descriptors.](https://pubmed.ncbi.nlm.nih.gov/43197915/)** (PMID: 43197915)
+*   **[Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework.](https://pubmed.ncbi.nlm.nih.gov/43204638/)** (PMID: 43204638)
+    *   
+
+*   **[Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence.](https://pubmed.ncbi.nlm.nih.gov/43204634/)** (PMID: 43204634)
     *   **简明中文总结（4–6句）**
-    *   该研究对英国NHS招聘网站上的药房岗位说明书进行横断面定性文档内容分析，并按五个薪酬等级分层抽样，以评估研究职责在药房岗位中的体现程度。结果显示，研究职责在药师Band 6/7岗位中占71%，但在Band 8a降至58%、Band 8b/8c降至32%；药房技师亦呈类似下降趋势（Band 4/5为44%，Band 6/7为21%）。对24份岗位说明书中162条研究描述符的分析发现，其覆盖NHS England多专业
+    *   该文指出，人工智能虽使科学软件原型可在数小时内完成，但编码只是工具开发的一环，开发者仍须证明需求、提出可检验的科学主张、验证生物学有效性、进行公平基准测试、说明局限并持续维护。作者提出“计算生物学垃圾（computational biology slop）”一词，指缺乏需求、有效性、附加值、局限性或连续性证据而发布的工具，这会导致冗余软件、弱验证方法和废弃仓库的累积
 
-*   **[Dietary flavonol intake and a medication-based indicator of Alzheimer disease in U.S. adults: a survey-weighted NHANES analysis with complementary kaempferol evaluation.](https://pubmed.ncbi.nlm.nih.gov/43197899/)** (PMID: 43197899)
-    *   **
+*   **[Analysis of gabapentinoid adverse drug reaction and misuse reported through social media posts: A feasibility study.](https://pubmed.ncbi.nlm.nih.gov/43204632/)** (PMID: 43204632)
+    *   **摘要总结：**
+    *   该研究回顾性分析了2012年1月至2022年9月X平台上的加巴喷丁类相关帖子，利用SafeRx的自然语言处理（NLP）引擎识别潜在药物不良反应（ADR）和误用信号。共识别9726条相关帖子，8623条（88.6%）纳入分析；其中6024条（69.9%）提示存在ADR，最常见为神经系统ADR（2283条，37.9%）。故意误用见于327条（5.4%），以非治疗性误用最常见（195条，59.6%）；1257条（14.6%）讨论加巴喷丁类与其他药物/物质合用。研究提示，社交媒体NLP可从患者视角识别大量加巴喷丁类潜在ADR及误用信号，
 
-*   **[Immune activation occurs during broadly neutralizing antibody-mediated HIV suppression before postintervention control.](https://pubmed.ncbi.nlm.nih.gov/43197875/)** (PMID: 43197875)
-    *   **简明中文总结（4–6句）**
-    *   该研究基于一项临床试验：10例接受ART的HIV感染者在使用两种广谱中和抗体（bNAb）等免疫治疗后进行分析性治疗中断（ATI）。在bNAb仍控制病毒复制、血浆病毒尚未
-
-*   **[Tissue-adhesive hydrogels sustain chemoimmunotherapy release to treat brain tumors in mice by stimulating innate and adaptive immunity.](https://pubmed.ncbi.nlm.nih.gov/43197874/)** (PMID: 43197874)
+*   **[PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers.](https://pubmed.ncbi.nlm.nih.gov/43204631/)** (PMID: 43204631)
+    *   **摘要总结（中文）**
+    *   该研究针对肿瘤浸润淋巴细胞（TIL）过继细胞治疗（ACT-TIL）需体外扩增自体TIL并回输的特点，开发了机器学习模型PETIL，用于预测膀胱癌切除标本能否成功扩增TIL。研究回顾性纳入Moffitt癌症中心膀胱癌患者数据，整合人口学、临床及标本生物学特征，寻找最小但稳健的预测特征组合。PETIL采用随机森林筛选特征、支持向量机确定分类超参数，并用Matthews相关系数调整不平衡数据的决策阈值。测试队列AUC为0.740，提示该模型对中等规模数据具有较好的预测性能。其关键意义在于可在诊断时辅助筛选可能受益于ACT-TIL的患者，并避免对TIL无法扩增者造成高额费用和治疗延误。
     *   
-
-*   **[A dual-targeting peptide polymer targets anthrax by acting on multiple life stages and inhibiting toxin-mediated immune evasion.](https://pubmed.ncbi.nlm.nih.gov/43197873/)** (PMID: 43197873)
-    *   **摘要总结（4–6句）**
-    *   炭疽芽孢杆菌感染传染性强、病死率高，传统抗生素虽在早期给药时有效，但主要作用于繁殖体，难以清除毒素和休眠芽孢。该研究提出“一石四鸟”策略，采用宿主防御肽模拟肽聚合物同时攻击病原体多个生活阶段和毒力因素。通过体外抗菌及细胞毒性筛选，获得最优肽聚合物DLL90BLG10；其通过双靶作用于DNA和呼吸链触发致死性ROS，进而清除繁殖体和萌发芽孢，并抑制产孢及炭疽毒素生成。该聚合物还可减弱多种致病表型且不诱导抗菌耐药
-
-*   **[Glutamatergic neuron-associated adenosine deficits are a feature of human epilepsy and targetable by deep brain stimulation in mice.](https://pubmed.ncbi.nlm.nih.gov/43197872/)** (PMID: 43197872)
-    *   **简明中文总结：**
-    *   该研究围绕腺苷信号将细胞能量状态与神经元兴奋性耦联这一机制，探讨其在人类药物难治性癫痫（DRE）中的细胞基础及前丘脑深部脑刺激（ANT-DBS）是否调控该通路。多组学分析发现，在多种DRE亚型的皮层、海马和杏仁核中，谷氨酸能神经元存在保守的腺苷相关缺陷，以ADORA1下调为标志；Patch-seq显示ADORA1低表达的谷氨酸能神经元具有代谢应激转录特征、动作电位波形改变及
-
-*   **[Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application.](https://pubmed.ncbi.nlm.nih.gov/43197871/)** (PMID: 43197871)
-    *   
-
-*   **[SARS-CoV-2 spike protein impairs CD4+ T cell function in the lungs of patients with severe COVID-19.](https://pubmed.ncbi.nlm.nih.gov/43197870/)** (PMID: 43197870)
-    *   **摘要总结（中文，约4–6句）**
-    *   该研究探讨重症COVID-19中CD4+ T细胞免疫功能缺陷的机制，发现患者支气管肺泡灌洗液来源的CD4+ T细胞无法形成免疫突触，也不能有效辅助B细胞产生抗体。体外实验显示，SARS-CoV-2刺突蛋白无论以可溶性、脂质体相关还是假病毒形式存在，均足以抑制免疫突触形成并重现该功能障碍。这种免疫逃逸在ACE2结合型冠状病毒中具有保守性，并可被阻断刺突蛋白与CD4+ T细胞ACE2受体结合的特异性抗体所中和。健康人CD4+ T细胞暴露于无细胞BAL液后也可出现类似抑制，并可被刺突蛋白特异性抗体逆转。研究据此提出，刺突蛋白与CD4+ T细胞ACE2结合介导的免疫逃逸是重症COVID-19免疫失调的重要机制，为解释重症疾病中的异常
-
-*   **[HucMSC-derived sEV-associated miR-375-3p drives potential endocrine precursor differentiation to islets via Hippo/YAP1 in diabetic mice.](https://pubmed.ncbi.nlm.nih.gov/43197865/)** (PMID: 43197865)
-    *   **摘要总结（4–6句）**
-    *   1. 该研究针对β细胞再生细胞疗法在安全性、免疫排斥和可扩展性上的转化瓶颈，评估人脐带间充质干细胞（Huc-MSC）来源小细胞外囊泡（sEVs）作为无细胞替代策略。
-    *   2. 在糖尿病小鼠中，Huc-MSC-sEVs可有效改善高血糖并维持胰岛结构完整性，营造有利于β细胞恢复的微环境。
-    *   3. 单核转录组分析揭示从Foxj1+导管细胞向内分泌祖细胞过渡的再生连续谱，且s
+    *   **创新性总结**
+    *   - 针对中等样本量
 
 
 <!-- DAILY_PAPERS_END -->
