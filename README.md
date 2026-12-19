@@ -12,113 +12,102 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-18
-*Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-19
+*Fetched and summarized 24 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Perceived Usability and Workload of Medication Adherence Technologies: Usability Study Among Older Adults With Diverse Capabilities.](https://pubmed.ncbi.nlm.nih.gov/43204876/)** (PMID: 43204876)
-    *   **简明总结（5句）**
-    *   1. 该研究纳入96名社区老年人（平均75.1岁，89.6%为常规用药者），评估13种市售药物依从性技术（MATs，如自动分药器、带报警药盒、智能设备）的可用性、有用性、易用性、易学性、满意度和工作负荷。
-    *   2. 不同MATs的感知可用性（SUS调整均值33.5–69.4/100）和工作负荷（NASA-TLX调整均值26.0–80.4
-
-*   **[Comparing the Effects on Glycemic Control of mHealth Interventions Incorporating Human-Delivered or Automated Personalized Physical Activity Guidance Among Adults With Type 2 Diabetes: Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43204863/)** (PMID: 43204863)
-    *   
-
-*   **[Effectiveness of In-Clinic Sharing of Mobile Patient-Generated Health Data for Lifestyle Guidance Among Outpatients With Noncommunicable Diseases: Pragmatic Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43204862/)** (PMID: 43204862)
-    *   **简明总结（6句）**
-    *   该多中心、开放标签、实用性随机对照试验纳入212例40岁以上、规律就诊的糖尿病/高血压/血脂异常门诊患者，评估在移动PGHD应用（Health Diary）基础上，于门诊就诊时向临床医生共享患者生成健康数据（PGHD）对生活方式指导的效果。两组均使用app自动获取步数并手动录入血压、体重；干预组在就诊时由医患共同查看平板上的PGHD并进行指导，对照组接受常规
-
-*   **[Efficacy and Safety of Tanyutongzhi Antihypertensive Decoction in Patients With High-Normal Blood Pressure: Protocol for a Double-Blind Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43204839/)** (PMID: 43204839)
-    *   **简明中文总结（约5句）：**
-    *   该文报道了一项多中心、双盲、安慰剂对照随机对照试验的设计与实施进展，旨在评估降压中药复方痰瘀通治（TYTZ）对正常高值血压（HNBP）患者的疗效与安全性。研究纳入166例HNBP患者，按1:1随机接受TYTZ或安慰剂治疗3个月，并随访1年；主要结局为降压疗效，次要结局包括1年降压疗效、进展为高血压的比例、中医证候积分及血脂水平，同时系统监测安全性指标。截至2026年
-
-*   **[Clinician Access to Clinical Documents in a Portuguese Hospital Using Routine Electronic Health Record Audit Logs: Retrospective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43204837/)** (PMID: 43204837)
-    *   
-
-*   **[Promoting the Mental Health of Black Children in Alberta: Protocol for Participatory Action Research.](https://pubmed.ncbi.nlm.nih.gov/43204835/)** (PMID: 43204835)
-    *   **简明中文总结（4-6句）**
-    *   该论文介绍了一项在加拿大阿尔伯塔省开展的参与式行动研究（PAR）方案，旨在与黑人父母和儿童共同制定促进黑人儿童心理健康的策略。研究基于交叉性、跨国主义和后殖民女性主义理论，采用半结构化访谈（对7-13岁儿童使用适龄艺术方法）和社区主导的对话圈两种方法。访谈数据收集于2025年11月至2026年3月完成，共纳入44名参与者（20名黑人父母、24名黑人儿童），截至2026年8月已完成编码并正在进行主题分析；对话圈预计2027年1月启动。该研究预期提供定性见解，支持开发社区知情且文化响应性的心理健康促进策略、政策和服务。与药物科学的相关性在于：其关注传统知识与西方医学知识的整合，可为文化响应性药学服务、心理健康干预中的药物依从性支持及种族差异化用药沟通提供依据。
-    *   
-    *   **创新性总结**
-    *   - 采用参与式行动
-
-*   **[Endovascular Thrombectomy vs Medical Management for Acute Vertebrobasilar Tandem Artery Lesions.](https://pubmed.ncbi.nlm.nih.gov/43204811/)** (PMID: 43204811)
-    *   **简明中文总结（4–6句）**
-    *   该前瞻性多中心中国注册研究纳入639例急性椎基底动脉串联病变（VBTL）卒中患者，比较血管内取栓（EVT，n=435）与单纯药物治疗（MM，n=204）的90天功能结局。结果显示，EVT组90天mRS 0–3比例显著高于MM组（43.0% vs 17.2%），多
-
-*   **[Prevalence of Chronic Kidney Disease and Risk Factor Control Among US Adults, 2017-2023.](https://pubmed.ncbi.nlm.nih.gov/43204803/)** (PMID: 43204803)
+*   **[The Research-Implementation Gap in Digital Therapeutics Economic Value: Mixed Methods Study.](https://pubmed.ncbi.nlm.nih.gov/43211181/)** (PMID: 43211181)
     *   **简明中文总结（5句）**
-    *   该横断面研究基于2017–2023年美国NHANES成年参与者（n=13,803，代表约2.278亿美国成人），评估慢性肾脏病（CKD）患病率、知晓率及危险因素控制情况。结果显示，实验室证据支持的CKD患病率为14.0%，约每7名美国成人中1人患病。在G1–G4期CKD成人中，仅12.2%自报知晓CKD，仅33.2%同时达到血压<120 mmHg、HbA1c
+    *   该研究聚焦数字治疗（DTx）研究者与实施
 
-*   **[Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial.](https://pubmed.ncbi.nlm.nih.gov/43204792/)** (PMID: 43204792)
+*   **[Reversible, Orally Bioavailable Small-Molecule Inhibitors Occupy the Substrate Tunnel of the Thioesterase Domain of Fatty Acid Synthase.](https://pubmed.ncbi.nlm.nih.gov/43211170/)** (PMID: 43211170)
     *   
 
-*   **[Evaluation of Large Language Model Performance in China's Stomatology Attending Physician Qualification Examination: Cross-Sectional Comparative Study.](https://pubmed.ncbi.nlm.nih.gov/43204779/)** (PMID: 43204779)
-    *   这篇研究系统评估了6个主流大语言模型在中国口腔主治医师资格考试模拟题上的表现，采用400题、3轮独立测试，从准确性、一致性和错误模式三个维度进行量化分析。结果显示，顶级模型（DeepSeek-V3.2、Gemini 3.0 Pro、Doubao-Seed-2.0-Pro）中位分为310–320，组内相关系数为0.73–0.79，基础知识题准确率超过80%，但病例分析题正确率仅约50%（GEE系数=-0.318，P<.001），提示多条件临床推理仍是瓶颈
+*   **[Investigating sex differences in a 3D bioengineered human skeletal muscle platform.](https://pubmed.ncbi.nlm.nih.gov/43211168/)** (PMID: 43211168)
+    *   **摘要总结（4–6句）**
+    *   该研究首次在由健康男性和女性供体构建的3D骨骼肌中系统表征性别相关差异，并发现3D培养仍保留体内骨骼肌的性别二态性特征。研究评估了肌节形成、纤维类型、收缩功能及肌肉代谢蛋白，并在3D渗透化纤维中首次报告钙诱导收缩测量。结果显示，男女纤维在钙敏感性和最大比力等方面无明显差异，但女性纤维的力再发展速率（Ktr）较慢；电刺激结合数字图像相关分析也未显示显著性别差异。尽管收缩表现差异较小，女性3D肌肉中I型纤维比例更高，线粒体融合及转录相关蛋白水平升高。作者认为，3D骨骼肌保留
 
-*   **[Profiles of Generative AI Use and Perceptions Among Health Professional Students During Clinical Placements: Secondary Analysis of a Cross-Sectional Online Survey.](https://pubmed.ncbi.nlm.nih.gov/43204772/)** (PMID: 43204772)
-    *   **摘要总结（5句）**
-    *   1. 该研究对388名医学、药学、护理、助产和物理治疗学生进行横断面二次分析，考察临床实习中使用生成式AI（GenAI）及感知与自感GenAI成熟度、职业之间的关系。
-    *   2. 52.6%的受访者报告在临床实习中使用GenAI；自感成熟度每提高1级，使用几率显著增加（调整OR=2.76），预测使用概率从17.7%升至80.4%。
-    *   3. 调整后，成熟度与“
+*   **[Checkmate for CHK2: Discovery of First-in-Class Covalent CHK2 Inhibitors with High Potency and Selectivity.](https://pubmed.ncbi.nlm.nih.gov/43211165/)** (PMID: 43211165)
+    *   **简明总结：**
+    *   CHK2是DNA损伤反应的重要调控因子，也是备受关注的治疗靶点，但缺乏强效、选择性化学探针限制了其生物学和治疗潜力研究。现有非共价CHK2抑制剂激酶选择性有限，且尚无选择性共价CHK2抑制剂报道。该研究报道了共价抑制剂(R)-12b，可选择性靶向富甘氨酸环（P-loop）P3位点的Cys231。结构研究显示其具有独特结合模式，并伴随
 
-*   **[Surgical Aortic Valve Replacement compared to Transcatheter Aortic Valve Replacement in Patients With Low Flow, Low Gradient Aortic Stenosis: A Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43204761/)** (PMID: 43204761)
+*   **[Integrated Platform for Adaptive Spoilage Monitoring of Food and Pharmaceuticals Using Smart Polymer Chemosensors.](https://pubmed.ncbi.nlm.nih.gov/43211162/)** (PMID: 43211162)
+    *   **简明总结（
+
+*   **[Discovery of LCPU-329: A Phthalazinone-Based GSPT1 Molecular Glue Degrader with Superior Oral Bioavailability and Durable Tumor Regression Enabled by MD Guided Scaffold Hopping.](https://pubmed.ncbi.nlm.nih.gov/43211161/)** (PMID: 43211161)
     *   
 
-*   **[Spherical Nucleic Acid Lipid Nanostructures with TLR9 and cGAS-STING Agonists Enable Synergistic Antitumor Immunity.](https://pubmed.ncbi.nlm.nih.gov/43204758/)** (PMID: 43204758)
-    *   **摘要总结（5句）**
-    *   1. cGAS-STING与TLR9通路是核酸感应介导先天免疫激活的重要靶点，但核酸类激动剂稳定性差、药代动力学不佳，且多激动剂协同递送策略仍不足。
-    *   2. 作者构建了双载脂质纳米颗粒球形核酸（Dual-LNP-SNAs），将cGAS-STING激动剂ISD封装于LNP核心、TLR
-
-*   **[The chemical composition of the aerial parts' essential oil of a totally unexplored Omani Teucrium species: Teucrium nummulariifolium Baker.](https://pubmed.ncbi.nlm.nih.gov/43204757/)** (PMID: 43204757)
-    *   **摘要总结（约5句）**
-    *   本研究首次采用GC-MS分析阿曼特有且此前未研究的唇形科植物 *Teucrium nummulariifolium* Baker 精油化学成分。该精油以倍半萜烃为主（61.76%），主要成分为较罕见的α-panasinsen（14.08%），以及β-caryophyllene（7.33%）、γ-gurjunene（7.27%）、(E)-α-bergamotene（5.55%）和γ-muurolene（5.47%）。含氧倍半萜占16.42%，其中仅α-cadinol（4.73%）较值得关注。作者还比较了 *Teucrium* 属 *Polium* 组 *Rotundifolia* 亚组其他分类群精油组成
-
-*   **[Growth-Coupled Sequence-Activity Mapping Recalibrates a Pretrained Model for Membrane-Active Peptide Design.](https://pubmed.ncbi.nlm.nih.gov/43204756/)** (PMID: 43204756)
+*   **[Treatment Adaptation in Multiple Sclerosis: A Biology-Guided and Biomarker-Guided Clinical Framework.](https://pubmed.ncbi.nlm.nih.gov/43211150/)** (PMID: 43211150)
     *   
 
-*   **[Insights Into AI in Medical Education and Future Practice Among Saudi Medical Students: Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43204736/)** (PMID: 43204736)
-    *   **摘要总结（约5句）**
-    *   该研究于2025年5—6月在沙特31所大学455名医学生中开展横断面调查，检验其关于AI在医学教育和未来临床实践看法的22项问卷的因子
+*   **[Deletion of the small GTPase Rab7 in the Nephron causes cystic kidney disease in mice.](https://pubmed.ncbi.nlm.nih.gov/43211149/)** (PMID: 43211149)
+    *   **简明中文总结（6句）**
+    *   多囊肾病（PKD）是一组异质性遗传病，以液性囊肿逐渐替代正常肾组织并导致慢性肾病为特征。该研究聚焦晚期内体成熟、自噬和溶酶体降解的关键调控因子Rab7，结合小鼠肾单位特异性敲除、MDCK-II细胞和患者来源肾类器官模型探讨其在肾小管上皮细胞及囊肿形成中的作用。小鼠Rab7敲除导致先天性肾囊肿和肾纤维化，并
 
-*   **[Holding the shape-shifter.](https://pubmed.ncbi.nlm.nih.gov/43204705/)** (PMID: 43204705)
+*   **[Perampanel in refractory and super-refractory status epilepticus: Timing, exposure, and patient selection.](https://pubmed.ncbi.nlm.nih.gov/43211110/)** (PMID: 43211110)
+    *   **简明总结（5句）：**
+    *   该文是一篇批判性综述，基于“持续性癫痫发作导致突触GABA-A受体减少、钙通透性AMPA受体表面表达增加”的机制，评估吡仑帕奈超说明书用于难治性/超级难治性癫痫持续状态的临床前与临床证据。神经重症队列中归因于吡仑帕奈的发作停止率为17%–45%，但系统评价的证据确定性为“极低”。临床用药通常晚至起病数天后、经肠内给药，并常与持续麻醉等方案联用；比较队列中 responder 与 non-responder 的治疗延迟无显著差异，少数测定的血药浓度也不能区分疗效。作者将疗效有限区分为三个混杂问题：治疗延迟、暴露不足
+
+*   **[Porphyromonas gingivalis GroEL Impairs Salivary Gland Organoid Differentiation and Exacerbates Radiation-Induced Gland Dysfunction in Mice.](https://pubmed.ncbi.nlm.nih.gov/43211109/)** (PMID: 43211109)
+    *   **摘要总结（4–6句）**
+    *   该研究探讨牙龈卟
+
+*   **[An Albumin-Targeting High-Affinity Self-Assembled Nanoprobe Overcomes Blood Autofluorescence and Drug Interference for Accurate Urinary Albumin Quantification in Kidney Disease.](https://pubmed.ncbi.nlm.nih.gov/43211048/)** (PMID: 43211048)
     *   
 
-*   **[Unlocking drug resistance in epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43204704/)** (PMID: 43204704)
+*   **[First evidence of Hystrichopsylla talpae ibera (Siphonaptera) as an ectoparasite of the endangered Iberian desman (Galemys pyrenaicus): Morphological, molecular and phylogenetic characterization, pathogen profiling and microbiota analysis.](https://pubmed.ncbi.nlm.nih.gov/43211032/)** (PMID: 43211032)
     *   
 
-*   **[mRNAs undergo 5' nucleotide additions in response to UTP fluctuations.](https://pubmed.ncbi.nlm.nih.gov/43204700/)** (PMID: 43204700)
-    *   
+*   **[Apocynin-Conjugated Polymer Prodrug Micelles Attenuate Microglial Activation In Vitro through pH-Responsive Drug Release.](https://pubmed.ncbi.nlm.nih.gov/43211023/)** (PMID: 43211023)
+    *   **摘要总结（4–6句）**
+    *   该研究针对年龄相关神经退行性疾病中持续小胶质细胞激活所致神经炎症，开发了一种基于阿扑西宁（apocynin）的pH敏感聚合物前药胶束。研究者利用apocynin固有的酮基与PEG-b-聚天冬酰肼嵌段共聚物形成酸不稳定的腙键，自组装得到直径30–40 nm的Apo-M胶束，在生理条件下稳定、在弱酸性胞内环境中响应性释放药物。小鼠
 
-*   **[RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense.](https://pubmed.ncbi.nlm.nih.gov/43204691/)** (PMID: 43204691)
-    *   **摘要总结（5句）**
-    *   1. III-E型CRISPR-Cas系统可将靶RNA识别与Csx29介导的蛋白水解偶联，但其触发抗噬菌体防御的机制尚不清楚。
-    *   2. 本研究在脱硫杆菌科细菌中发现一条新的III-E通路：Cas7-11
+*   **[Neoliquiritin Ameliorates Atopic Dermatitis via Fibroblast CTSK-Type I Collagen Axis.](https://pubmed.ncbi.nlm.nih.gov/43211008/)** (PMID: 43211008)
+    *   **简明总结：**
+    *   该研究探讨甘草活性成分新甘草苷（neoliquiritin）在特应性皮炎（AD）中的作用机制。在MC903诱导的AD小鼠模型中，新甘草苷显著减轻皮肤
 
-*   **[Polyamine dysregulation causes resistance to sodium channel-targeting antiseizure medications.](https://pubmed.ncbi.nlm.nih.gov/43204674/)** (PMID: 43204674)
-    *   **摘要总结（约4-6句）**
-    *   全球癫痫患者超过6500万，约30%患者即使接受药物治疗仍无法控制发作。该研究发现多胺代谢异常是常用钠通道靶向抗癫痫药耐药的重要机制：精胺合酶（SMS）表达降低导致代谢物N1-乙酰亚精胺积累，后者干扰药物与电压门控Na+通道结合，从而削弱药物的抑制作用。在人和小鼠模型中恢复SMS表达可重新恢复药物敏感性。研究揭示了细胞代谢与抗癫痫药分子作用之间的意外联系，说明代谢改变可使已确立的治疗靶点产生耐药。靶向该机制有望为药物难治性癫痫恢复治疗反应提供新策略。
-    *   
-    *   **创新性总结**
-    *   - 将多胺代谢异常（SMS下调及N1-乙酰亚精胺积累）与钠通道抗癫痫药耐药直接关联。
-    *   - 揭示代谢物可通过干扰药物-靶点结合而削弱药效，
+*   **[Drug Design and Discovery Targeting the Surface Binding Pockets of the KRAS Protein.](https://pubmed.ncbi.nlm.nih.gov/43210965/)** (PMID: 43210965)
+    *   **简明总结（4–6句）**
+    *   该综述聚焦KRAS这一长期“不可成药”的癌基因驱动因子，系统梳理其表面结合口袋的结构基础与动态机制，包括P-loop、Switch I、Switch-II口袋（S-IIP）、Switch I/II复合口袋
 
-*   **[Development and evaluation of AI-assisted point-of-care technologies in low- and middle-income countries: An adaptive health needs assessment framework.](https://pubmed.ncbi.nlm.nih.gov/43204638/)** (PMID: 43204638)
-    *   
+*   **[Identification and mechanistic analysis of 2'-fluoro-arabinosyl-pyrimidine nucleosides as effective inhibitors of MPXV.](https://pubmed.ncbi.nlm.nih.gov/43210961/)** (PMID: 43210961)
+    *   **简明总结（4-6句）**
+    *   本研究鉴定出核苷类似物2'-氟-5-甲基-β-D-阿拉伯呋喃糖基尿嘧啶（化合物2a）为猴痘病毒（MPXV）复制的强效抑制剂，EC50为0.42 µM，且细胞毒性低（CC50≥100 µM）。机制上，2a的磷酸化产物2a-TP与dNTP竞争掺入病毒DNA，从而抑制病毒DNA合成；冷冻电镜解析MPXV DNA聚合酶复合物与2a-TP的结构，为其抑制机制和特异性提供了结构基础。2a对多种正痘病毒具有广谱活性，并在MPXV感染小鼠暴露后模型中显示良好疗效，包括感染后3天开始的延迟治疗仍可提高生存率、降低肺部病毒载量并减轻肺病理。其脂溶性前药
 
-*   **[Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence.](https://pubmed.ncbi.nlm.nih.gov/43204634/)** (PMID: 43204634)
+*   **[Hydrazide-Based Drug Design: A Comprehensive Review on the Application of This Privileged Scaffold.](https://pubmed.ncbi.nlm.nih.gov/43210948/)** (PMID: 43210948)
+    *   **摘要简明总结（5句）：**
+    *   该综述指出，酰肼基团（–C(O)–NR1–NR2R3）在已批准药物中仍较少见，主要受历史肝毒性及其他不良反应担忧限制。随着酰肼类药物的作用机制逐渐阐明，其结构优势重新受到药物研究者关注，合理引入酰肼基团已成为药物设计的重要策略。文章系统总结了当前临床使用的酰肼类药物、酰肼基团的代谢转归（以代表性药物为例），以及该
+
+*   **[Paeonia veitchii Lynch (Chuanchishao): a systematic review integrating traditional textual research, phytochemistry, pharmacology, and quality control.](https://pubmed.ncbi.nlm.nih.gov/43210945/)** (PMID: 43210945)
+    *   **简明中文总结（5句）**
+    *   该综述系统整合了川赤芍（*Paeonia veitchii* Lynch，赤芍道地药材主要基原）的文献、植物学、植物化学、药理学、生物合成及质量控制资料。芍药苷和没食子酸是主要活性标志物，具有心血管保护、神经保护、抗炎、抗氧化、抗抑郁、抗肿瘤及免疫调节等作用，涉及PI3K/Akt、AMPK/mTOR、MAPK和NF-κB通路。其生物合成途径已部分阐明。仅以芍药苷作为质控指标不能可靠区分川赤芍与北赤芍（*P. lactiflora*），需采用多成分定量、指纹图谱、化学计量学及分子鉴定。ITS系统发育分析显示两物种亲缘关系较近。上述发现对赤芍基原鉴别、质量标志物选择及多靶点药理评价具有直接药物科学意义
+
+*   **[Variable-Angle Locking Plate Fixation of Periprosthetic Patella Fractures with Extensor Mechanism Disruption: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43210943/)** (PMID: 43210943)
     *   **简明中文总结（4–6句）**
-    *   该文指出，人工智能虽使科学软件原型可在数小时内完成，但编码只是工具开发的一环，开发者仍须证明需求、提出可检验的科学主张、验证生物学有效性、进行公平基准测试、说明局限并持续维护。作者提出“计算生物学垃圾（computational biology slop）”一词，指缺乏需求、有效性、附加值、局限性或连续性证据而发布的工具，这会导致冗余软件、弱验证方法和废弃仓库的累积
+    *   该文报道1例88岁女性全膝关节置换术后髌骨表面置换假体周围骨折，伴伸膝装置中断；影像显示骨折轻度移位且髌骨假体组件稳定。术中将撕脱骨块用骨水泥固定至对侧骨折块的聚乙烯组件，以产生骨折块间加压，并辅以前方可变角度锁定钢板固定。术后12个月患者无疼痛、无需助行器行走、膝关节活动度完全恢复，且无内固定失败。作者认为该技术可能为伴伸膝装置中断的髌骨假体周围骨折提供可靠固定并促进早期
 
-*   **[Analysis of gabapentinoid adverse drug reaction and misuse reported through social media posts: A feasibility study.](https://pubmed.ncbi.nlm.nih.gov/43204632/)** (PMID: 43204632)
-    *   **摘要总结：**
-    *   该研究回顾性分析了2012年1月至2022年9月X平台上的加巴喷丁类相关帖子，利用SafeRx的自然语言处理（NLP）引擎识别潜在药物不良反应（ADR）和误用信号。共识别9726条相关帖子，8623条（88.6%）纳入分析；其中6024条（69.9%）提示存在ADR，最常见为神经系统ADR（2283条，37.9%）。故意误用见于327条（5.4%），以非治疗性误用最常见（195条，59.6%）；1257条（14.6%）讨论加巴喷丁类与其他药物/物质合用。研究提示，社交媒体NLP可从患者视角识别大量加巴喷丁类潜在ADR及误用信号，
+*   **[Commensal skin mites enhance the anticancer effect of immune checkpoint blockade through virtual memory T cells.](https://pubmed.ncbi.nlm.nih.gov/43210907/)** (PMID: 43210907)
+    *   **简明总结（4–6句）**
+    *   该研究在具有复杂自然微生物群的“wildling”小鼠中发现，皮肤共生螨可将对免疫检查点阻断（ICB）耐药的肿瘤转化为ICB应答肿瘤。机制上，螨诱导健康皮肤产生稳态IL-15，进而驱动CD49d⁻虚拟记忆T（T_VM）细胞在引流淋巴结及全身选择性扩增和功能增强。ICB治疗期间，CXCR3⁺ CD8⁺ T_VM细胞经CXCL9/CXCL10趋化被募集至肿瘤，并通过IFN-γ发挥抗肿瘤作用。研究由此揭示了一条依赖共生微生物的免疫调控通路：通过全身扩增和招募CD8⁺ T_VM细胞来塑造抗肿瘤免疫并决定ICB反应性
 
-*   **[PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers.](https://pubmed.ncbi.nlm.nih.gov/43204631/)** (PMID: 43204631)
-    *   **摘要总结（中文）**
-    *   该研究针对肿瘤浸润淋巴细胞（TIL）过继细胞治疗（ACT-TIL）需体外扩增自体TIL并回输的特点，开发了机器学习模型PETIL，用于预测膀胱癌切除标本能否成功扩增TIL。研究回顾性纳入Moffitt癌症中心膀胱癌患者数据，整合人口学、临床及标本生物学特征，寻找最小但稳健的预测特征组合。PETIL采用随机森林筛选特征、支持向量机确定分类超参数，并用Matthews相关系数调整不平衡数据的决策阈值。测试队列AUC为0.740，提示该模型对中等规模数据具有较好的预测性能。其关键意义在于可在诊断时辅助筛选可能受益于ACT-TIL的患者，并避免对TIL无法扩增者造成高额费用和治疗延误。
+*   **[Insulin-like peptide secretion is mediated by peroxisome-Golgi interplay.](https://pubmed.ncbi.nlm.nih.gov/43210891/)** (PMID: 43210891)
+    *   
+
+*   **[Strain-release-enabled regioselective skeletal reorganization of methylenecyclobutanes for distal dicarbofunctionalization.](https://pubmed.ncbi.nlm.nih.gov/43210884/)** (PMID: 43210884)
+    *   该文针对远端烯烃双官能化中“可编程性”不足的难题，提出一种基于张力释放的骨架重组策略。作者以易得的亚甲基环丁烷为底物，将其转化为可进行远程键构建的多功能平台。该过程可在远端位点同时引入芳基和烷基，高效获得结构多样、sp³碳丰富的分子骨架。机理实验与DFT计算支持如下路径：镍催化迁移插入、张力释放开环，随后镍介导的C(sp³)–C(sp³)键形成。总体而言，该工作为远程双官能化和复杂三维分子构建提供了新平台，对药物化学中骨架多样化与构效关系探索具有潜在价值。
     *   
     *   **创新性总结**
-    *   - 针对中等样本量
+    *   -
+
+*   **[Developmental programming of asynchronous replication timing orchestrates autosomal monoallelic choices.](https://pubmed.ncbi.nlm.nih.gov/43210881/)** (PMID: 43210881)
+    *   **简明总结（4–6句）**
+    *   该研究提出并验证了“复制时序预设等位基因选择”的模型：等位基因排斥中，早期复制等位基因更易被选择。通过成对ASRT-FISH，作者发现每个位点固定为平行或反平行取向，且单亲染色体实验表明该过程具有等位基因自主性。转基因小鼠中选择一个免疫球蛋白κ等位基因时，其他平行（而非反平行）位点可共享同一亲本等位基因的表达和开放染色质。单细胞ATAC-seq与Hi-C进一步揭示存在两种对映细胞群，其ASRT模式呈镜像关系。总体表明，等位基因选择在发育早期即由自主、可遗传的标记设定，构成一种新的染色质组织原则。与药物科学的相关性主要在于：该机制解释了B细胞受体/免疫球蛋白等位排斥及多样性的表观遗传基础，并提示复制时序与染色质可及性可能成为免疫相关疾病或B细胞肿瘤的潜在干预/标志物维度。
+    *   
+    *   **创新性总结**
+    *   - 提出“ASRT结构域早期设定＋细胞周期切换”的等位选择新模型，
+
+*   **[MCM8, in complex with MCM9, promotes G-quadruplex DNA resolution to preserve replication integrity and genome stability.](https://pubmed.ncbi.nlm.nih.gov/43210877/)** (PMID: 43210877)
+    *   **简明总结（4–6句）**
+    *   该研究揭示DNA解旋酶MCM8在G-四链体（G4）DNA稳态中的意外作用。MCM8可特异性识别并结合G4 DNA，MCM8/9复合物能在特定生化条件下解析G4结构，且HROB可进一步增强其G4解旋活性。功能上，MCM8缺失会导致G4相关DNA双链断裂增加，并使细胞对G4稳定化合物更敏感；在G4稳定条件下，MCM8缺失还
 
 
 <!-- DAILY_PAPERS_END -->
