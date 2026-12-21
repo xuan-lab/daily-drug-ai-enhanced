@@ -12,111 +12,100 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-19
+### Summary for 2026-12-21
 *Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Development and optimisation of inhaled spray dried proniosomes containing axitinib for the treatment of non-small cell lung cancer.](https://pubmed.ncbi.nlm.nih.gov/43213295/)** (PMID: 43213295)
-    *   **简明中文总结（4–6句）**
-    *   本研究开发并优化了喷雾干燥的阿昔替尼负载前体脂质体可吸入干粉（AXT-PDPF），用于非小细胞肺癌（NSCLC）的靶向肺部递送，以改善阿昔替尼溶解度差、口服生物利用度变异大及全身副作用等问题。该制剂采用浆料法结合喷雾干燥制备，优化后粒径为202.8 ± 1.92 nm，包封率为88.98 ± 1.83%。固态表征显示，阿昔替尼嵌入前体脂质体系统后结晶度降低。与纯药混悬液相比，AXT-PDPF表现出缓释、细胞摄取增强、细胞毒性提高及抑制癌细胞迁移等优势。组织病理学未见明显肺毒性，加速稳定性试验显示制剂在测试条件下3个月内理化性质稳定。优化后的干粉吸入剂具有较好的气动特性，适合NSCLC靶向
+*   **[Vitamin D status and suicidal behaviour: a cross-sectional study of psychiatric patients.](https://pubmed.ncbi.nlm.nih.gov/43217781/)** (PMID: 43217781)
+    *   **简明中文总结（5句）**
+    *   该研究在东南欧人群中比较了自杀未遂者（SA）、仅有自杀意念者（SI）和健康对照者的血清25-羟维生素D［25(OH)D］水平，共纳入105名成人、每组35人。结果显示三组25(OH)D中位数分别为67、35和27 nmol/L，组间差异显著，提示自杀行为患者中维生素D缺乏常见。25(OH)D与PHQ-9、GAD-7及BHS评分呈负相关，但在控制组别后相关性消失，说明其与症状严重度的关联主要反映组间差异。调整症状严重度、年龄、性别和处方治疗后，25(OH)D每升高10 nmol/L，属于SA组的 odds 降低（OR=0.68，95
 
-*   **[Carbon Dots Alleviate Dry Eye Disease by Reducing Inflammation and Enhancing Corneal Epithelial Repair via Upregulation of RBPJ.](https://pubmed.ncbi.nlm.nih.gov/43213279/)** (PMID: 43213279)
-    *   **摘要总结（4–6句）：**
-    *   干眼病（DED）是由炎症和上皮损伤驱动的常见眼表疾病。本研究评估了L-谷胱甘肽和D-谷胱甘肽衍生碳点（CDs）的治疗潜力：其具有高度石墨化结构（平均直径3.77 ± 0.65 nm），体外可清除羟自由基和超氧阴离子。CDs可优先与线粒体和内质网共定位，有效清除胞内ROS并恢复氧化还原稳态。在小鼠DED模型中，CDs显著减少角膜上皮缺损，并下调3-NT、P65、MMP-9及KRT10，提示抗炎和上皮完整性保护作用。RNA-seq提示Notch信号通路参与，CDs上调角膜上皮稳态关键调控因子RBPJ。CDs对人角膜上皮细胞无明显细胞毒性，O
+*   **[Nanosensors and Theranostics for Plant Abiotic Stress Management.](https://pubmed.ncbi.nlm.nih.gov/43217779/)** (PMID: 43217779)
+    *   **摘要总结（4–6句）**
+    *   该综述指出，干旱、盐碱、高温、低温及重金属等非生物胁迫造成作物减产，气候变化下粮食供应压力将进一步
 
-*   **[Graphene Oxide Nanosheets Mediate Delivery of BET Inhibitor to Promote Neuroprotection and Functional Recovery From Spinal Cord Injury.](https://pubmed.ncbi.nlm.nih.gov/43213277/)** (PMID: 43213277)
+*   **[Projected Long-Term Care Needs, Caregiver Requirements, and Costs for Disabled Older Adults in Anhui Province, China, 2020-2035.](https://pubmed.ncbi.nlm.nih.gov/43217775/)** (PMID: 43217775)
+    *   该研究采用动态人口预测模型与Katz日常生活活动能力（ADL）指数，预测中国安徽省2020—2035年长期照护（LTC）需求。结果显示，失能老人将由419万增至703万；女性总体占多数，但重度失能者中男性比例更高。基线情景下，LTC成本将从135.5亿美元升至227.3亿美元，机构照护人力需求由7.43万增至12.46万，居家主要照护者需求由41.11万增至68.96万。作者提出应优先加强失能预防、发展机构照护队伍并支持家庭照护者。与药物科学的相关性在于，失能老人增长将带来多病共存、多重用药、用药管理及照护者支持等药学服务需求，需纳入长期照护资源配置。
+    *   
+    *   **创新性总结：** 将动态人口预测与ADL失能评估结合，分性别和失能程度预测LTC
+
+*   **[Regioconvergent Transformation of Alkylbenzene Mixtures.](https://pubmed.ncbi.nlm.nih.gov/43217773/)** (PMID: 43217773)
+    *   **简明总结（4–6句）：**
+    *   该文针对精细化工和工业制造中普遍存在的区域异构体导致物料浪费与纯化困难的问题，报道了一种高度区域汇聚（regioconvergent）的转化策略：在简单、无过渡金属条件下，将富电子二烷基苯异构体混合物直接转化为单一间二烷基苯骨架产物。机理实验与密度泛函理论计算表明，这种净区域汇聚源于热力学预平衡与动力学选择性酰化的
+
+*   **[Integration of Molecular Simulations and Experimental Validation to Assess the Effects of Mycobacterium tuberculosis embB Q445R and D1024N Mutations on Ethambutol Resistance.](https://pubmed.ncbi.nlm.nih.gov/43217761/)** (PMID: 43217761)
+    *   
+
+*   **[Membrane-Integrated H2O2-Activatable CEST MRI Liposomes for Self-Reporting Drug Delivery.](https://pubmed.ncbi.nlm.nih.gov/43217756/)** (PMID: 43217756)
+    *   **摘要总结（4–6句）**
+    *   该研究针对纳米药物在肿瘤内实时蓄积难以评估的问题，构建了一种基于胆固醇锚定脂质探针 CholeSAB 的自报告脂质体诊疗平台。CholeSAB 的水杨酸羟基被保护后，分子内氢键被破坏，CEST MRI 信号处于“沉默”状态；进入肿瘤后，高浓度 H₂O₂ 触发氧化和 1,6-消除反应，恢复活性结构并开启 CEST 对比。将该探针与 cRGD 功能化磷脂及阿霉素共组装，得到靶向 αvβ₃ 整合素的载药脂质体 LP-cRGD@DOX，可增强肿瘤
+
+*   **[In-Hospital Cost-Consequence Analysis of Systemic Alteplase Versus Unfractionated Heparin in Intermediate-High-Risk Pulmonary Embolism: Hospital Expenditure and Reimbursement.](https://pubmed.ncbi.nlm.nih.gov/43217753/)** (PMID: 43217753)
+    *   
+
+*   **[Crystalline Chiral Triphenylphosphine Cage Membranes via Space-Confined Assembly Enable Efficient Enantioseparation.](https://pubmed.ncbi.nlm.nih.gov/43217752/)** (PMID: 43217752)
+    *   **摘要总结（4-6句）**
+    *   该研究针对多孔有机笼手性膜在混合基质膜中易产生界面缺陷、长期对映选择性不足及难以识别复杂手性分子的问题，采用手性三苯基膦面板笼通过空间限域组装（SCA）制备了高结晶、厘米级、无基质的手性笼膜。该膜
+
+*   **[Organic Anion Transporter 3-Dependent Interactions of Therapeutic Agents or Uremic Toxins with p-Cresol Sulfate or Indoxyl Sulfate Uptake in a Conditionally Immortalized Proximal Tubule Epithelial Cell Model.](https://pubmed.ncbi.nlm.nih.gov/43217743/)** (PMID: 43217743)
+    *   **简明总结（4–6句）**
+    *   该研究利用过表达OAT3的分化ciPTEC-OAT3细胞，评估了蛋白结合型尿毒症毒素pCS和IxS的OAT3介导摄取，以及共积累PBUTs和14种CKD/移植常用药物对其的抑制作用。结果显示，阳性对照丙磺舒可抑制pCS、IxS和荧光素摄取73–93%，而PBUTs和药物呈现明显的底物依赖性和化合物依赖性抑制，甚至同一药物类别内效应也不同。例如，p-甲酚葡糖苷酸和吲哚葡糖苷酸抑制pCS摄取但不影响IxS；辛伐他汀抑制两者而普伐他汀无作用；氯沙坦仅高浓度抑制pCS，缬沙坦则在两
+
+*   **[Spectroscopic Tracking of Drug Resistance in a Clinical Isolate of Candida tropicalis: Cellular Remodeling under Ceragenin Exposure.](https://pubmed.ncbi.nlm.nih.gov/43217741/)** (PMID: 43217741)
+    *   **简明总结（4-6句）**
+    *   该研究针对临床分离的热带念珠菌，整合拉曼光谱、FT-IR光谱与靶向LC-MS/MS麦角甾醇分析，比较两种仅疏水链长不同的ceragenins（CSA-13与CSA-131）引起的全细胞生化反应。结果显示，两者虽结构高度相似，却诱导显著不同的细胞应答：CSA-13引起广泛的细胞重塑，涉及葡聚糖相关细胞壁结构、甾醇相关光谱特征、蛋白质结构组分及磷酸甘露聚糖相关表面性质改变，与该分离株易感性降低相关的适应现象一致。相比之下
+
+*   **[MCFF-DDIE: a multi-channel feature fusion model for predicting drug-drug interaction events.](https://pubmed.ncbi.nlm.nih.gov/43217736/)** (PMID: 43217736)
+    *   
+
+*   **[Deuterium Metabolic Imaging: A Scoping Review of Tracer Strategies, Technical Evolution, and Emerging Applications.](https://pubmed.ncbi.nlm.nih.gov/43217699/)** (PMID: 43217699)
+    *   
+
+*   **[Gut microbiota alterations associated with disease severity and prognosis in acute pancreatitis: a prospective cohort study.](https://pubmed.ncbi.nlm.nih.gov/43217691/)** (PMID: 43217691)
     *   **摘要总结（5句）**
-    *   1. 脊髓损伤（SCI）会引发持续性神经炎症，加重继发性损伤并限制功能恢复，但现有抗炎调控因细胞特异性差和脱靶效应而受限。
-    *   2. 该研究利用氧化石墨烯（GO）纳米片非共价负载BET抑制剂JQ1，形成稳定的GO:JQ1复合物，并增强其抗炎和神经保护作用。
-    *   3. 体外实验中，GO:JQ1优先被原代巨噬细胞内化，诱导持续免疫调节反应；在小鼠挫伤性SCI模型中，单次病灶内给药显著改善运动恢复、减轻神经病理性疼痛并保留皮质脊髓传导，效果优于游离JQ1
+    *   该前瞻性队列纳入518例急性胰腺炎（AP）患者，按修订Atlanta分类分为轻症、中度重症和重症，并在入院48小时内进行粪便16S rRNA测序及肠屏障、短链脂肪酸和炎症指标评估。结果显示，随着AP严重程度增加，肠道菌群α多样性显著下降，重症患者中变形菌门及大肠埃希菌-志贺菌属明显扩增，而厚壁菌门及双歧杆菌、粪杆菌、乳杆菌等有益菌耗竭。肠屏障标志物D-乳酸升高、粪便丁酸下降均与严重程度呈进行性相关。大肠埃希菌-志贺菌丰度对重症AP、器官衰竭和死亡的判别能力
 
-*   **[Structure-Guided Engineering of a Dual-Active ABO Convertase for One-Step Generation of O-Like Red Blood Cells.](https://pubmed.ncbi.nlm.nih.gov/43213272/)** (PMID: 43213272)
+*   **[Curcumin-Loaded Nanovesicles for Enhanced Transcorneal Penetration in Dry Eye Therapy.](https://pubmed.ncbi.nlm.nih.gov/43217661/)** (PMID: 43217661)
+    *   **摘要总结：**
+    *   干眼病（DED）是由氧化应激与炎症相互放大的恶性循环驱动的多因素眼表疾病。姜黄素（Cur）具有抗氧化和抗炎活性，但水溶性差、角膜渗透低，限制了其临床应用。本研究通过差速超速离心分离蓝莓来源外泌体样纳米囊泡（BENs），并以共孵育法制备载姜黄素BENs（Cur@BENs）用于眼表递送。体外研究显示，BENs可增强角膜渗透和胞内递送，Cur@B
+
+*   **[Family health history in context: how family structure, communication, and clinical relationships shape what patients know and share.](https://pubmed.ncbi.nlm.nih.gov/43217610/)** (PMID: 43217610)
     *   
 
-*   **[Establishment and molecular characterization of a dedifferentiated liposarcoma cell line MA-892T.](https://pubmed.ncbi.nlm.nih.gov/43213270/)** (PMID: 43213270)
-    *   **简明总结（5句）**
-    *   该研究针对去分化脂肪肉瘤（DDLPS）复发率高、常规化疗耐药且缺乏患者来源模型的问题，建立并分子表征了一株新的患者来源DDLPS细胞系MA-892T。MA-892T来源于组织学确诊的臀部DDLPS手术标本，表现为2D梭形形态，并可在8小时内形成3D球体。该细胞对常规化疗
-
-*   **[Gasdermin signaling beyond pyroptosis in MASH-Associated hepatocellular carcinoma: stellate-myeloid crosstalk and immunotherapy resistance.](https://pubmed.ncbi.nlm.nih.gov/43213231/)** (PMID: 43213231)
+*   **[A randomized pharmacogenomics pilot among polypharmacy patients 65 years old and older: results and case series.](https://pubmed.ncbi.nlm.nih.gov/43217609/)** (PMID: 43217609)
     *   
 
-*   **[Betaine, a beneficial exercise mimetic, protects against ischaemic/reperfusion-induced cardiac arrhythmia in diabetic rats via NOS1-dependent mechanisms.](https://pubmed.ncbi.nlm.nih.gov/43213229/)** (PMID: 43213229)
-    *   **摘要总结（4–6句）**
-    *   该临床前研究探讨运动相关代谢物甜菜碱对糖尿病大鼠心肌缺血/再灌注（I/R）所致室性心律失常和心源性猝死（SCD）的保护作用。链脲佐菌素诱导的糖尿病大鼠经甜菜碱（200 mg/kg）预处理后接受心肌I/R；甜菜碱不改变基线心电图参数，但显著抑制再灌注触发的室性心律失常并预防SCD。网络药理学识别NOS1为核心候选靶点，实验显示甜菜碱可逆转I/R引起的心肌NOS1蛋白下调。光学标测表明甜菜碱恢复钙瞬变时程（CaD90）、降低区域CaD90离散度并减少逐搏钙瞬变异质性。选择性NOS1抑制剂7-硝基吲唑可取消甜菜碱的抗心律失常保护及其对钙瞬变动力学和恢复性的有益作用。结论：甜菜碱通过NOS1依赖机制稳定钙处理，从而保护糖尿病心脏免受I/R诱导的致死性室性
-
-*   **[Experimental BTK inhibitors in marginal zone lymphoma treatment: key observations from clinical trials.](https://pubmed.ncbi.nlm.nih.gov/43213044/)** (PMID: 43213044)
+*   **[Nanoparticle-mediated precision diagnosis and therapy of atherosclerosis: from plaque biology to clinical translation.](https://pubmed.ncbi.nlm.nih.gov/43217608/)** (PMID: 43217608)
     *   **简明中文总结（5句）**
-    *   1. 边际区淋巴瘤（MZL）是一种惰性、慢性抗原驱动的B细胞恶性肿瘤，标准化疗免疫治疗仍难以治愈。
-    *   2. BTK作为B细胞受体信号的关键转导分子，已成为MZL中经验证且具临床可操作性的治疗靶点；目前已有6种BTK抑制剂在成熟B细胞淋巴瘤中获批，但适应症因国家/地区而异。
-    *   3. 该综述系统检索了PubMed/MEDLINE、临床试验注册库及会议摘要，评估BTK抑制剂和BTK降解剂在MZL中的疗效、安全性、耐药特征及联合/一线策略。
-    *   4. 关键发现是BTK抑制在MZL中确为有效策略，但单药治疗受完全缓解率有限、需持续用药、毒性和获得性
+    *   1. 动脉粥样硬化是多数致死性心血管事件的基础，但现有治疗主要间接针对胆固醇、炎症和危险因素，而非斑块本身。
+    *   2. 该综述从斑块生物学而非材料设计角度，系统梳理纳米载体针对病变进展五个核心病理过程的策略，并比较12类纳米载体的载
 
-*   **[Reconciling discrepancies in psychedelic neuroimaging: A multi-site examination.](https://pubmed.ncbi.nlm.nih.gov/43212850/)** (PMID: 43212850)
-    *   **简明总结（5句）**
-    *   1. 迷幻药（psilocybin、LSD）临床试验重新受到关注，药理静息态fMRI（ph-rsfMRI）可用于识别其系统级神经生物学特征，但“全局脑连接”（GBC）在两个领先站点结果几乎相反，引发可靠性担忧。
-    *   2. 作者对伦敦帝国理工学院和苏黎世大学的LSD与psilocybin四个数据集应用多种预处理与分析流程，并比较
-
-*   **[Incretin Signaling and Exercise Physiology: Bridging Past Discoveries and Future Directions.](https://pubmed.ncbi.nlm.nih.gov/43212796/)** (PMID: 43212796)
+*   **[SGLT2 inhibitor pharmacogenomics in the Kinh Vietnamese population: a population genetics analysis of drug exposure determinants.](https://pubmed.ncbi.nlm.nih.gov/43217605/)** (PMID: 43217605)
     *   
 
-*   **[Sex- and Age-Dependent Chronotropic Response of the Heart to Atrial Stretch in Mice and Rats.](https://pubmed.ncbi.nlm.nih.gov/43212789/)** (PMID: 43212789)
+*   **[Asymmetrical multi-subunit nano structure of biomotors as ATPases to transport dsDNA, ssDNA, dsRNA, ssRNA, drugs, nucleotides, lipids, peptides, protons, and ATP.](https://pubmed.ncbi.nlm.nih.gov/43217604/)** (PMID: 43217604)
     *   
 
-*   **[p38 MAPK inhibition preserves intestinal epithelial barrier function during cytokine stimulation.](https://pubmed.ncbi.nlm.nih.gov/43212781/)** (PMID: 43212781)
-    *   **摘要总结（4–6句）**
-    *   该研究围绕慢性肝病中肠屏障功能障碍，探讨肠道STAT信号网络的阶段依赖性变化及p38 MAPK的上游调控作用。在小鼠乙醇性脂肪变性和乙醇/CCl₄诱导肝硬化模型中，肠道STAT信号随疾病进展由以STAT3磷酸化为主转向STAT1激活增强，提示促炎性STAT信号转换。体外用IL-6和IL-22刺激Caco-2肠上皮单层可激活STAT并导致屏障功能障碍，表现为跨上皮电阻降低和旁
-
-*   **[Comparative Safety Profiles of Gene Therapy and RNA Therapy: A Multidatabase Pharmacovigilance Study Using FAERS, CVARD, and JADER.](https://pubmed.ncbi.nlm.nih.gov/43212743/)** (PMID: 43212743)
-    *   **简明中文总结：**
-    *   本研究基于FAERS、CVARD和JADER三个药物警戒数据库，比较基因治疗与RNA治疗的真实世界安全性，采用ROR、PRR、EBGM和IC进行不相称性分析，
-
-*   **[Progress in Gene-Therapy Drug Development in China: From the AAV Vector Platform to the First Domestically Developed Hemophilia B Product and Future Perspectives.](https://pubmed.ncbi.nlm.nih.gov/43212741/)** (PMID: 43212741)
-    *   **简明中文总结（4-6句）**
-    *   该综述指出，AAV介导的基因治疗正加速临床转化，多个产品获批，已成为体内基因递送的主导平台。AAV凭借低免疫原性、长期转基因表达和衣壳可塑性，在血友病、遗传性视网膜疾病
-
-*   **[Potassium-Competitive Acid Blockers Versus Proton Pump Inhibitors for Gastrointestinal Bleeding Prevention in Adults Receiving Antithrombotic Therapy: A Systematic Review.](https://pubmed.ncbi.nlm.nih.gov/43212740/)** (PMID: 43212740)
-    *   
-
-*   **[Engineering Delivery Platforms for Cancer Immunotherapy: Nanoparticles, Extracellular Vesicles and Biomaterial Scaffolds.](https://pubmed.ncbi.nlm.nih.gov/43212738/)** (PMID: 43212738)
-    *   **简明中文总结（5句）**
-    *   该综述指出，肿瘤免疫治疗虽已从直接细胞毒作用转向重编程宿主免疫，但许多免疫治疗药物仍受肿瘤定位不足、全身毒性、快速清除及肿瘤微环境物理/免疫屏障限制。工程化递送平台可通过调控生物分布、保护不稳定载荷、协调时空释放，并在临床可行剂量下实现联合方案来应对这些限制。文章系统评述了纳米颗粒、细胞外囊泡、生物材料支架和水凝胶用于检查点抑制剂、
-
-*   **[Cancer therapy-related cardiotoxicity: from molecular mechanisms to clinical surveillance and prevention.](https://pubmed.ncbi.nlm.nih.gov/43212719/)** (PMID: 43212719)
-    *   **简明中文总结（5句）**
-    *   该综述指出，癌症治疗虽显著改善患者生存，但心血管并发症已成为癌症幸存者发病和死亡的重要原因。癌症治疗相关心脏毒性涵盖心肌功能障碍、急慢性心力衰竭、心肌炎、心律失常及血管疾病等多种表现。文章系统总结了传统与新兴抗癌治疗相关心脏毒性的流行病学、分子机制和临床表现，重点涉及线粒体功能障碍、氧化应激、心肌细胞存活信号受损、免疫
-
-*   **[Selective enrichment of tryptophan-blade β-propellers in cilia.](https://pubmed.ncbi.nlm.nih.gov/43212716/)** (PMID: 43212716)
-    *   **简明中文总结（4–6句）：**
-    *   该研究分析人类β-螺旋桨蛋白，发现β-螺旋桨在纤毛蛋白中显著富集，且这种富集主要来自含色氨酸（Trp）叶片的家族，尤其是WD40型β-螺旋桨。相反，73个在等价叶片位置含酪氨酸（Tyr）的Kelch型β-螺旋桨均未见于纤毛蛋白。光和视觉相关生物学过程也在纤毛β-螺旋桨蛋白中富集，并且这些蛋白中的Trp残基比Tyr残基在进化上更保守。作者据此提出
-
-*   **[Relationship Between Bispectral Index and Integrated Pulmonary Index During Propofol-Based Procedural Sedation in Pediatric Hematology Patients: A Prospective Observational Study.](https://pubmed.ncbi.nlm.nih.gov/43212711/)** (PMID: 43212711)
-    *   **简明总结（约6句）**
-    *   该前瞻性观察研究纳入79例2–18岁接受异丙酚镇静下腰穿和/或骨髓穿刺的儿童，同步连续监测BIS（镇静深度）与IPI（呼吸状态）。结果显示，BIS与IPI仅在镇静早期部分时间点
-
-*   **[Targeting immune checkpoint molecules for the immunotherapy of cardiovascular disease.](https://pubmed.ncbi.nlm.nih.gov/43212708/)** (PMID: 43212708)
+*   **[Perceptions and sentiments toward dietary patterns, supplement use, and feeding adaptations among users of the Amyotrophic Lateral Sclerosis subreddit: a mixed-methods study.](https://pubmed.ncbi.nlm.nih.gov/43217596/)** (PMID: 43217596)
     *   **简明中文总结（4–6句）**
-    *   该综述指出，免疫检查点分子是适应性免疫的关键调控因子，免疫检查点抑制剂（ICI）虽革新了肿瘤治疗，但可引发心血管不良反应，说明共抑制/共刺激通路在维持心血管免疫稳态中具有基础作用。临床前和临床证据显示，抑制PD-1/PD-L1、CTLA-4等共抑制通路可加速动脉粥样硬化、加重心肌炎症、增加心衰易感性，并可能促进心脏移植物排斥。相反，刺激共抑制信号或阻断CD28-CD80/86、CD40-CD40L等共刺激通路可减轻动脉粥样硬化及斑
+    *   该混合方法研究分析了截至2025年9月r/ALS子版块60名用户的85条英文评论，结合多词典情感分析与反思性主题分析，探讨ALS患者对饮食模式、补充剂和喂养适应的看法与情绪。情感分析总体偏积极，最常见得分集中在0.1–0.15，提示用户对营养干预多持正面态度。研究生成五个主题：对临床忽视饮食问题的挫败感、对生酮/植物基/个体化饮食的广泛尝试、补充剂使用从有一定临床证据的大麻衍生产品到多种未证实化合物、逐步采用吞咽困难友好策略并最终管饲、以及依赖同伴支持来应对营养转变和生活质量权衡。用户和
 
-*   **[Canine Freeze-Dried Plasma: Safety and Efficacy Studies.](https://pubmed.ncbi.nlm.nih.gov/43212704/)** (PMID: 43212704)
-    *   **简明中文总结（5句）：**
-    *   该研究评估了犬冻干血浆输注给犬后的安全性和有效性，涵盖交叉配血超敏反应、诱导性凝血病纠正及诱导性低血容量纠正三项评价。46次犬冻干血浆单次输注中未观察到重大不良影响，但可见呕吐等轻度超敏反应。犬冻干血浆能有效逆转华法林诱导的凝血病，并可改善低血容量性休克引起的大体灌注和微循环灌注不足。结果支持在推荐剂量下犬冻干血浆对犬具有安全性和有效性。作为生物制品/输血替代产品，该研究为冻干血浆的剂量选择、输注安全监测及止血复苏应用提供了药学相关证据。
-    *   
-    *   **创新性总结：**
-    *   - 从超敏反应、凝血病纠正和低血容量休克纠正三个维度系统评价犬冻干血浆。
-    *   - 在46次输注中同时观察
+*   **[Accuracy Tolerance, Precision and Consistency of Apex Locator Function Integrated Into Endodontic Motors.](https://pubmed.ncbi.nlm.nih.gov/43217592/)** (PMID: 43217592)
+    *   **中文总结（约5句）**
+    *   本研究比较了四种根管马达内置电子根尖定位器（VDW.Gold、Woodpecker AI、X-Smart Pro+、CanalPro Jeni）与独立式 Root ZX II 在
 
-*   **[Acid-Responsive IL-2 Nanodepots Sustain Therapeutic CD8+ T-Cell Expansion for Cancer Immunotherapy.](https://pubmed.ncbi.nlm.nih.gov/43212694/)** (PMID: 43212694)
-    *   **简明总结（4–6句）**
-    *   该研究针对过继性T细胞疗法在实体瘤中因肿瘤微环境免疫抑制、尤其IL-2缺乏而导致T细胞扩增和持久性不足的问题，构建了一种酸响应性细胞因子纳米储库。作者将负载IL-2的精胺修饰缩醛化右旋糖酐（Spermine-AcDex）纳米粒偶联至CD8+ T细胞表面，实现IL-2的局部递送。该纳米粒在生理pH下稳定、在酸性条件下加速释放IL-2，并能高效包载细胞因子。酸触发释放的IL-2可维持CD8+ T细胞增殖，并显著增强其对B16.OVA的抗原特异性细胞毒性。同时，纳米粒工程化未损害CD8+ T细胞的表型、迁移和增殖能力。总体而言，该表面锚定细胞因子储库可
+*   **[Plasma protein binding of drugs, from displacement paradigm to risk-based assessment: a critical review supported by pharmacokinetic/Pharmacodynamic simulation.](https://pubmed.ncbi.nlm.nih.gov/43217586/)** (PMID: 43217586)
+    *   **简明中文总结（4–6句）**
+    *   该文针对血浆蛋白结合（PPB）及药物置换相互作用进行批判性综述，指出尽管每个新化学实体均需测定PPB，且置换相互作用仍被作为临床风险教学和监管要求，但缺乏支持该置换理由的临床证据。作者通过结构化检索PubMed/MEDLINE、Embase、Google Scholar、Cochrane Library及FDA、EMA、ICH文件，区分了用于剂量选择、外推和建模的“游离分数筛查测定”与建立在其上的条件性/普遍性置换研究要求。文章审查了置换的药代动力学基础、临床与分析证据及现行监管要求，并以保泰松置换华法林的PK/PD模拟作为支持。关键发现是：单纯置换很少甚至几乎不会产生持续且具有临床意义的效应。作者建议普遍保留游离分数筛查测定，但应取消专门的置换研究；扩展表征仅应保留给高蛋白结合
 
-*   **[GSGE: Group-SELFIES Graph Embeddings for Cyclic Peptide Membrane Permeability.](https://pubmed.ncbi.nlm.nih.gov/43212687/)** (PMID: 43212687)
-    *   **简明总结（4–6句）**
-    *   该研究针对环肽膜渗透性计算预测常依赖手工单体词汇和专有分子描述符、可移植性受限的问题，提出开源框架 Group-SELFIES Graph Embeddings（GSGE）。GSGE 可从任意 SMILES 语料中数据驱动地构建片段词汇，并生成可用于拓扑感知建模的片段级分子图。在 CycPeptMPDB PAMPA 基准（6,889 个环肽）上，基于 GSGE 图的图卷积网络融合 7 个开源 2D/3D 描述符后，测试集 MAE 为 0.329 log10 单位、R²=0.802，优于 Cyc
+*   **[Covalent Organic Frameworks Empower Electronic Bandage for Wireless Wound Management.](https://pubmed.ncbi.nlm.nih.gov/43217583/)** (PMID: 43217583)
+    *   **中文总结（约5句）**
+    *   该研究针对慢性伤口因复杂病理微环境而难以治疗的问题，提出需同时实现动态监测与精准干预的智能诊疗方案。现有诊疗一体化器件多存在多组分系统复杂、应用受限的问题。作者开发了基于共价有机框架（COF）的一体化监测治疗电子绷带（COFEB），在单一COF平台上集成三重功能：电压控制药物释放、活性氧介导的抗菌作用，以及实时监测伤口H₂O₂水平。H₂O₂读数可追踪感染进展和治疗反应，为后续监测指导治疗提供依据。该工作为下一代多功能集成生物电子器件提供了材料平台，也为慢性伤口管理提供了主动治疗新策略。与药物科学相关，其核心价值在于将可控
 
-*   **[Machine learning with maturational covariates for neonatal phenobarbital dosing: Does adding a trough concentration improve performance?](https://pubmed.ncbi.nlm.nih.gov/43212683/)** (PMID: 43212683)
-    *   **摘要总结（中文）**
-    *   该模拟研究基于Völler药代动力学模型生成10,000名新生儿，评估机器学习算法利用日龄、出生体重和目标稳态浓度（先验）及第3天谷浓度（后验）预测苯巴比妥剂量的效果，并与标准给药和最大后验贝叶斯（MAPB）法比较
+*   **[Ginseng Exosome-Capped Gold Nanocluster-siCD47 Complex for Lung Cancer Immunotherapy.](https://pubmed.ncbi.nlm.nih.gov/43217028/)** (PMID: 43217028)
+    *   **简明中文总结**
+    *   该研究针对肺癌免疫微环境难以被现有临床疗法有效干预的问题，构建了由金纳米簇-siCD47复合物（GC）为核心、人参外泌体（GE）为壳层的纳米系统GE-GC。网络药理学分析提示，GE可能通过招募和激活免疫细胞、调控肿瘤微环境发挥关键作用。GE与GC协同发挥抗肿瘤免疫调节作用，显著增强肿瘤相关巨噬细胞（TAMs）对肺癌细胞的杀伤能力。在原位肺癌小鼠模型中，GE-GC单独治疗即可产生强效免疫调节效应，在未联合其他抗癌化疗药物的情况下实现高达96.2%的肺肿瘤抑制率。该策略避免了抗癌药物引起的全身毒性，并体现了以中医“调控调理”原则指导肺癌
 
-*   **[Safety of non-hormonal neurokinin receptor antagonists for the treatment of menopausal vasomotor symptoms: A real-world study based on the FAERS database.](https://pubmed.ncbi.nlm.nih.gov/43212680/)** (PMID: 43212680)
+*   **[Association of ADIPOQ and NOS3 SNPs with the presence of type 2 diabetes in hypertensive individuals.](https://pubmed.ncbi.nlm.nih.gov/43217027/)** (PMID: 43217027)
     *   
 
 
