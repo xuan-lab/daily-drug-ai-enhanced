@@ -12,102 +12,103 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-22
-*Fetched and summarized 23 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-23
+*Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Reducing Over-the-Counter Antibiotic Dispensing in Chinese Community Pharmacies: Protocol for a Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43222672/)** (PMID: 43222672)
-    *   **简明中文总结（4–6句）**
-    *   该研究针对中国社区药店普遍存在的无处方销售抗生素问题，评估一项多组分干预能否减少OTC抗生素配发并促进抗菌药物合理使用。试验为多中心、平行组随机对照试验，在中部4个经济发展水平不同城市纳入436家社区药店（干预组216家、对照组220家），干预包括药师培训、3轮在线教育海报与提醒签到、鼓励顾客通过“12315”举报的公示标识，以及地方药监部门实施支持。主要结局为标准化患者模拟成人上呼吸道感染和儿童腹泻场景下OTC抗生素配发率，并在基线及干预后约1、3、12个月随访。研究已完成招募、基线评估和3次随访（最终数据收集至2025年9月18日），并初步核查数据完整性、失访和干预参与情况，但尚未开展正式有效性或推断性统计分析。因此，目前不能判断干预是否有效，但该设计为评估减少OTC抗生素销售的可扩展策略提供了试验框架。
-    *   
-    *   **创新性总结**
-    *   - 采用“教育+在线持续强化+公众监督+监管协调”的多组分实施策略，而非单一培训干预。
-    *   - 使用标准化患者
+*   **[Programmable Bioresorbable Electronics: Multi-Stimuli-Responsive Systems for Advanced Healthcare.](https://pubmed.ncbi.nlm.nih.gov/43227399/)** (PMID: 43227399)
+    *   **简明总结（4-6句）**
+    *   该综述聚焦可生物吸收电子植入物，这类器件可在临床相关期内执行诊断或治疗功能，随后经自然生物过程消失，从而避免二次手术取出。第一代系统已在心脏起搏、神经再生、生理监测和药物递送等场景验证该概念，但其结构和材料属性在制造时即固定了功能与寿命。文章重点总结新兴的第二代“可编程、多刺激响应”系统，可通过光、超声、电偏置和局部化学信号在植入后调控器件运行，并可按需触发吸收。综述聚焦三类关键组件：生物可吸收执行
 
-*   **[Advances with targeted therapeutics for myeloproliferative neoplasms: mechanistic insights and future research priorities.](https://pubmed.ncbi.nlm.nih.gov/43222668/)** (PMID: 43222668)
-    *   **摘要总结：**
-    *   骨髓增殖性肿瘤（MPN）是克隆性造血干细胞疾病，以JAK-STAT信号持续激活、慢性炎症、进行性骨髓重塑及向急性髓系白血病转化风险为特征。该综述系统梳理了MPN新兴靶向治疗，包括下一代JAK抑制剂、突变CALR导向免疫治疗、铁代谢与红细胞生成调节、MAPK及PI3K/AKT/mTOR适应性信号网络靶向、表观遗传治疗、凋亡调节、端粒酶抑制、抗纤维化及免疫导向策略。文章讨论了这些策略的生物学依据、临床前验证及最新临床证据。总体趋势是从广泛骨髓抑制和相对非选择性JAK抑制，转向对致癌信号、炎症通路和骨髓微环境的选择性靶向。未来需通过严谨的新策略开发和能体现疾病修饰的稳健终点验证
-
-*   **[A four-gene signature predicts response to TTK inhibition and taxane therapy in breast cancer.](https://pubmed.ncbi.nlm.nih.gov/43222661/)** (PMID: 43222661)
-    *   **简明中文总结：**
-    *   该研究针对乳腺癌中TTK（Mps1）
-
-*   **[Environmental exposure-induced pulmonary disease in frontline occupational cohorts: the receptor for advanced glycation end products and therapeutic insights.](https://pubmed.ncbi.nlm.nih.gov/43222660/)** (PMID: 43222660)
-    *   **中文总结（约5句）**
-    *   该综述聚焦前线部署相关有毒吸入暴露（如焚烧坑排放、颗粒物、燃烧产物和柴油尾气）与退伍军人、现役前线人员及当地人群不良呼吸疾病之间的关联。作者指出，暴露组可上调晚期糖基化终末产物受体（RAGE）及其配体（如溶血磷脂酸LPA、HMGB1）的表达。暴露组–RAGE轴可导致代谢功能障碍、氧化应激和组织重塑，从而支持相关生物标志物及治疗靶点的生物学合理性。文章回顾了近15年部署相关呼吸疾病研究，并评估RAGE在肺病发病机制及治疗中的作用。综述强调RAGE相关风险生物标志物和临床前证据支持RAGE抑制剂的治疗潜力，并提示RAGE
-
-*   **[Common questions and misconceptions about female training and nutrition: what does the scientific evidence really show?](https://pubmed.ncbi.nlm.nih.gov/43222652/)** (PMID: 43222652)
-    *   该文是一篇证据导向的叙述性综述，围绕女性训练与营养领域17个常见问题，汇总现有文献并邀请专家提供综合回答。文章指出，随着女性运动参与增加和性别特异性
-
-*   **[The Interactions of Fullerene C60 and Its Derivatives with Proteins: A Comprehensive Literature Review.](https://pubmed.ncbi.nlm.nih.gov/43222642/)** (PMID: 43222642)
-    *   **简明中文总结（约4–6句）**
-    *   该综述聚焦C60基纳米材料（包括单体原始C60、水相聚集体nC60、化学功能化C60衍生物及内嵌金属富勒烯）与代表性蛋白质系统的相互作用。尽管这些材料共享碳笼骨架，但其理化性质和生物分子相互作用谱差异显著，因此可作为研究纳米-生物相互作用及生物效应的模型体系。文章系统总结了相关研究模型、实验与计算方法及其主要局限和缓解策略，并讨论了内在结合机制、关键影响因素及双向生物学影响。综述还涵盖相关应用与生物安全风险，并指出尚未解决的挑战和未来研究方向。其核心意义在于为阐明蛋白冠形成及蛋白质结构-功能改变提供机制基础，推动纳米医学、更安全医用纳米材料和标准化毒性评估协议的发展。
-    *   
-    *   **创新性总结**
-    *   - 将C60基纳米材料按亚类进行异质性比较，强调“同一碳笼、不同生物
-
-*   **[Faculty presence in video-enhanced skills instruction: Supporting confidence and competence in nursing learners.](https://pubmed.ncbi.nlm.nih.gov/43222634/)** (PMID: 43222634)
-    *   **摘要总结（4-6句）**
-
-*   **[Therapeutic vaccines: Key considerations for nursing education.](https://pubmed.ncbi.nlm.nih.gov/43222626/)** (PMID: 43222626)
-    *   **简明总结（4–6句）**
-    *   本文指出，治疗性疫苗用于治疗癌症或乙肝等慢性病毒感染，正不断进入FDA审批流程；其通过细胞免疫治疗、溶瘤病毒治疗或基因方法靶向癌细胞并清除残留病灶。治疗性疫苗易与预防感染性疾病的预防性疫苗混淆，但两者目的不同，且治疗性疫苗可采用瘤内、静脉、皮内和皮下等多种给药途径。其不良反应与预防性疫苗相似，包括给药期间或之后的输注样反应（寒战、发热、恶心
-
-*   **[Mass Drug Administration and Serology Integrated With Reactive Case Detection for Vivax Malaria Elimination in Cambodia: Protocol for an Observational Feasibility Study.](https://pubmed.ncbi.nlm.nih.gov/43222609/)** (PMID: 43222609)
+*   **[Comparative Effects of Nervonic Acid Structured Triacylglycerol and Its Liposomal Formulations on Intestinal Outcomes in LPS-Challenged Mice.](https://pubmed.ncbi.nlm.nih.gov/43227386/)** (PMID: 43227386)
     *   
 
-*   **[DFT-based insights into molecular interactions at engineered boron nitride nanotube biointerfaces for drug delivery applications.](https://pubmed.ncbi.nlm.nih.gov/43222536/)** (PMID: 43222536)
-    *   **摘要总结（4–6句）**
-    *   本研究通过共价连接具有不同理化性质的氨基酸对氮化硼纳米管（BNNTs）进行功能化，建立调控BNNT生物界面的分子设计策略。DFT计算表明，氨基酸功能化可局部改变BNNT的结构与电子性质、电荷分布和溶剂化行为，在保持热力学稳定性的同时增强水分散性、表面反应性及载体-环境相互作用。其中，双面苯丙氨酸功能化BNNT（BNNT2Phe）在热力学稳定性、电子调制和溶剂化特征方面综合表现最佳。BNNT2Phe可与抗癌药白藜芦醇发生有利的非共价吸附，实现稳定载药并保留可控释放可能；从头算分子动力学证实载药复合物在水环境中结构稳定。药物吸附后光吸收谱发生
-
-*   **[Electroclinical Patterns in Developmental and Epileptic Encephalopathies.](https://pubmed.ncbi.nlm.nih.gov/43222534/)** (PMID: 43222534)
-    *   
-
-*   **[RNA Modifications in Cardiovascular Disease: Molecular Insights and Clinical Potential.](https://pubmed.ncbi.nlm.nih.gov/43222526/)** (PMID: 43222526)
+*   **[Cell of Origin Determines Benefit From Frontline Polatuzumab in Diffuse Large B-Cell Lymphoma.](https://pubmed.ncbi.nlm.nih.gov/43227378/)** (PMID: 43227378)
     *   **简明中文总结（5句）**
-    *   该综述指出，心血管疾病结局的决定因素不仅包括DNA和蛋白质，还涉及RNA上的化学修饰所构成的表观转录组。已发现超过170种RNA修饰，它们由写入酶、阅读蛋白和擦除酶动态安装、识别和去除，进而调控RNA稳定性、翻译、剪接、定位及与RNA结合蛋白的互作。心血管细胞可利用这些修饰快速重编程基因表达，以响应
+    *   1. 该研究基于POLARIX试验个体患者数据重建，评估P
 
-*   **[Effectiveness of Digital Therapeutics for Patients With Overactive Bladder: Ambispective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43222522/)** (PMID: 43222522)
+*   **[Examining the Current Landscape of Medical Advances in Popular Media and Exploring Opportunities for Impact: Protocol for a Mixed Methods Study.](https://pubmed.ncbi.nlm.nih.gov/43227362/)** (PMID: 43227362)
     *   
 
-*   **[SAR-DRG: A Scaffold-Pocket Dataset With Structure-Activity Relationships for Realistic R-Chain Generation in Lead Optimization.](https://pubmed.ncbi.nlm.nih.gov/43222510/)** (PMID: 43222510)
-    *   **简明中文总结（6句）**
-    *   1. 该研究针对先导化合物优化中R链生成缺乏可归因局部构效关系（SAR）监督的问题，构建了首个公开的支架-口袋（scaffold-pocket）数据集SAR-DRG。
-    *   2. SAR-DRG基于BindingNet高质量蛋白-配体复合物，通过匹配分子对（MMP）分析，在共享支架-口袋上下文中组织R链替换，从而将亲和力变化归因到具体R链取代。
-    *   3. 数据集包含96,158个带亲和力标签的R链样本，覆盖29,387个支架-口袋组，为SAR informed的真实R链生成提供监督。
-    *   4. 研究定义了更现实的
-
-*   **[Preclinical models in Myeloproliferative neoplasms: current state and future directions toward improved clinical translation.](https://pubmed.ncbi.nlm.nih.gov/43222487/)** (PMID: 43222487)
-    *   **
-
-*   **[MAPLE-Drug: Model-Agnostic Physics-Informed Active Learning Framework for Drug Discovery.](https://pubmed.ncbi.nlm.nih.gov/43222482/)** (PMID: 43222482)
-    *   **简明总结：**
-    *   该研究
-
-*   **[Interpreting Randomized Trials of Partner-Directed Treatment for Bacterial Vaginosis: A Structured Narrative Review and Evidence Map.](https://pubmed.ncbi.nlm.nih.gov/43222480/)** (PMID: 43222480)
+*   **[Trends and Disparities in Telehealth Use for Mental Health Treatment Among US Adults From 2022 to 2024 Using Nationally Representative Data: Repeated Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43227359/)** (PMID: 43227359)
     *   
 
-*   **[Structure-Guided Optimization of Protein-Protein Interaction Modulators for Functional Recovery in Fragile X Syndrome.](https://pubmed.ncbi.nlm.nih.gov/43222439/)** (PMID: 43222439)
-    *   **简明中文总结：**
-    *   脆性X综合征（FXS）是智力障碍和自闭症的主要遗传病因之一，目前缺乏有效的疾病修饰治疗。突触功能障碍是其核心病理，恢复突触稳态是潜在治疗策略。NCS-1/Ric-8A蛋白-蛋白相互作用（PPI）调控突触数量和神经递质释放，是可成药靶点。研究者基于结构与机制信息设计了一系列磺酰胺类PPI调节剂，并通过分子对接、结合实验和细胞PPI实验鉴定出类药分子C36-2-7，可有效抑制NCS-1/Ric-8A。晶体学和分子动力学进一步揭示了其功能活性的结构决定因素。C36-2-7在果蝇FXS
-
-*   **[The tobacco hornworm as a novel host for the study of bacterial virulence.](https://pubmed.ncbi.nlm.nih.gov/43222434/)** (PMID: 43222434)
-    *   **简明总结（约6句）**
-    *   该研究评估烟草天蛾（*Manduca sexta*）5龄幼虫作为铜绿假单胞菌感染与宿主-病原动力学模型。感染后幼虫出现剂量依赖性死亡、体重下降、黑化、行为改变及粪便成分改变，且低剂量非致死感染仍损害体重增长，但同剂量个体间体重轨迹异质性明显。每日两次庆大霉素或头孢吡肟治疗可使存活率提高4–5倍，但未能实现100%救援。热灭活菌和过滤培养上清均可引起显著发病和死亡，提示细菌分泌产物具有重要致病作用。细菌负荷分析显示随时间细菌分布发生转移：血淋巴滴度下降，而脂肪体、肠道和残体中定位增加。该模型比常用蜡螟幼虫对感染动态和后果更敏感，
-
-*   **[In Situ-Generated Nanozyme-Driven Trimodal Fluorescence-Colorimetric-Photothermal Platform Using BR-Cu Coordination Complex for Selective Bilirubin Detection.](https://pubmed.ncbi.nlm.nih.gov/43222429/)** (PMID: 43222429)
+*   **[Self-Reporting Modalities for Postoperative Pain Assessment in Inpatients Undergoing Orthopedic Surgery: Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43227351/)** (PMID: 43227351)
     *   **简明总结（4–6句）**
-    *   该研究针对新生儿黄疸关键生物标志物未结合胆红素（BR）检测中，结合胆红素（CB）共存干扰、单信号读出基质效应及预合成纳米酶活性衰减等问题，构建了基于原位生成纳米酶的三模态荧光-比色-光热传感平台。作者将Cu²⁺负载于Eu-BTB形成BR-Cu复合探针，利用BR与Cu²⁺配位原位生成具有类过
+    *   该研究是一项三臂随机对照试验，纳入147例骨科术后住院患者，比较纸笔、智能手机应用和专用无屏幕单按钮疼痛记录器三种患者自报疼痛方式。主要发现：每12小时疼痛记录条目数以记录器组最高（4.55条），纸笔组3.15条，手机组2.83条；记录器组显著高于手机组（IRR 1.63，校正P=0.03），但较纸笔组的升高（IRR 1.49）经多重比较校正后未达统计学显著。最低参与标准完成率在记录
 
-*   **[An AI-Driven Rationally Designed Dual-Target Fusion Peptide Potently Alleviates Acute Kidney Injury.](https://pubmed.ncbi.nlm.nih.gov/43222428/)** (PMID: 43222428)
-    *   **中文总结（4–6句）**
-    *   急性肾损伤（AKI）以肾小管细胞死亡和炎症为特征，但目前缺乏有效药物治疗。该研究基于内源性APJ配体ELABELA（ELA）的肾小管保护作用及DPEP1的促炎作用，定义ELA最小APJ锚定片段E7，并与LSALT衍生片段融合，构建了26个双靶肽文库。通过界面能量预测、结合口袋保留和跨物种兼容性筛选出3个候选肽，其中ApDp24保护效果最佳。ApDp24可结合DPEP1并诱导APJ介导的Gαi激活，在顺铂损伤肾小管细胞及双侧缺血再灌注、LPS诱导的AKI模型中减少细胞凋亡和炎症。Aplnr敲低和Dpep1敲除实验支持这两个靶点参与其细胞保护效应。研究据此提出一种AI驱动的片段融合策略，用于设计
-
-*   **[Spin-State Engineering of a Manganese(I) Tricarbonyl Complex Enables Context-Activated Synergistic Antifungal Therapy Against Drug-Resistant Candida.](https://pubmed.ncbi.nlm.nih.gov/43222427/)** (PMID: 43222427)
-    *   **摘要总结（5句）：**
-    *   该研究设计了氧化微环境激活的三羰基锰(I)配合物 MnCMZ，其中克霉唑（CMZ）作为配体提供强配体场，稳定低自旋 d6 态，使 MnCMZ 在正常生理条件下保持惰性。感染相关 H2O2 可将其氧化为高自旋 d5 Mn(II)，并协同释放 CMZ、CO 和具催化活性的 Mn(II) 物种。上述组分共同破坏真菌膜、损伤线粒体，并通过高自旋 Mn(II) 介导的 Fenton 化学放大氧化应激。MnCMZ 对所选唑类耐药念珠菌株显示活性，并在小鼠阴道炎模型中加速病原清除、促进组织修复且未见明显毒性。该工作表明自旋态工程可用于开发微环境响应型抗菌剂，以多模式作用对抗
-
-*   **[Discovery of a Novel, Orally Bioavailable HsClpP Agonist for the Treatment of Inflammatory Bowel Disease.](https://pubmed.ncbi.nlm.nih.gov/43222425/)** (PMID: 43222425)
+*   **[High-Performance, High-Angular-Momentum K Engine on Graphics Processing Units.](https://pubmed.ncbi.nlm.nih.gov/43227349/)** (PMID: 43227349)
     *   
+
+*   **[Intestinal and Hepatic Biotransformation of Isoflavones and Flavones in Human In Vitro Cell Models.](https://pubmed.ncbi.nlm.nih.gov/43227345/)** (PMID: 43227345)
+    *   **中文总结（约5句）**
+    *   本研究系统比较了7种结构不同的异黄酮和黄酮在分化Caco-2肠细胞与HepaRG肝细胞模型中的生物转化，采用UHPLC-DAD-HRMS并结合靶向MS/MS进行代谢物鉴定。结果显示，肠道代谢谱更广泛，包括硫酸化反应，而肝脏以葡萄糖醛酸化和氧化转化更为突出。O-葡萄糖苷（如daidzin）可发生脱葡萄糖生成苷元，而C-糖苷的代谢呈化合物和细胞模型依赖性：葛根素在Caco-2中支持生成daidzein sulfate，但肝脏暂定代谢物多保留完整C-糖苷
+
+*   **[Perioperative Major Surgical Complications Following Correction Surgery of Congenital Cervical Scoliosis: A Retrospective Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43227344/)** (PMID: 43227344)
+    *   **摘要总结：**
+    *   该回顾性队列研究纳入70例先天性颈椎畸形手术矫正患者，发现37.1%发生至少一种主要围术期并发症，其中神经功能缺损最常见。发生并发症者术前头移位更大（26.98 mm vs 17.90 mm）且手术时间更长（518.5 vs 450.9分钟）。多变量分析显示，术前头移位每增加5 mm，主要并发症风险增加25%（OR 1
+
+*   **[Safety and Antimicrobial Resistance of Mass Drug Administration of Azithromycin Among Children in Nigeria (SARMAAN) Project: Protocol for a Repeated Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43227335/)** (PMID: 43227335)
+    *   **简明总结（4–6句）**
+    *   该文是尼日利亚SARMAAN项目的研究方案，背景是阿奇霉素（AZM）群体给药（MDA）可降低撒哈拉以南非洲高死亡率地区儿童发病和死亡，婴儿获益最大，WHO于2020年条件性推荐在高婴儿/5岁以下死亡率国家用于儿童生存。但AZM MDA仍存在抗菌药物耐药（AMR）、1–11月龄婴儿安全性、通过现有儿童健康平台实施的可行性与成本效果等顾虑，需本地证据支持尼日利亚政策决策。SARMAAN为36个月、社区为基础、重复横断面前瞻性研究，在尼日利亚6个达到WHO死亡率阈值的州，通过4个现有儿童健康平台（被忽视热带病、季节性疟疾化学预防、脊灰消灭倡议、国家免疫规划）向1–11
+
+*   **[Efficacy and Safety of Punarnavadi Mandura Alone and in Combination With Drakshavaleha Compared to Iron Folic Acid in the Treatment of Moderate Iron Deficiency Anemia Among Nonpregnant Women of Reproductive Age Group: Protocol for a Community-Based, Three-Arm, Multicenter, Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43227332/)** (PMID: 43227332)
+    *   
+
+*   **[Experiences and Support Needs of Community Health Workers Using mHealth Apps for Older Adult Health Management in China: Qualitative Interview Study.](https://pubmed.ncbi.nlm.nih.gov/43227328/)** (PMID: 43227328)
+    *   
+
+*   **[Serotonin signaling from heightened juvenile sleep gates experience-dependent synaptic remodeling during critical periods.](https://pubmed.ncbi.nlm.nih.gov/43227290/)** (PMID: 43227290)
+    *   **中文总结（约5句）：**
+    *   该研究利用果蝇幼年嗅觉神经发育关键期模型，发现睡眠剥夺会阻断气味经验依赖的胶质细胞突触修剪，而关键期内恢复正常睡眠可使该效应逆转。机制上，睡眠剥夺阻止吞噬性胶质细胞向靶向修剪位点浸润，该过程依赖局部胶质细胞5-HT2A受体（5-HT2AR）信号；睡眠剥夺还升高全局血清素水平，掩盖靶向浸润信号，并阻断星形胶质样胶质细胞中经验依赖的5-HT
+
+*   **[A modified lncRNA connects RNA acetylation to sodium channel regulation in pain associated with bone metastases.](https://pubmed.ncbi.nlm.nih.gov/43227289/)** (PMID: 43227289)
+    *   **简明总结（4–6句）**
+    *   该研究聚焦骨癌痛机制：已知FGF13可通过调控感觉神经元Na⁺通道促进伤害性信号。Chen等在大鼠骨癌痛模型中发现，NAT10依赖的lncRNA01103乙酰化可上调脊髓神经元中FGF13及Na⁺通道Nav1.7的表达。该NAT10–lncRNA01103–FGF13–Nav1.7轴增强脊髓神经元伤害
+
+*   **[NAT10-dependent acetylation of lncRNA01103 promotes bone metastasis-induced pain by enhancing FGF13- and Nav1.7-mediated nociception.](https://pubmed.ncbi.nlm.nih.gov/43227288/)** (PMID: 43227288)
+    *   
+
+*   **[Inhibition of Pseudomonas aeruginosa-secreted protease IV reduces lung inflammation.](https://pubmed.ncbi.nlm.nih.gov/43227236/)** (PMID: 43227236)
+    *   **简明中文总结（4–6句）**
+    *   该研究显示，铜绿假单胞菌分泌的赖氨酰内肽酶PrpL滴入小鼠肺部后可激活AP-1转录因子，并诱导IL-1
+
+*   **[Prevention of post-sphincterotomy bleeding during ERCP using a self-assembling peptide hemostatic gel.](https://pubmed.ncbi.nlm.nih.gov/43227233/)** (PMID: 43227233)
+    *   **简明中文总结（约5句）**
+    *   该单中心、非随机观察性研究评估了新型自组装肽止血凝胶 PuraStat® 在 ERCP 括约肌切开/预切开
+
+*   **[Total oxidant status and superoxide dismutase activity as differentiating biomarkers between the heart disease and indeterminate forms of Chagas disease in South American migrants in Spain.](https://pubmed.ncbi.nlm.nih.gov/43227229/)** (PMID: 43227229)
+    *   
+
+*   **[Mass spectrometry-based lipidomics profiling of Ascaris lumbricoides to identify potential drug targets.](https://pubmed.ncbi.nlm.nih.gov/43227224/)** (PMID: 43227224)
+    *   **简明总结（4–6句）**
+    *   1. 蛔虫（*Ascaris lumbricoides*）感染仍是重要被忽视热带病，而苯并咪唑类驱虫药耐药已降低疗效，亟需新靶点。
+    *   2. 本研究用LC-MS/MS分析成虫角皮
+
+*   **[Conjunctival, corneal, and tear film findings in survivors of Ebola virus disease in post-treatment era: Findings from Eastern Democratic Republic of the Congo.](https://pubmed.ncbi.nlm.nih.gov/43227221/)** (PMID: 43227221)
+    *   **简明中文总结（4–6句）**
+    *   1. 该研究评估了2018—2020年刚果（金）东部埃博拉病毒病（EVD）疫情后3.5年幸存者的结膜和角膜改变，纳入110例幸存者、104例年龄匹配密切接触者和109例健康对照。
+    *   2.
+
+*   **[Effects of menthol on BCRP expression and chemotherapeutic resistance via TRPM8 signaling in HepG2 and A549 cells.](https://pubmed.ncbi.nlm.nih.gov/43227220/)** (PMID: 43227220)
+    *   **中文总结（约5句）**
+    *   1. 该研究探讨薄荷醇是否通过诱导乳腺癌耐药蛋白（BCRP）表达，使肝癌HepG2和非小细胞肺癌A549细胞对抗癌药产生耐药，并考察TRPM8的作用。
+    *   2. 实时PCR显示，薄荷醇以浓度依赖方式显著上调HepG2和A549细胞中BCRP mRNA表达。
+    *   3. MTT实验表明，薄荷醇可减弱伊立替康和米托蒽醌的细胞毒性，而BCRP抑制剂Ko143可逆转该效应，证实BCRP参与其中。
+    *   4. TRPM8拮抗剂M8B可抑制薄荷醇诱导的BCRP表达，提示薄荷醇通过激活TRPM8上调BCRP。
+    *   5. 因此，薄荷醇可能降低BCRP底物类
+
+*   **[Real-world trajectories of eGFR and albuminuria with finerenone: A single-center cohort study.](https://pubmed.ncbi.nlm.nih.gov/43227214/)** (PMID: 43227214)
+    *   
+
+*   **[Integrated network pharmacology and transcriptomic meta-analysis identifies Alternaria alternata metabolites and host targets relevant to HIV latency.](https://pubmed.ncbi.nlm.nih.gov/43227204/)** (PMID: 43227204)
+    *   **简明中文
+
+*   **[Clonorosin B alleviates inflammatory response through NF-κB and MAPK pathways.](https://pubmed.ncbi.nlm.nih.gov/43227197/)** (PMID: 43227197)
+    *   
+
+*   **[Targeting UCA1 to overcome tamoxifen resistance and EMT through Wnt/β-catenin signaling in breast cancer.](https://pubmed.ncbi.nlm.nih.gov/43227190/)** (PMID: 43227190)
+    *   **摘要总结（约5句）**
+    *   1. 该研究通过整合临床数据
 
 
 <!-- DAILY_PAPERS_END -->
