@@ -12,110 +12,121 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-25
-*Fetched and summarized 24 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-26
+*Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Distinct Genetic Architecture of Colorectal Cancer Across Anatomical Subsites.](https://pubmed.ncbi.nlm.nih.gov/43240075/)** (PMID: 43240075)
+*   **[Spatially Resolved Proteomics Reveals Microenvironment-Associated Heterogeneity and Candidate Therapeutic Targets in a Clear Cell Renal Cell Carcinoma Tissue Section.](https://pubmed.ncbi.nlm.nih.gov/43241548/)** (PMID: 43241548)
+    *   **简明中文总结：**
+    *   该研究针对透明细胞肾细胞癌（ccRCC）瘤内异质性导致分子诊断和治疗干预困难的问题，采用基于激光捕获显微切割（LCM）的空间蛋白组学，在100 μm分辨率下分析一张ccRCC组织切片并鉴定出5,227种蛋白。无监督聚类可区分肿瘤、基质、免疫及过渡性区室，并发现即使形态学上无法区分的肿瘤区域也存在显著不同的分子程序，这种异质性无法通过常规H&E染色解析，为病理分类提供了更客观的分子依据。肿瘤-基质浸润程度与恶性程度密切相关，表现为代谢
+
+*   **[A Supramolecular Photosensitizer Enables Generation of Hydroxyl Radicals for Ferroptosis-Mediated Cancer Therapy.](https://pubmed.ncbi.nlm.nih.gov/43241545/)** (PMID: 43241545)
     *   
 
-*   **[Global Profiling of RNA Modifications and Functional Characterization of m7G/m3C in Mycobacterium tuberculosis.](https://pubmed.ncbi.nlm.nih.gov/43240074/)** (PMID: 43240074)
-    *   **简明总结（约5句）：**
-    *   该研究针对结核分枝杆菌（Mtb）RNA修饰分布与功能不清的问题，采用质谱定量策略在强毒株H37Rv中系统鉴定出20种RNA修饰，并发现其随细菌生长阶段动态变化。通过AlkAniline测序，研究在全转录组范围定位了1110个高置信m7G位点和734个m3C位点，提示二者在细菌生理中可能具有互补调控作用。整合转录组、蛋白质组和m7G/m3C甲基化组分析显示，这些修饰与蛋白丰度正相关，并与RNA-蛋白表达不一致相关，支持其在转录后调控中的重要性。对50株临床Mtb分离株的定量分析发现耐药与敏感菌株具有不同修饰模式，且异烟肼、利福平暴露可动态重塑m7G/m3C水平。生化验证进一步支持预测RNA甲基转移酶具有催化活性，并建立了原核生物首个m7G/m3C表观转录组图谱。
-    *   
-    *   **创新性总结：**
-
-*   **[Deep-GLOC: a knowledge-guided graph framework for resolving cholesterol metabolic programs and quantifying free cholesterol loading.](https://pubmed.ncbi.nlm.nih.gov/43240068/)** (PMID: 43240068)
-    *   **文献总结（5句）**
-    *   该文指出，传统转录组对胆固醇失调的量化多依赖单一复合基因集，会混淆胆固醇合成、摄取、酯化和排泄等机制不同的过程，掩盖有生物学意义的变异。作者提出知识引导的图表示学习框架 Deep-GLOC，整合转录组共表达与蛋白互作网络构建肝脏相关增强图，并用
-
-*   **[MCSwell: Thermodynamic Characterization of Binding Site Hydration.](https://pubmed.ncbi.nlm.nih.gov/43240056/)** (PMID: 43240056)
+*   **[Contact-Electro-Catalysis of CaF2 Regulated by Surface Fluorine.](https://pubmed.ncbi.nlm.nih.gov/43241543/)** (PMID: 43241543)
     *   **摘要总结（4–6句）**
-    *   该文指出，蛋白结合位点中的水分子通过介导稳定相互作用及置换时的去溶剂化惩罚，在配体识别中起核心作用，但可靠识别水化位点并量化其热力学贡献仍具挑战。传统MD模拟可表征结合位点水化，但对埋藏或部分遮挡位点采样受动力学屏障和高计算成本限制。作者提出MCSwell，一种GPU加速的巨正则蒙特卡洛（GCMC）方法，通过快速插入/删除水分子，稳健识别暴露及埋藏水化位点，并在严格统计力学框架下估计其热力学有利性。该方法具有高度可配置性和轻量Python接口，便于整合到基于结构的药物发现流程。与MD模拟及此前报道的WaterKit比较，MCSwell达到可比精度，同时将计算成本从数小时降至数
+    *   该研究建立CaF₂作为接触电催化（CEC）催化剂，并发现其CEC活性受表面氟含量显著调控。通过在不改变CaF₂物相的前提下调节表面Ca/F比，作者证明富氟表面可增强•OH和•O₂⁻的生成。CaF₂接触水滴的电学测量显示，表面氟含量越高，接触起电产生的正充电越强，且与CEC活性密切相关。CaF₂介导的CEC还可促进H₂O₂活化，产生额外•OH。研究表明表面氟是调节CEC活性的有效因素，
 
-*   **[AI-Driven Discovery of A7-20 as a Non-ATP-Competitive Aurora Kinase B (AURKB) Preferential Inhibitor with Antitumor Efficacy.](https://pubmed.ncbi.nlm.nih.gov/43240055/)** (PMID: 43240055)
-    *   **简明中文总结（5句）**
-    *   本研究针对在恶性肿瘤中常过表达的抗癌靶点AURKB，采用机器学习辅助的多阶段虚拟筛选发现先导化合物BX-912（A7
+*   **[Nanolithography-based patterning of polymeric materials to impart antimicrobial effects: principles and advances.](https://pubmed.ncbi.nlm.nih.gov/43241539/)** (PMID: 43241539)
+    *   **简明总结（约5句）：**
+    *   该综述系统梳理了用于聚合物表面图案化的光刻、复制模塑、纳米压印、电子束/扫描探针光刻、激光加工、双光子聚合、3D打印、等离子体、嵌段共聚物及胶体/毛细力光刻等方法，并讨论其如何通过表面结构调控微生物定植。研究表明，图案化表面可减少细菌附着、改变空间组织、延迟生物膜形成或降低细菌活力，但效果高度依赖菌种、特征尺寸、材料性质、条件膜和暴露条件。仅凭粘附减少或形态变形不能证明杀菌活性，物理/机械模型虽有助解释附着与包膜变形，但其假设仍需实验验证。杂化表面可叠加化学抗菌功能，但需合适对照以区分结构效应与化学效应。可靠评价应同时报告
 
-*   **[Association of Insulin Resistance Measures With Cryptogenic Axonal Polyneuropathy in Adults Without Type 2 Diabetes Mellitus.](https://pubmed.ncbi.nlm.nih.gov/43240053/)** (PMID: 43240053)
-    *   **摘要总结：**
-    *   该横断面病例对照研究纳入528名参与者（252例隐源性轴索性多发性神经病[CAP]患者、276名对照），探讨胰岛素抵抗与CAP的关联。CAP患者空腹胰岛素水平显著高于对照（中位10.0 vs 6.5 mIU/L）。调整代谢综合征、心血管病史、年龄、性别和吸烟状态后，胰岛素水平升高仍
-
-*   **[Structural Insights into 5-HT2A Receptor Selectivity and Biased Agonism.](https://pubmed.ncbi.nlm.nih.gov/43240048/)** (PMID: 43240048)
-    *   **简明总结：**
-    *   该综述利用冷冻电镜和X射线晶体学进展，从结构角度解释5-HT2A受体配体如何实现亚型选择性、疗效差异、表观偏向及不同动力学行为。作者按化学型（色胺类、苯烷基胺类、麦角林类及相关骨架）归纳配体在亲和力、5-HT2家族亚型选择性、激动/部分激动/拮抗/反向激动效应及信号偏好
-
-*   **[Immunohistochemical expression of HER2 and programmed death-ligand 1 in urothelial carcinoma: Clinicopathological study.](https://pubmed.ncbi.nlm.nih.gov/43239968/)** (PMID: 43239968)
+*   **[Directed Benzene Ring-Opening for Skeletal Reconstruction.](https://pubmed.ncbi.nlm.nih.gov/43241533/)** (PMID: 43241533)
     *   **简明中文总结（4–6句）**
-    *   该横断面研究纳入伊拉克Karbala地区60例尿路上皮癌（UC）组织样本，评估HER2与PD-L1表达及其与临床病理参数的关系。结果显示HER2表达率为48.3%（29/60），PD-L1表达率为51.7%（31/60）。HER2表达与肿瘤分级、肌层浸润和病理分期显著相关（P<0.05），但与年龄、性别无关；PD-L1表达则与肿瘤分级、分期、肌层浸润、血管浸润及实性生长方式显著相关（P<0.05）。作者认为PD-L1与高分级、晚期、肌层及血管浸润等侵袭性特征强相关，提示其在肿瘤进展和免疫逃逸中的作用；HER2主要与分级、肌层浸润和病理分期相关。对药物科学而言，该结果支持将PD-L1和HER2作为UC患者分层生物标志物，分别用于免疫检查点抑制剂和HER2靶向治疗的
-
-*   **[Implantable bioelectronic medicine for spinal cord injury.](https://pubmed.ncbi.nlm.nih.gov/43239912/)** (PMID: 43239912)
-    *   
-
-*   **[Meet the scientists testing peptide health claims.](https://pubmed.ncbi.nlm.nih.gov/43239894/)** (PMID: 43239894)
-    *   **摘要总结（约4–6句）**
-    *   1. 该摘要指出，肽类使用量正在激增。
-    *   2. 这一趋势推动研究者、监管者和临床界寻找关于肽类风险与获益的可靠数据。
-    *   3. 摘要的核心信息是证据需求与数据可靠性缺口，而非报告具体临床结果。
-    *   4. 与药物科学的相关性在于：肽类产品的质量、安全性、有效性和监管证据需被系统评价。
-    *   5. 药学人员应关注肽类产品的药物警戒、真实世界数据、标准化与循证风险沟通。
-    *   6. 由于摘要仅有一句话，具体研究设计、数据来源
-
-*   **[Advances in Computational Approaches for Pandemic Surveillance, Disease Characterization, and Prevention: Lessons from COVID-19.](https://pubmed.ncbi.nlm.nih.gov/43239878/)** (PMID: 43239878)
-    *   **中文总结（5句）**
-    *   该综述系统总结了COVID-19大流行期间计算科学、数据分析与生物学整合形成的计算框架，涵盖实时基因组流行病学、AI驱动传播建模和数字监测系统，用于快速监测、疾病表征及早期发现病毒传播。作者强调，将基因组学、数学建模、
-
-*   **[Is Technology Necessary for Personalized Knee Alignment? A Narrative Review of Targets, Errors, and Outcomes.](https://pubmed.ncbi.nlm.nih.gov/43239870/)** (PMID: 43239870)
-    *   **简明中文总结（5句）**
-    *   本文指出“个性化”与“使能技术”并非同义词：只有功能性对齐需借助技术确定目标，因为其目标来自术中测得的松弛度；而机械、运动学、限制运动学及反向运动学胫骨目标均可由站立位全长腿X线片设定。放射学规划仅在膝内翻和中性膝中得到验证；算术HKA角在内侧间室关节炎中与术中测量一致，
-
-*   **[A 30-Year-Old Male Pediatrician With Documented Complete Vaccination History and Laboratory-Confirmed Breakthrough Measles With Respiratory Involvement During a Measles Outbreak in Mexico.](https://pubmed.ncbi.nlm.nih.gov/43239847/)** (PMID: 43239847)
-    *   
-
-*   **[Deep Learning-Based Prediction of a Preoperative Radiological Score for Posterior Tympanotomy Accessibility in Cochlear Implant Surgery.](https://pubmed.ncbi.nlm.nih.gov/43239845/)** (PMID: 43239845)
-    *   **简明总结（5句）**
-    *   该研究开发并评估了一种
-
-*   **[Risk of hepatocellular carcinoma after HCV eradication: evidence of hidden cirrhosis in a real-world cohort.](https://pubmed.ncbi.nlm.nih.gov/43239843/)** (PMID: 43239843)
-    *   **简明总结（4–6句）**
-    *   该回顾性研究纳入451例接受直接抗病毒药物（DAA）治疗的慢性丙型肝炎患者，评估获得持续病毒学应答（SVR）后的肝细胞癌（HCC）发生风险及相关因素。随访期间18例（4%）发生HCC，其中66.7%发生在3年内，且61.1%的HCC患者基线已存在肝硬化。简化的探索性多变量Cox模型显示，基线AFP和APRI与后续HCC发生相关，可能有助于识别需要更密切监测的患者。研究提示，即使DAA实现病毒清除，晚期纤维化/肝硬化患者仍存在残余HCC风险。部分既往被判为非肝硬化者在HCC诊断时组织学发现肝硬化，提示基线可能低估晚期纤维化或随访中疾病进展。总体而言，SVR后仍需持续风险评估和HCC监测，这与DAA治疗后的药学管理和患者随访密切相关。
+    *   该文针对分子骨架编辑中“重构未活化苯环并扩展π共轭体系”这一难点，提出铜催化、吡啶导向的定向苯环开环策略，可在保持位点选择性的同时破坏原有共轭并重建C–C键。该方法可将π共轭由单一单元扩展为多共轭单元，从而高效构建聚集诱导发光（AIE）材料。所得材料发射波长可从可见光区调至近红外II区（NIR-II），并表现出有前景的光热治疗和成像性能。总体而言，该工作展示了定向芳环开环的通用策略，为分子骨架重塑和功能材料发现提供了新途径。与药物科学的相关性主要在于：为功能性探针、成像剂和光热治疗材料的后期骨架多样化与性能调控提供方法学工具。
     *   
     *   **创新性总结**
-    *   - 在真实世界
+    *   - 首次/系统提出铜催化、吡啶导向的未活化苯环定向开环策略，
 
-*   **[Solute Dispersion in Combined Activity-Driven and Pressure-Driven Flows in a Porous-Walled Capillary Tube.](https://pubmed.ncbi.nlm.nih.gov/43239837/)** (PMID: 43239837)
-    *   **简明总结（4-6句）：**
-    *   该论文针对被多孔介质包围的毛细管中溶质传输问题，在活性驱动流与压力驱动流共同作用下，解析推导了弥散系数表达式。作者采用Reynolds分解和截面平均方法，并通过强制毛细管-多孔介质界面处的溶质浓度与通量连续来刻画两介质相互作用。所得弥散系数取决于压力驱动（Poiseuille）贡献分数和Peclet数。该模型还可退化为非多孔壁毛细管情形（壁面溶质通量为零）。多孔壁与非多孔壁毛细管弥散系数的比较表明，考虑毛细管-多孔介质相互作用对确定该传输参数十分重要。该研究对靶向药物递送、微游动器和乳液等物理科学与工程应用具有重要意义。
-    *   
-    *   **创新性总结：**
-    *   - 建立了同时考虑活性驱动与压力驱动流的毛细管-
+*   **[Ketoreductase-Catalyzed Asymmetric Reduction of Benzo-Fused Heterocyclic Ketones: Chemoenzymatic Synthesis of Tegoprazan.](https://pubmed.ncbi.nlm.nih.gov/43241509/)** (PMID: 43241509)
+    *   **简明总结（5句）：**
+    *   手性苯并稠合杂环醇是药物合成中的重要合成子。本研究建立了酮还原酶KdoADH催化的苯并稠合O/S/N杂环酮不对称还原，可制备S构型手性杂环醇。进一步从Spathaspora sp. JA1鉴定出R对映选择性酮还原酶，其单点突变A129F
 
-*   **[A Pathologically Adaptive Conductive Microneedle Patch for Simultaneous Revascularization and Electrophysiological Restoration in Myocardial Infarction Therapy.](https://pubmed.ncbi.nlm.nih.gov/43239833/)** (PMID: 43239833)
-    *   **简明总结（5句）**
-    *   该研究针对心肌梗死后微血管塌陷、细胞外基质（ECM）过度降解和电
+*   **[Ferroptosis-inducing liposomes for synergistic glioma therapy by H2O2 homeostasis disruption and oxidative stress amplification.](https://pubmed.ncbi.nlm.nih.gov/43241489/)** (PMID: 43241489)
+    *   **简明总结（5句）：**
+    *   该研究针对肿瘤氧化还原失衡，构建了共递送喜树碱（CPT）、血红素（HEM）和葡萄糖氧化酶（GOx）的铁死亡诱导脂质体（CGH-LPs）。CGH-LPs通过CPT化疗产H₂O₂、GOx耗糖产H₂O₂并诱导饥饿治疗，实现双H₂O₂介导的化学动力学治疗（CDT），同时耗竭GSH并放大氧化应激。在胶质瘤细胞中，CGH-LPs可持续产生大量•OH和H₂O₂、耗竭GSH，并通过HEM增强脂质过氧化和GPX-4相关铁死亡。该脂质体还破坏内/溶酶体完整性并损伤线粒体活性。体内实验显示其具有显著抑瘤效果且无明显不良反应
 
-*   **[Pathogen-associated host gene signatures guide repurposing and CPX-Ace prodrug engineering to target malignancy and fungal infection.](https://pubmed.ncbi.nlm.nih.gov/43239791/)** (PMID: 43239791)
-    *   **摘要总结（中文）**
-    *   该研究提出“基于病原体信息的转录药物重定位”框架，利用病原体对宿主转录和代谢通路的重编程所创造的依赖关系，寻找感染和恶性肿瘤中的药理脆弱点。将该
-
-*   **[A persister enrichment model reveals how drug sequencing and carbon distribution shape multidrug persistence in Mycobacterium tuberculosis.](https://pubmed.ncbi.nlm.nih.gov/43239787/)** (PMID: 43239787)
-    *   **中文总结（4–6句）：**
-    *   结核病需长期联合化疗，部分原因是结核分枝杆菌可形成抗生素耐受的持留菌。该研究建立了一种快速、易操作的持留菌富集模型（PEM），发现去除甘油可提高细菌暴露于不同机制杀菌抗生素后的存活，且富集依赖于碳源种类而非丰度。利用PEM，作者证明异烟肼（INH）与利福平（RIF）的暴露时间顺序会影响多药持留表型。转座子测序筛选鉴定麦芽糖激酶（mak）为关键持留决定因子；mak缺失使菌株对INH+RIF更敏感，并削弱其在小鼠持续感染中的存活。代谢分析显示mak缺失破坏共代谢时的碳分配，引起生长缺陷和ADP-葡萄糖积累，而减少ADP-葡萄糖积累的glgC插入突变可改善这些表型。总体而言，PEM可作为
-
-*   **[VCP-dependent ERAD controls alternative splicing variants that escape mRNA quality control.](https://pubmed.ncbi.nlm.nih.gov/43239785/)** (PMID: 43239785)
+*   **[Acute beta-caryophyllene supplementation improves static apnea duration in elite divers: a double-blind crossover trial.](https://pubmed.ncbi.nlm.nih.gov/43241472/)** (PMID: 43241472)
     *   
 
-*   **[Dissemination and Implementation of a Family-Oriented Opioid Education Tool (MedSMA℞T Mobile) in Emergency Departments: Protocol for a Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43239758/)** (PMID: 43239758)
+*   **[Case report: primary percutaneous coronary intervention for ST-segment elevation myocardial infarction following tenecteplase thrombolysis in acute ischemic stroke.](https://pubmed.ncbi.nlm.nih.gov/43241470/)** (PMID: 43241470)
     *   **简明总结（4–6句）**
-    *   该摘要描述的是一项尚未产出疗效结果的随机对照试验方案，而非已完成研究
+    *   1. 急性缺血性卒中（AIS）静脉溶栓后短期内发生急性ST段抬高型心肌梗死（STEMI）罕见，但治疗矛盾突出：冠脉再灌注和抗栓治疗需与颅内出血风险平衡。
+    *   2. 本例65岁男性接受替奈普酶（tenecteplase）溶栓后2小时出现血流动力学恶化及前壁ST段抬高，急诊冠脉造影示左前降支中段血栓性闭塞、右冠慢性闭塞。
+    *   3. 为缩短双联抗血小板治疗（DAPT）时长，初始尝试药物涂层球
 
-*   **[Automatic Reinforcement Management System for Alcohol Use Disorders: Protocol for a Randomized Controlled Trial of an App-Based Contingency Management Intervention.](https://pubmed.ncbi.nlm.nih.gov/43239753/)** (PMID: 43239753)
-    *   **简明总结（4–6句）**
-    *   该文报道了一项针对酒精使用障碍（AUD）的2臂随机对照试验设计：120名成人AUD患者接受12周全自动数字平台ARMS递送的条件管理（CM）或非 contingent 对照干预。参与者每日通过蓝牙设备提交3次呼气酒精浓度样本；CM组仅对酒精阴性样本给予激励，对照组则对按时提交给予激励而不论
+*   **[Discovery of ASKC202, a Novel Selective and Potent Tricyclic c-Met Inhibitor.](https://pubmed.ncbi.nlm.nih.gov/43241449/)** (PMID: 43241449)
+    *   **摘要总结（5句）：**
+    *   1. EGFR-TKI 敏感的 NSCLC 常通过继发性 EGFR 突变、c-Met 等旁路信号激活或二者共同作用获得耐药。
+    *   2. 为克服该耐药，研究者发现了一系列新型三环类 c-Met 抑制剂，并通过构效关系（SAR）和成药性优化获得高选择性候选分子 ASKC202。
+    *   3. ASKC202 在酶水平和细胞增殖抑制方面表现强效，并在 c-Met 失调及 EGFR-TKI 耐药小鼠模型中显示稳健抗肿瘤活性。
+    *   4. 该分子还具备较高的体外代谢稳定性和多物种良好的药代动力学（PK）特征。
+    *   5. ASKC202 目前处于临床开发阶段，本文披露了其发现过程及临床前特征；其与药物科学的相关性在于为 EGFR-TKI 耐药 NSCLC 提供了靶向 c-Met 旁路耐药的新型候选药物。
+    *   
+    *   **创新
 
-*   **[XPO1: From Fundamental Cell Biology to Cancer Therapy.](https://pubmed.ncbi.nlm.nih.gov/43239742/)** (PMID: 43239742)
+*   **[Outcomes after resection of oslo score 0-2 colorectal liver metastases: Ten or more metastases identify a high-risk subgroup - a single-center retrospective cohort study.](https://pubmed.ncbi.nlm.nih.gov/43241448/)** (PMID: 43241448)
+    *   **简明中文总结（5句）**
+    *   该回顾性队列研究纳入2011—2024年Mayo Clinic Rochester接受肝切除的551例结直肠癌肝转移（CRLM
+
+*   **[Fragment-Based Discovery and Optimization of Allosteric Inhibitors Targeting the TRPM2 NUDT9H Domain.](https://pubmed.ncbi.nlm.nih.gov/43241447/)** (PMID: 43241447)
+    *   **简明总结：**
+    *   TRPM2是一种受ADP-核糖门控、可通透Ca²⁺的阳离子通道，在氧化应激下介导Ca²⁺内流。本研究围绕TRPM2的NUDT9H结构域开展基于片段的小分子抑制剂发现与优化。通过STD NMR筛选片段，并结合甲基化学位移扰动和计算对接，提示命中片段结合于ADP-核糖结合口袋邻近区域。经结构指导优化和
+
+*   **[On the Metabolic Stability of Alkyl Aryl Ethers: Evidence for the Dominance of HAT over SET Pathways and Identification of the Fluoromethylcyclopropyl Group as a Stable Alternative to the tert-Butyl Residue.](https://pubmed.ncbi.nlm.nih.gov/43241446/)** (PMID: 43241446)
     *   
 
-*   **[24-hour urinary aldosterone for detecting primary aldosteronism: a multicentre cohort study.](https://pubmed.ncbi.nlm.nih.gov/43239730/)** (PMID: 43239730)
+*   **[Continuous-Flow Reductive Coupling of Terminal Alkynes with Formalin for Access to Branched Allylic Alcohols.](https://pubmed.ncbi.nlm.nih.gov/43241444/)** (PMID: 43241444)
+    *   **简明总结（4–6句）**
+    *   该文针对支链烯丙醇骨架在生物活性分子和医药中间体中的重要性，指出传统间歇式直接合成方法存在动力学慢、放大困难、步骤长等问题。作者开发了连续流可见光有机光氧化还原/钴双催化体系，实现末端炔烃与甲醛的区域选择性还原偶联，以良好产率和优异区域选择性获得支链烯丙醇。THF/DMF混合溶剂体系保证了均相流体行为，使反应可在环境条件下运行。该方法缩短反应时间、消除放大瓶颈，为支链烯丙醇提供了实用且可规模化的合成路径。与药物科学的相关性在于：支链烯丙醇是药物活性分子和医药合成的重要架构，该工艺有望为相关药物及中间体提供更可放大的制备方案。
+    *   
+    *   **创新性总结**
+    *   - 将连续流、可见光有机光催化与钴催化结合，用于末端炔与甲醛的区域选择性还原偶联。
+    *   - 通过THF/DMF混合溶剂实现均相流动，兼顾反应选择性与工程可放大性。
+    *   - 在温和条件下缩短反应
+
+*   **[RNA Imaging and Spatial Distribution Analysis by Expansion Microscopy Using an All-in-One Switchable FISH Platform.](https://pubmed.ncbi.nlm.nih.gov/43241440/)** (PMID: 43241440)
+    *   
+
+*   **[Predicting liver function decline after drug-eluting bead transarterial chemoembolization in patients with hepatocellular carcinoma using pretreatment magnetic resonance imaging and clinical features.](https://pubmed.ncbi.nlm.nih.gov/43241438/)** (PMID: 43241438)
+    *   **简明中文总结（5句）**
+    *   1. 该单中心回顾性研究纳入189例中期肝细胞癌（HCC）患者，旨在开发整合双期增强MRI深度学习特征、肝脾自动分割体积及临床参数的多模态模型DualPhaseRegNet，以预测TACE后白蛋白-胆红素（ALBI）分级升高所代表的肝功能下降风险。
+    *   2. 总体肝功能下降发生率为28.6%（54/189）；发生下降者接受药物洗脱微球TACE（DEB-TACE）后的2年总生存率低于未下降者（59.6% vs 71.2%，P=0.019）。
+    *   3. 模型在训练队列的准确度、敏感度、特异度分别为90.7%、79.1%、95.4%，在测试队列分别为81.
+
+*   **[Binocular Vision Disorders Following Non-Strabismus Ocular Surgery: Mechanisms, Risk Factors, and Management.](https://pubmed.ncbi.nlm.nih.gov/43241432/)** (PMID: 43241432)
+    *   
+
+*   **[Fundamentals and Applications of Bottlebrush Polymers and Bottlebrush Polyelectrolytes Probed Using Atomistic Simulations: A Perspective.](https://pubmed.ncbi.nlm.nih.gov/43241422/)** (PMID: 43241422)
+    *   **简明中文总结（4–6句）**
+    *   瓶刷聚合物（BBP）和瓶刷聚电解质（BBPE）是将多条聚合物链接枝到主链上的复杂结构，具有独特性质，广泛应用于固体聚合物电解质、润滑、自修复材料、药物递送和柔性电子等领域。尽管理论、粗粒化模拟和实验研究已显著推进对其认识，但能够显式描述每个原子、水分子和反离子行为的全原子分子动力学（MD）模拟直到近期才被用于研究其基础与应用。该Perspective文章总结了全原子MD可显著推进BBP/BBPE研究的代表性工作，并展望未来机会，包括利用全原子MD实现基础发现、指导电池与非电池应用设计、结合机器学习加速发现，以及开发和完善用于粗粒化和全原子MD的力场。与药物科学的相关性主要在于BBP/BBPE作为药物递送载体的应用潜力，全原子MD可从原子尺度揭示水合、静电、反离子和链构象对载体组装与性能的影响。总体而言
+
+*   **[Palladium-Catalyzed Asymmetric Intermolecular [5 + 2] Cycloaddition of 1,3-Dienes with Oxidopyrylium Ylides.](https://pubmed.ncbi.nlm.nih.gov/43241421/)** (PMID: 43241421)
+    *   **中文总结：**
+    *   该文报道了一种手性Pd(0)催化的1,3-二烯与氧化吡喃鎓叶立德的分子间不对称[5+2]环加成反应。该转化的关键在手性Pd(0)催化剂的双重活化作用：既促进acetoxypyranone前体原位生成反应性氧化吡喃鎓叶立德，又通过η2配位和π-反给作用活化1,3-二烯。反应可构建多种密集官能化的
+
+*   **[Photoinduced Stereoselective Radical C1,C3-Dialkylation of Sugars.](https://pubmed.ncbi.nlm.nih.gov/43241374/)** (PMID: 43241374)
+    *   **简明总结（约5句）：**
+    *   该文针对糖类单点自由基修饰成熟但一步多位点骨架修饰仍困难的问题，开发了一种可见光驱动的模块化、立体选择性糖C1,C3-双烷基化与C1
+
+*   **[[Site-specific knock-in and functional assessments of the circRNA key component internal ribosome entry site in human cells].](https://pubmed.ncbi.nlm.nih.gov/43241328/)** (PMID: 43241328)
+    *   
+
+*   **[[Frontier advances in precision gene editing for anti-tumor therapy].](https://pubmed.ncbi.nlm.nih.gov/43241327/)** (PMID: 43241327)
+    *   **简明中文总结（4-6句）**
+    *   该综述指出，基因治疗因高特异性、低全身毒性和克服耐药的优势，已成为肿瘤治疗的前沿方向。文章系统梳理了CRISPR-Cas9精准基因编辑、碱基编辑、表观基因组编辑，以及CAR-T、CAR-NK和基因编辑TIL等工程化免疫细胞疗法的分子机制与临床转化进展。精准基因编辑既可靶向修饰肿瘤相关基因以抑制恶性进展，也可改造免疫细胞以增强抗肿瘤免疫应答。尽管临床前和临床研究取得重要进展，该领域仍面临脱靶风险、递送效率有限、免疫原性和生产成本高等挑战。未来需优化编辑技术、提高精度与安全性、发展联合治疗策略并加速临床转化。总体而言，该综述为肿瘤基因治疗后续研究和临床转化提供了重要参考，与药物科学中的递送系统、安全性评价、生产质控及联合用药策略密切相关。
+    *   
+    *   **创新性总结**
+    *   - 系统整合了精准基因编辑（CRISPR-Cas9、碱基编辑、
+
+*   **[[Base editing corrects oncogenic KRAS mutations in cancer cells and three-dimensional tumor spheroid models].](https://pubmed.ncbi.nlm.nih.gov/43241326/)** (PMID: 43241326)
+    *   **简明中文总结（4–6句）**
+    *   该研究针对临床常见但缺乏成熟靶向药物的KRAS第12位密码子非G12C突变，探索利用腺嘌呤碱基编辑器（ABE）在不产生DNA双链断裂的情况下进行A→G精准纠正。作者在胰腺癌PANC-1（KRAS G12D）和肺癌A549（KRAS G12S）细胞中系统筛选sgRNA与碱基编辑器组合，确定最佳方案分别为sgRNA2/SpRY-ABEmax和sgRNA3/SpRY-ABEmax。经慢病毒递送后，两株细胞中KRAS突变位点的A→G纠正效率分别达到86.5%和81
+
+*   **[[Progress in genome editing technologies and engineering applications of Pseudomonas].](https://pubmed.ncbi.nlm.nih.gov/43241311/)** (PMID: 43241311)
+    *   **简明中文总结（4-6句）**
+    *   该综述聚焦假单胞菌（*Pseudomonas*）基因组编辑技术，指出其在
+
+*   **[Enantioselective Synthesis of 1,n-Dicarbonyl α-Chiral Sulfones from Cycloalkanols via dual Photoredox and Organocatalytic Radical SO2 Insertion.](https://pubmed.ncbi.nlm.nih.gov/43241300/)** (PMID: 43241300)
     *   
 
 
