@@ -12,96 +12,103 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-27
-*Fetched and summarized 23 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-28
+*Fetched and summarized 24 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[5-HT2/5-HT7 Receptor Antagonists: Mechanochemical Synthesis, Cross-Species Functional Characterization, and ADME/Tox Assessment.](https://pubmed.ncbi.nlm.nih.gov/43242784/)** (PMID: 43242784)
+*   **[Therapeutic Remodeling and Dynamic Molecular Monitoring of Diabetic Wounds.](https://pubmed.ncbi.nlm.nih.gov/43243615/)** (PMID: 43243615)
+    *   **摘要总结（5句）**
+    *   1. 慢性伤口源于持续代谢与炎症失调，现有生物活性材料多依赖延迟的宏观终点评价，难以动态获取决定再生的分子状态。
+    *   2. 作者构建了分子反馈引导的再生纳米平台，将治疗干预与伤口分子轨迹的纵向解码整合于一体。
+    *   3. 平台核心为对称双异质界面Au-PB-Au三聚体纳米颗粒，界面电子再分布增强葡萄糖氧化酶、超氧化物歧化酶和过氧化氢酶样活性，从而协同耗竭葡萄糖并清除ROS，改善糖尿病伤口微环境、加速修复。
+    *   4. 普鲁士蓝核同时作为本征拉曼沉默内标，实现
+
+*   **[TRPV4 activation drives mesenteric lymphatic pumping via a cyclo-oxygenase-independent thromboxane receptor agonist.](https://pubmed.ncbi.nlm.nih.gov/43243597/)** (PMID: 43243597)
     *   
 
-*   **[Engineering Interfacial Protein Layer Arrests Coalescence in Bilayer-Rich Nanoporous Liquid-Liquid Phase-Separated Droplets.](https://pubmed.ncbi.nlm.nih.gov/43242778/)** (PMID: 43242778)
-    *   **中文总结（5句）：**
-    *   液-液相分离（LLPS）凝聚液滴可作为细胞模拟系统的新型底盘，但其易发生聚并融合成单一相，导致独立微区身份丢失。该研究通过工程化界面蛋白层，构建了富含双层的纳米多孔凝聚物（“海绵”）液滴，使其在24小时内抗聚并稳定。所得固着及寡液滴簇在宽离子强度和复杂生化
-
-*   **[Melanoma metabolic reprogramming: global research trends and current insights.](https://pubmed.ncbi.nlm.nih.gov/43242764/)** (PMID: 43242764)
-    *   **简明总结（约5句）**
-    *   该研究对2006—2025年Scopus收录的984篇黑色素瘤代谢研究论文进行文献计量分析，显示该领域发文量持续增长。美国和中国是主要贡献国家，其中美国具有最强的国际合作网络；作者关键词可归为7个主题聚类。时间分析显示，免疫代谢、机器学习、单细胞测序和泛癌研究关注度上升，高被引关键词主要集中于免疫代谢和程序性细胞死亡。突现分析表明，凋亡和线粒体研究兴趣持续时间最长，而肿瘤微环境和氧化磷酸化是近期新兴主题。研究结论认为，黑色素瘤代谢研究已从核心代谢
-
-*   **[Reactive Oxygen Species Responsive Poly (lactic-co-glycolic acid) Nanoparticles for Microenvironment-Triggered Delivery of Upadacitinib in Osteoarthritis.](https://pubmed.ncbi.nlm.nih.gov/43242758/)** (PMID: 43242758)
-    *   **摘要总结（5句）：**
-    *   本研究针对骨关节炎（OA）的慢性炎症、氧化应激和软骨降解，开发了含硫缩酮的PLGA纳米粒（PLGANPs）用于局部递送乌帕替尼（UPA）。采用纳米沉淀法制备，并通过2³全因子设计优化包封率、粒径
-
-*   **[Molecular Precision of Polyoxyl 35 Castor Oil Improves Paclitaxel Tumor Delivery and Therapeutic Efficacy.](https://pubmed.ncbi.nlm.nih.gov/43242757/)** (PMID: 43242757)
+*   **[Secondary Stabilizer Injuries and Increased Lateral Tibial Slope Contribute to Residual Passive Anterior Tibial Subluxation of the Lateral Compartment After Anterior Cruciate Ligament Reconstruction.](https://pubmed.ncbi.nlm.nih.gov/43243568/)** (PMID: 43243568)
     *   
 
-*   **[Neighborhood Opportunity and Asthma-Related Acute Care Utilization Among Children in New York State.](https://pubmed.ncbi.nlm.nih.gov/43242746/)** (PMID: 43242746)
-    *   **简明总结（4-6句）**
-    *   该回顾性队列研究利用2023年纽约州住院和急诊数据库，纳入57,100名2–17岁哮喘儿童，评估社区机会指数（COI）较高与哮喘相关急诊就诊和住院的关联。总体上，59.3%的患儿居住在低机会社区；较高的社区机会与每千名儿童减少27.07次急诊就诊和6.49次住院相关。关联存在明显异质性：健康环境、住房、教育资源与财富等COI子域关联最强，
-
-*   **[Relation-Aware Graph-Hypergraph Networks for Antibody Sequence-Structure Co-Design.](https://pubmed.ncbi.nlm.nih.gov/43242730/)** (PMID: 43242730)
-    *   
-
-*   **[Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking.](https://pubmed.ncbi.nlm.nih.gov/43242729/)** (PMID: 43242729)
-    *   
-
-*   **[Phosphorylation-regulated phase separation of nemo-like kinase suppresses hepatocellular carcinoma by inactivating oncogenic ETV4.](https://pubmed.ncbi.nlm.nih.gov/43242726/)** (PMID: 43242726)
-    *   **摘要总结**
-    *   该研究探讨液-液相分离（LLPS）在原发性肝癌中的失调机制，并鉴定Nemo样激酶（NLK）为一种通过其N端内在无序区（IDR）发生LLPS的抑癌因子。NLK的抑癌功能依赖其形成凝聚体，且凝聚体组装在生理和病理状态下受动态调控。NLK S522位点磷酸化（p-NLK(S522)）对凝聚体稳定性至关重要，并受蛋白磷酸
-
-*   **[Circadian drugs disrupt mitochondrial integrity and sensitize cancer cells to radiation and PPARγ antagonism.](https://pubmed.ncbi.nlm.nih.gov/43242725/)** (PMID: 43242725)
-    *   **简明总结（约5句）：**
-    *   该研究评估低剂量昼夜
-
-*   **[Protocol for synthetic induction of an endosymbiotic trait in Drosophila melanogaster.](https://pubmed.ncbi.nlm.nih.gov/43242723/)** (PMID: 43242723)
-    *   **简明总结（4–6句）**
-    *   该论文提出一套实验方案：通过化学调节宿主表观遗传通路，在无共生体的黑腹果蝇中诱导广泛的共生体相关性状——细胞质不亲和（CI）。方案涵盖化学处理食物制备、受控幼虫转移、成虫收集、交配及孵化率评分等关键步骤。其核心发现是，不依赖共生体本身，仅通过化学干预宿主表观遗传状态即可模拟/诱导CI表型。作者据此提供框架，利用对共生体诱导CI机制的理解，开发“无共生体”策略来操纵节肢动物繁殖。与药物科学的相关性在于：该方案体现了小分子/化学工具调控表观遗传与生殖表型的化学生物学思路，可用于筛选表观遗传调节剂并评估其对生殖终点的影响。完整操作细节参见Kaur等。
+*   **[Immune-Metabolic Drug Conjugates: Emerging Principles for Cancer Drug Design.](https://pubmed.ncbi.nlm.nih.gov/43243566/)** (PMID: 43243566)
+    *   **中文总结（4–6句）**
+    *   癌症代谢与抗肿瘤免疫在功能上相互关联，但针对二者的治疗策略长期独立开发。近期研究开始将代谢与免疫功能整合到单一治疗实体中，以实现独立给药难以达到的药理协调。作者将这一新兴设计逻辑概念化为“免疫代谢药物偶联物（IMDCs）”，并基于疾病相关关系中代谢与免疫功能的机制合理性整合提出工作定义。综述覆盖葡萄糖、核苷酸、谷氨酰胺和脂质代谢的代表性策略，指出“机制互补性”是IMDCs的定义性原则，而细胞背景和分子架构是可变的特征。IMDCs有望改善治疗选择性、药理协调性及适应性反应，并可通过问题驱动框架进行合理设计。更广泛而言，IMDCs体现了多功能药物设计从“组合单个靶点”向“围绕生物过程间疾病相关关系工程化治疗”的转变。
     *   
     *   **创新性总结**
-    *   - 建立无共生体果蝇中化学
 
-*   **[Integrated Transcriptome and Chromatin Accessibility Analyses Reveal GmALS3-Mediated Aluminum Detoxification in Soybean Roots.](https://pubmed.ncbi.nlm.nih.gov/43242685/)** (PMID: 43242685)
+*   **[Suspected Drug-Associated Coronary Vasospasm With Transient ST-Segment Elevation During Multi-Agent Chemotherapy in a Patient With Gastric Cancer: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43243562/)** (PMID: 43243562)
     *   
 
-*   **[Asymmetric Synthesis of Stelliferin D, Globostelletins C and D.](https://pubmed.ncbi.nlm.nih.gov/43242682/)** (PMID: 43242682)
-    *   **中文总结（约5句）：**
-    *   该研究首次实现了异马拉巴烷型三萜 stelliferin D 的不对称合成，以商业可得香紫苏内酯为起点仅需13步。合成策略的关键在于两处转化：利用工程化 P450BM3 催化区域和立体选择性 C–H 氧化
-
-*   **[Conjugation Location-Dependent Stability Shifts in Antibody-Drug Conjugate Mimics Revealed by Collision-Induced Unfolding.](https://pubmed.ncbi.nlm.nih.gov/43242680/)** (PMID: 43242680)
-    *   **中文总结（4–6句）**
-    *   该研究针对抗体偶联药物（ADC）因DAR和偶联位点不同而产生异质性、现有方法难以解析位点特异性结构影响的问题，开发了基于cIM-MS的DAR分辨结构分析方法，并应用于两种分别于Fc和Fab区域偶联的ADC模拟物。天然碰撞截面分析显示，DAR2的Fab偶联离子截面约增加4%，而Fc偶联后无显著变化。定量CIU分析表明，Fc偶联主要引起高能CIU转变的稳定性偏移，Fab偶联则影响低能转变；Fab片段中层CIU分析进一步显示N端（VL/VH）偶联对低能转变影响更大（约20%偏移）。Fc偶联还改变了去折叠
-
-*   **[Achieving Visual Differentiation of Medicinal Plant Varieties, Origins, and Tissue Localization Using DESI-MRM-MS/MS Combining In Situ Acidification and Alkalization.](https://pubmed.ncbi.nlm.nih.gov/43242663/)** (PMID: 43242663)
-    *   
-
-*   **[Analysis of empirical derived clinical characteristics of nutritional and metabolic disease testing and FIB-4 elevation in adults: heterogeneity of mortality due to metabolic and nutritional fragility.](https://pubmed.ncbi.nlm.nih.gov/43242605/)** (PMID: 43242605)
-    *   **简明中文总结（5句）**
-    *   1. 该研究指出，FIB-4指数仅基于年龄和三项常规检测指标，即可在日常诊疗中以极低成本提示代谢应激和肝纤维化活动的早期信号，为二级预防提供入口。
-    *   2. 研究基于连续10个NHANES周期的成人队列，在FIB-4升高人群中采用潜在剖面分析，依据肝酶、血小板、炎症指标和血脂等常规可及
-
-*   **[Clinical Characteristics of Complex-to-Manage Psoriatic Arthritis: A Cross-sectional Analysis of the SPARKLE-J Registry.](https://pubmed.ncbi.nlm.nih.gov/43242603/)** (PMID: 43242603)
-    *   **简明中文总结：**
-    *   该研究基于日本多中心银屑病关节炎（PsA）注册登记SPARKLE-J的272例基线数据，将GRAPPA的复杂管理（C2M）和治疗难治（TR）概念操作化并评估其比例与临床特征。结果显示，21.0%（57/272）的患者符合C2M-PsA定义，2.2%（6/272）符合TR-PsA定义。C2M-PsA要求既往使用过b/tsDMARD、持续症状且患者或医生感知存在棘手问题；TR-PsA还要求至少三类药物（
-
-*   **[An Integrated Cu2O-Based Electrochemical Platform for Single-Use Creatinine Analysis in Blood and Urine.](https://pubmed.ncbi.nlm.nih.gov/43242592/)** (PMID: 43242592)
-    *   **简明总结：**
-    *   该研究针对慢性肾病（CKD）监测中常规肌酐检测依赖中心实验室的问题，开发了一次性、非酶
-
-*   **[Older age at diagnosis and peripheral neurological manifestations recorded at week 48 in EGPA: a multicentre J-CANVAS cohort.](https://pubmed.ncbi.nlm.nih.gov/43242581/)** (PMID: 43242581)
-    *   
-
-*   **[Insights into chemical modifications of modified alginate for cardiovascular disease and tissue engineering.](https://pubmed.ncbi.nlm.nih.gov/43242571/)** (PMID: 43242571)
-    *   
-
-*   **[Molecular Allergy Diagnostics in Clinical Practice: Implementation, Limitations and Opportunities-An EAACI Task Force Report.](https://pubmed.ncbi.nlm.nih.gov/43242568/)** (PMID: 43242568)
+*   **[Regional Citrate Anticoagulation for Continuous Kidney Replacement Therapy: Evidence, Safety Monitoring, and Clinical Implementation.](https://pubmed.ncbi.nlm.nih.gov/43243561/)** (PMID: 43243561)
     *   **简明中文总结（4–6句）**
-    *   该研究由EAACI“Beyond MAUG 2.0”任务组开展，旨在描述分子过敏诊断/组分解析诊断（CRD）在常规实践中的实施现状。研究对75个国家852名过敏诊疗相关专业人员进行了国际横断面在线调查，受访者以欧洲临床医生为主。结果显示84.4%曾使用CRD，患者量大及复杂过敏病例暴露更多者使用更常规、更熟悉。CRD最常用于食物、植物吸入物和蜂毒过敏，
+    *   该叙述性综述聚焦连续性肾脏替代治疗（CKRT）中区域枸橼酸抗凝（RCA）的安全可靠实施。比较证据总体支持RCA较全身肝素延长滤器寿命并减少出血，但对死亡率、肾功能恢复和住院时间的影响仍不确定。作者用“结构—过程—结果”框架整合随机试验、系统评价、共识、观察性研究和实施报告，将处方、相容液体、离子钙检测周转、人员能力、钙补充、采样与趋势监测、升级规则和审计反馈等环节与滤器存活、停机时间、交付剂量、代谢并发症、出血及方案依从性联系起来。综述强调应区分直接比较证据、间接观察证据和基于证据的操作推断。核心观点是RCA应作为高可靠性临床路径实施，而非孤立的抗凝医嘱；肝功能障碍、休克
 
-*   **[Development and evaluation of sodium taurocholate-lipid-polymer hybrid nanoparticles for enhanced naringenin delivery and therapeutic efficacy.](https://pubmed.ncbi.nlm.nih.gov/43242565/)** (PMID: 43242565)
-    *   **简明总结（4–6句）**
-    *   本研究构建了牛磺胆酸钠修饰的脂质-聚合物杂化纳米粒（LPHNPs）包载柚皮素（NARG），用于代谢功能障碍相关脂肪性肝病（MASLD）的肝保护评价。制剂采用单步纳米沉淀法结合脂质修饰聚合物表面工程制备，优化后NARG-LPHNP与Chol-NARG-LPHNP粒径分别为221和234 nm，ζ电位为-17和-22.8 mV，包封率82–85%，载药量17.8–19.2%。其中Chol-NARG-LPHNP表现出更强的渗透性，并显著降低血清ALT、AST（p
+*   **[Novel β-Carbolines as Antiproliferative Agents: Synthesis, Biological Testing, Early ADME Screening and In Silico Investigation.](https://pubmed.ncbi.nlm.nih.gov/43242775/)** (PMID: 43242775)
+    *   该研究以1-甲酰基-β-咔啉为起点，利用Ugi、Kabachnik-Fields和Biginelli反应构建了多类新的β-咔啉衍生物，拓展了这一药理学活性骨架的化学空间。研究在HL-60白血病细胞和C6胶质瘤细胞中评价新化合物的抗增殖作用，并以NIH 3T3成纤维细胞作为对照考察候选化合物的肿瘤选择性。为解释生物活性，作者结合突变数据和分子盲对接识别潜在靶点、结合模式及关键分子间相互作用。最后，基于生物学和计算模拟结果优先选出两个化合物，进行理化性质和ADME评价以判断其成药性及药代动力学潜力。总体而言，该摘要展示了一个从合成、表型筛选、选择性评价到靶点模拟和早期ADME评估的整合药物发现流程，但
 
-*   **[Dual Targeting of FAP and Integrin αvβ3 with 177Lu-Labeled Radiopharmaceuticals for Enhanced Antitumor Efficacy.](https://pubmed.ncbi.nlm.nih.gov/43242505/)** (PMID: 43242505)
-    *   **摘要总结（4–6句）**
-    *   该研究针对双靶向放射性药物在保持配体靶向效率与良好药代动力学方面的挑战，基于FAP-2286通过连接子优化设计并合成了一系列同时靶向FAP和整合素αvβ3的放射性药物，以兼顾肿瘤细胞与肿瘤微环境中的癌症相关成纤维细胞（CAFs）。其中，177Lu-FPR表现出最强的FAP结合
+*   **[Distance-Engineered Magnetothermal-Luminescent Nanoplatforms with Thermometric Readout: Balancing Competing Functionalities.](https://pubmed.ncbi.nlm.nih.gov/43242416/)** (PMID: 43242416)
+    *   **中文总结：**
+    *   该研究针对单一纳米平台集成成像、传感与治疗功能时设计需求相互竞争的问题，构建了三类基于罗丹明和Fe
+
+*   **[Antileishmanial Potential of 1,2,4-Triazole Imines: Design, Synthesis, Characterization and In Vitro, Ex Vivo, and In Silico Studies.](https://pubmed.ncbi.nlm.nih.gov/43242358/)** (PMID: 43242358)
+    *   
+
+*   **[Synthesis, Biological Evaluation, and Molecular Modeling of Novel Coumarin-Carbohydrazide-Aminobenzoyl Hybrids as Potential SARS-CoV-2 Cysteine Protease Inhibitors.](https://pubmed.ncbi.nlm.nih.gov/43242340/)** (PMID: 43242340)
+    *   
+
+*   **[De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.](https://pubmed.ncbi.nlm.nih.gov/43242326/)** (PMID: 43242326)
+    *   **简明总结（约5句）：**
+    *   该研究通过计算设计围绕最小芳香π-堆叠基序的蛋白质，以结合蒽环类抗癌药阿霉素。对12个设计蛋白的实验表征获得了一个μM级阿霉素结合蛋白，随后两轮设计优化提高了支架稳定性和亲和力，最终得到85个残基、解离常数85 nM的高亲和力结合蛋白。X射线晶体结构证实了设计中的π-π堆叠相互作用具有较高准确性。该设计蛋白还能保护培养细胞免受阿霉素诱导的细胞毒性。与以往基于重复蛋白或天然折叠的配体结合蛋白设计不同，该蛋白采用此前未观察到的五螺旋球状折叠，表明小于100残基的紧凑蛋白仍存在广阔的功能性折叠空间。总体上，该工作证明基
+
+*   **[Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.](https://pubmed.ncbi.nlm.nih.gov/43242325/)** (PMID: 43242325)
+    *   该研究针对黑色素生成关键酶酪氨酸酶（TYR），构建了基于机器学习的流程来预测化合物对双孢蘑菇酪氨酸酶（AbTYR）的抑制活性，并将其作为人TYR的廉价替代模型，以加速早期抑制剂发现。研究整理并处理了AbTYR活性/非活性化合物数据集，将5种分子指纹与3种算法组合，并通过超参数优化筛选最佳模型。为衔接计算与实验，作者用独立活性/非活性化合物集测试ML流程，并对预测得到的活性命中物进行分子对接，分析其与活性位点的结合模式和配体-蛋白相互作用。初步测试显示该ML模型性能良好，提示
+
+*   **[Synthesis and Biological Evaluation of geo136 as an AUTOTAC-Inspired SRPK1 Hybrid Inhibitor Displaying Enhanced Antiproliferative Activity.](https://pubmed.ncbi.nlm.nih.gov/43242316/)** (PMID: 43242316)
+    *   
+
+*   **[Development of Affinity-Based Protein Profiling Probes for Pyoverdine Synthetases in Pseudomonas aeruginosa.](https://pubmed.ncbi.nlm.nih.gov/43242174/)** (PMID: 43242174)
+    *   **简明中文总结（5句）：**
+    *   绿脓菌素（pyoverdine）是铜绿假单胞菌的主要铁载体，参与铁获取和毒力调控，其生物合成由
+
+*   **[Design, Synthesis, Characterization, and Biological Profiling of Pyrazole-Thiazolylpyrazole Hybrids: Antiproliferative, Antioxidant, and DNA Interaction Studies.](https://pubmed.ncbi.nlm.nih.gov/43235884/)** (PMID: 43235884)
+    *   **文献总结（约5句）**
+    *   1. 该研究采用Knorr吡唑合成法，将噻唑基吡唑连接的酰肼（7）与β-二酮（8）在乙醇回流条件下缩合，合成了一系列新型吡唑-噻唑基吡唑杂合体（9），并通过包括2D NMR在内的光谱数据确证结构。
+    *   2. 抗癌筛选显示，化合物9j和
+
+*   **[Recent Advances on Cytosolic Phospholipase A2 Inhibitors for the Treatment of Cancer and Neurodegenerative Diseases.](https://pubmed.ncbi.nlm.nih.gov/43235777/)** (PMID: 43235777)
+    *   **简明总结（4-6句）：**
+    *   该综述聚焦胞质磷脂酶A2（cPLA2）家族，尤其是cPLA2α，总结其在膜磷脂代谢、脂质信号传导及炎症中的调控作用，并连接细胞脂质稳态改变与疾病信号。现有证据提示cPLA2α活性参与癌症以及阿尔茨海默病、帕金森病等神经退行性疾病。文章系统梳理了cPLA2在疾病相关信号中的作用及小分子抑制剂研发进展。常用工具化合物AACOCF3选择性有限，难以区分cPLA2依赖效应与脱靶机制，这是该领域的重要方法学挑战。新型强效cPLA2α抑制剂GK420和BRI-
+
+*   **[Computational Elucidation of the Interactions Between Catechol-O-Methyltransferase With Neurotransmitter Catecholamines and Selected Therapeutic Molecules.](https://pubmed.ncbi.nlm.nih.gov/43235594/)** (PMID: 43235594)
+    *   **简明总结（5句）**
+    *   1. COMT通过催化多巴胺、肾上腺素和去甲肾上腺素的O-甲基化参与儿茶酚胺代谢，是帕金森病、精神分裂症和抑郁症等神经精神疾病的重要治疗靶点。
+    *   2. 本研究采用分子对接、分子动力学模拟和量子化学计算相结合的多尺度计算策略，考察COMT与内源性儿茶酚胺底物及L-DOPA、epinine、tolcapone等药物分子的相互作用。
+    *   3
+
+*   **[Antimicrobial Photodynamic Inactivation of MRSA by Porphyrin-Sulfonamide Conjugates: Synthesis, Photophysical Characterization, and Molecular Docking Studies on Tyrosyl-tRNA Synthetase.](https://pubmed.ncbi.nlm.nih.gov/43234619/)** (PMID: 43234619)
+    *   
+
+*   **[Predicting Active and Inactive Targets of Small Molecules From ChEMBL Data Using the Polypharmacology Browser PPB4.](https://pubmed.ncbi.nlm.nih.gov/43234617/)** (PMID: 43234617)
+    *   **摘要总结（4-6句）**
+    *   药物样分子常与多个生物靶点相互作用，因此在药物开发中需识别其多靶点活性谱。现有方法多基于查询分子与ChEMBL等药物-靶点数据库中已知活性分子的结构相似性，利用机器学习、深度学习和人工智能模型预测活性靶点。作者报道了基于ChEMBL 35训练的深度神经网络工具Polypharmacology Browser PPB4。与前代PPB3等仅返回“可能活性靶点”的工具不同，PPB4还可列出“可能非活性靶点”，并在查询分子同时相似于某靶点的活性和非活性化合物时，提示该靶点可能既活性又非活性。两个前瞻性案例研究展示了PPB4的用途，且每个预测靶点均附带训练数据中标记为活性或非活性的最近邻分子列表。PPB4可免费获取，提示其可作为多药理学和靶
+
+*   **[Kinetics-optimized enhanced sampling using mean first passage times.](https://pubmed.ncbi.nlm.nih.gov/43231202/)** (PMID: 43231202)
+    *   
+
+*   **[Low-Energy Photoredox Catalysis in Biomedical Research.](https://pubmed.ncbi.nlm.nih.gov/43229566/)** (PMID: 43229566)
+    *   **简明中文总结：**
+    *   该综述指出，光氧化还原催化虽催生了许多新合成概念和创新反应，但仍存在反应效率不足、难以放大以及常使用高于反应所需能量的短波长光等问题。近年来发展的近红外至深红光催化剂（NIR-PCs）相较传统UV-vis光催化剂具有竞争吸收干扰更少、组织穿透更深等优势。文章系统总结了NIR光在活体系统中追踪及调控细胞过程时空动态方面的进展，并重点审视了其在再生医学和癌症诊疗中的应用。整体而言，该文强调长波长光催化/光敏化在提高深层组织适用性和治疗精准性方面的潜力。与药物科学的相关性在于，NIR-PCs和光敏化策略可为光动力治疗、诊疗一体化及活体细胞功能调控提供新工具，但反应效率、可放大性和安全性仍需优化。
+    *   
+    *   **创新性总结：**
+    *   - 系统整合近红外/深红光催化剂、光敏化治疗与活体时空调控，强调
+
+*   **[Design, Synthesis, and Biological Evaluation of New O-Prenylated Caffeic Acid Amides as Selective Agents Against Trypanosoma cruzi Amastigotes.](https://pubmed.ncbi.nlm.nih.gov/43229498/)** (PMID: 43229498)
+    *   **简明总结：**
+    *   Chagas病是由克氏锥虫（*Trypanosoma cruzi*）感染引起的新发寄生虫病，目前仅有两种治疗药物。肉桂酸衍生物（酯类和酰胺类）具有结构简单、广谱生物活性，被视为抗Chagas病新药开发的潜力骨架，其中咖啡酸及其酯/酰胺类尤受关注。O-异戊烯基化可改善细胞膜透过性，适合设计靶向单细胞原虫的化合物。作者设计合成了咖啡酸酰胺及其新的4-O-异戊烯基化类似物，并评估其对克氏锥虫无鞭毛体的
+
+*   **[Small-Molecule Tools to Probe Kinase Activity: Fluorescent and Light-Responsive Approaches.](https://pubmed.ncbi.nlm.nih.gov/43224864/)** (PMID: 43224864)
+    *   
+
+*   **[Click-Engineered c-Met Receptor-Binding Aptamers Targeting Cancer Cells Show High Serum Stability.](https://pubmed.ncbi.nlm.nih.gov/43224634/)** (PMID: 43224634)
+    *   
 
 
 <!-- DAILY_PAPERS_END -->
