@@ -12,103 +12,104 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-28
-*Fetched and summarized 24 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-29
+*Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Therapeutic Remodeling and Dynamic Molecular Monitoring of Diabetic Wounds.](https://pubmed.ncbi.nlm.nih.gov/43243615/)** (PMID: 43243615)
-    *   **摘要总结（5句）**
-    *   1. 慢性伤口源于持续代谢与炎症失调，现有生物活性材料多依赖延迟的宏观终点评价，难以动态获取决定再生的分子状态。
-    *   2. 作者构建了分子反馈引导的再生纳米平台，将治疗干预与伤口分子轨迹的纵向解码整合于一体。
-    *   3. 平台核心为对称双异质界面Au-PB-Au三聚体纳米颗粒，界面电子再分布增强葡萄糖氧化酶、超氧化物歧化酶和过氧化氢酶样活性，从而协同耗竭葡萄糖并清除ROS，改善糖尿病伤口微环境、加速修复。
-    *   4. 普鲁士蓝核同时作为本征拉曼沉默内标，实现
-
-*   **[TRPV4 activation drives mesenteric lymphatic pumping via a cyclo-oxygenase-independent thromboxane receptor agonist.](https://pubmed.ncbi.nlm.nih.gov/43243597/)** (PMID: 43243597)
+*   **[Subcutaneous Efgartigimod for IgG4 Anti-Neurofascin 155 Autoimmune Nodopathy: Clinical and Biomarker Outcomes.](https://pubmed.ncbi.nlm.nih.gov/43250237/)** (PMID: 43250237)
     *   
 
-*   **[Secondary Stabilizer Injuries and Increased Lateral Tibial Slope Contribute to Residual Passive Anterior Tibial Subluxation of the Lateral Compartment After Anterior Cruciate Ligament Reconstruction.](https://pubmed.ncbi.nlm.nih.gov/43243568/)** (PMID: 43243568)
-    *   
+*   **[Spider Silk Fibers: A Unified Micromechanical Framework across Molecular Alignments and Species.](https://pubmed.ncbi.nlm.nih.gov/43250233/)** (PMID: 43250233)
+    *   **简明总结（4–6
 
-*   **[Immune-Metabolic Drug Conjugates: Emerging Principles for Cancer Drug Design.](https://pubmed.ncbi.nlm.nih.gov/43243566/)** (PMID: 43243566)
-    *   **中文总结（4–6句）**
-    *   癌症代谢与抗肿瘤免疫在功能上相互关联，但针对二者的治疗策略长期独立开发。近期研究开始将代谢与免疫功能整合到单一治疗实体中，以实现独立给药难以达到的药理协调。作者将这一新兴设计逻辑概念化为“免疫代谢药物偶联物（IMDCs）”，并基于疾病相关关系中代谢与免疫功能的机制合理性整合提出工作定义。综述覆盖葡萄糖、核苷酸、谷氨酰胺和脂质代谢的代表性策略，指出“机制互补性”是IMDCs的定义性原则，而细胞背景和分子架构是可变的特征。IMDCs有望改善治疗选择性、药理协调性及适应性反应，并可通过问题驱动框架进行合理设计。更广泛而言，IMDCs体现了多功能药物设计从“组合单个靶点”向“围绕生物过程间疾病相关关系工程化治疗”的转变。
-    *   
-    *   **创新性总结**
+*   **[A mechanistic ODE model of doxorubicin-induced oxidative stress in cardiomyocytes: Keap1-Nrf2-GSH feedback, cumulative cardiotoxicity, and cardioprotective intervention efficacy across a simulated population.](https://pubmed.ncbi.nlm.nih.gov/43250232/)** (PMID: 43250232)
+    *   **简明总结（6句）**
+    *   1. 该研究针对蒽环类化疗药多柔比星所致心肌细胞氧化损伤的患者间差异，构建了耦合线粒体超氧生成、过氧化氢累积及Keap1-Nrf2-谷胱甘肽（GSH）抗氧化反馈轴的机制性ODE模型。
+    *   2. 模型用Ludke等的ROS时间进程数据校准两个过氧化氢响应参数，使早期拟合优度由R²=-0.30提升至0.94，RMSE由14.0%降至3.0%。
+    *   3. 模拟标准六周期蒽环类方案发现，周期之间的GSH耗竭并不足以产生累积损伤的非线性放大：GSH在每个21天间隔内均完全恢复至治疗前稳态，不可逆损伤呈线性累积。
+    *   4. 在该模型中Keap1-Nrf2-GSH轴总体具净保护作用；减慢GSH周转反而使累积呈亚线性，因为Nrf2驱动的合成可在给药间期积累。
+    *   5. 17参数不确定性传播显示，持续Nrf2激活（模拟萝卜硫素持续给药）使第6周期不可逆损伤中位降低31.8
 
-*   **[Suspected Drug-Associated Coronary Vasospasm With Transient ST-Segment Elevation During Multi-Agent Chemotherapy in a Patient With Gastric Cancer: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43243562/)** (PMID: 43243562)
-    *   
+*   **[Gradient-Recalled Echo vs Susceptibility-Weighted Imaging for Screening Patients for Anti-Amyloid-Beta Immunotherapy.](https://pubmed.ncbi.nlm.nih.gov/43250228/)** (PMID: 43250228)
+    *   **简明总结（4–6句）**
+    *   该单中心回顾性研究纳入75例接受抗Aβ免疫治疗资格筛查的患者，在3T PET/MRI上同机比较T2* GRE与SWI对脑微出血（CMBs）和浅表铁沉积（SS）的检出及其对治疗资格和ARIA-H分类的影响。结果显示，SWI较GRE额外排除了10.7%的出血患者，使抗Aβ免疫治疗合格率由64.0%降至53.3%（p=0.006）。外推的ARIA-H分级也向更严重级别偏移，中/重度比例相对增加73%（p<0.001）。SWI上≤6个CMBs可最佳对应GRE上≤4个CMBs（敏感性93%、特异性94%、准确性93%）。两种序列的读者间一致性和准确性总体相似。提示影像序列选择会显著影响抗Aβ免疫治疗的患者筛选
 
-*   **[Regional Citrate Anticoagulation for Continuous Kidney Replacement Therapy: Evidence, Safety Monitoring, and Clinical Implementation.](https://pubmed.ncbi.nlm.nih.gov/43243561/)** (PMID: 43243561)
-    *   **简明中文总结（4–6句）**
-    *   该叙述性综述聚焦连续性肾脏替代治疗（CKRT）中区域枸橼酸抗凝（RCA）的安全可靠实施。比较证据总体支持RCA较全身肝素延长滤器寿命并减少出血，但对死亡率、肾功能恢复和住院时间的影响仍不确定。作者用“结构—过程—结果”框架整合随机试验、系统评价、共识、观察性研究和实施报告，将处方、相容液体、离子钙检测周转、人员能力、钙补充、采样与趋势监测、升级规则和审计反馈等环节与滤器存活、停机时间、交付剂量、代谢并发症、出血及方案依从性联系起来。综述强调应区分直接比较证据、间接观察证据和基于证据的操作推断。核心观点是RCA应作为高可靠性临床路径实施，而非孤立的抗凝医嘱；肝功能障碍、休克
-
-*   **[Novel β-Carbolines as Antiproliferative Agents: Synthesis, Biological Testing, Early ADME Screening and In Silico Investigation.](https://pubmed.ncbi.nlm.nih.gov/43242775/)** (PMID: 43242775)
-    *   该研究以1-甲酰基-β-咔啉为起点，利用Ugi、Kabachnik-Fields和Biginelli反应构建了多类新的β-咔啉衍生物，拓展了这一药理学活性骨架的化学空间。研究在HL-60白血病细胞和C6胶质瘤细胞中评价新化合物的抗增殖作用，并以NIH 3T3成纤维细胞作为对照考察候选化合物的肿瘤选择性。为解释生物活性，作者结合突变数据和分子盲对接识别潜在靶点、结合模式及关键分子间相互作用。最后，基于生物学和计算模拟结果优先选出两个化合物，进行理化性质和ADME评价以判断其成药性及药代动力学潜力。总体而言，该摘要展示了一个从合成、表型筛选、选择性评价到靶点模拟和早期ADME评估的整合药物发现流程，但
-
-*   **[Distance-Engineered Magnetothermal-Luminescent Nanoplatforms with Thermometric Readout: Balancing Competing Functionalities.](https://pubmed.ncbi.nlm.nih.gov/43242416/)** (PMID: 43242416)
-    *   **中文总结：**
-    *   该研究针对单一纳米平台集成成像、传感与治疗功能时设计需求相互竞争的问题，构建了三类基于罗丹明和Fe
-
-*   **[Antileishmanial Potential of 1,2,4-Triazole Imines: Design, Synthesis, Characterization and In Vitro, Ex Vivo, and In Silico Studies.](https://pubmed.ncbi.nlm.nih.gov/43242358/)** (PMID: 43242358)
-    *   
-
-*   **[Synthesis, Biological Evaluation, and Molecular Modeling of Novel Coumarin-Carbohydrazide-Aminobenzoyl Hybrids as Potential SARS-CoV-2 Cysteine Protease Inhibitors.](https://pubmed.ncbi.nlm.nih.gov/43242340/)** (PMID: 43242340)
-    *   
-
-*   **[De Novo Design of a Protein Fold for Small-Molecule Binding through Aromatic π Stacking.](https://pubmed.ncbi.nlm.nih.gov/43242326/)** (PMID: 43242326)
-    *   **简明总结（约5句）：**
-    *   该研究通过计算设计围绕最小芳香π-堆叠基序的蛋白质，以结合蒽环类抗癌药阿霉素。对12个设计蛋白的实验表征获得了一个μM级阿霉素结合蛋白，随后两轮设计优化提高了支架稳定性和亲和力，最终得到85个残基、解离常数85 nM的高亲和力结合蛋白。X射线晶体结构证实了设计中的π-π堆叠相互作用具有较高准确性。该设计蛋白还能保护培养细胞免受阿霉素诱导的细胞毒性。与以往基于重复蛋白或天然折叠的配体结合蛋白设计不同，该蛋白采用此前未观察到的五螺旋球状折叠，表明小于100残基的紧凑蛋白仍存在广阔的功能性折叠空间。总体上，该工作证明基
-
-*   **[Application of Machine Learning Approaches for Predicting Tyrosinase Inhibitory Effects.](https://pubmed.ncbi.nlm.nih.gov/43242325/)** (PMID: 43242325)
-    *   该研究针对黑色素生成关键酶酪氨酸酶（TYR），构建了基于机器学习的流程来预测化合物对双孢蘑菇酪氨酸酶（AbTYR）的抑制活性，并将其作为人TYR的廉价替代模型，以加速早期抑制剂发现。研究整理并处理了AbTYR活性/非活性化合物数据集，将5种分子指纹与3种算法组合，并通过超参数优化筛选最佳模型。为衔接计算与实验，作者用独立活性/非活性化合物集测试ML流程，并对预测得到的活性命中物进行分子对接，分析其与活性位点的结合模式和配体-蛋白相互作用。初步测试显示该ML模型性能良好，提示
-
-*   **[Synthesis and Biological Evaluation of geo136 as an AUTOTAC-Inspired SRPK1 Hybrid Inhibitor Displaying Enhanced Antiproliferative Activity.](https://pubmed.ncbi.nlm.nih.gov/43242316/)** (PMID: 43242316)
-    *   
-
-*   **[Development of Affinity-Based Protein Profiling Probes for Pyoverdine Synthetases in Pseudomonas aeruginosa.](https://pubmed.ncbi.nlm.nih.gov/43242174/)** (PMID: 43242174)
-    *   **简明中文总结（5句）：**
-    *   绿脓菌素（pyoverdine）是铜绿假单胞菌的主要铁载体，参与铁获取和毒力调控，其生物合成由
-
-*   **[Design, Synthesis, Characterization, and Biological Profiling of Pyrazole-Thiazolylpyrazole Hybrids: Antiproliferative, Antioxidant, and DNA Interaction Studies.](https://pubmed.ncbi.nlm.nih.gov/43235884/)** (PMID: 43235884)
-    *   **文献总结（约5句）**
-    *   1. 该研究采用Knorr吡唑合成法，将噻唑基吡唑连接的酰肼（7）与β-二酮（8）在乙醇回流条件下缩合，合成了一系列新型吡唑-噻唑基吡唑杂合体（9），并通过包括2D NMR在内的光谱数据确证结构。
-    *   2. 抗癌筛选显示，化合物9j和
-
-*   **[Recent Advances on Cytosolic Phospholipase A2 Inhibitors for the Treatment of Cancer and Neurodegenerative Diseases.](https://pubmed.ncbi.nlm.nih.gov/43235777/)** (PMID: 43235777)
-    *   **简明总结（4-6句）：**
-    *   该综述聚焦胞质磷脂酶A2（cPLA2）家族，尤其是cPLA2α，总结其在膜磷脂代谢、脂质信号传导及炎症中的调控作用，并连接细胞脂质稳态改变与疾病信号。现有证据提示cPLA2α活性参与癌症以及阿尔茨海默病、帕金森病等神经退行性疾病。文章系统梳理了cPLA2在疾病相关信号中的作用及小分子抑制剂研发进展。常用工具化合物AACOCF3选择性有限，难以区分cPLA2依赖效应与脱靶机制，这是该领域的重要方法学挑战。新型强效cPLA2α抑制剂GK420和BRI-
-
-*   **[Computational Elucidation of the Interactions Between Catechol-O-Methyltransferase With Neurotransmitter Catecholamines and Selected Therapeutic Molecules.](https://pubmed.ncbi.nlm.nih.gov/43235594/)** (PMID: 43235594)
+*   **[Diagnostic Performance of Confocal Laser Endomicroscopy for Ex Vivo Assessment of Freshly Resected Colorectal Cancer Specimens: A Prospective Pilot Study.](https://pubmed.ncbi.nlm.nih.gov/43250225/)** (PMID: 43250225)
     *   **简明总结（5句）**
-    *   1. COMT通过催化多巴胺、肾上腺素和去甲肾上腺素的O-甲基化参与儿茶酚胺代谢，是帕金森病、精神分裂症和抑郁症等神经精神疾病的重要治疗靶点。
-    *   2. 本研究采用分子对接、分子动力学模拟和量子化学计算相结合的多尺度计算策略，考察COMT与内源性儿茶酚胺底物及L-DOPA、epinine、tolcapone等药物分子的相互作用。
+    *   1. 该前瞻性单中心 pilot 研究评估小型化共聚焦激光显微内镜（CLE）联合离体吲哚菁绿（ICG）染色，在新鲜结直肠癌切除标本中区分腺癌与非癌组织的能力。
+    *   2. 共纳入111例患者的304份标本，44份（14.5%）不可评估；在可评估标本中，敏感性96.0%、特异性98.9%，显示图像可诊断时准确度很高。
     *   3
 
-*   **[Antimicrobial Photodynamic Inactivation of MRSA by Porphyrin-Sulfonamide Conjugates: Synthesis, Photophysical Characterization, and Molecular Docking Studies on Tyrosyl-tRNA Synthetase.](https://pubmed.ncbi.nlm.nih.gov/43234619/)** (PMID: 43234619)
+*   **[Factors Associated With Model Discrepancies in Bayesian-Estimated AUC During Initial Vancomycin Therapeutic Drug Monitoring.](https://pubmed.ncbi.nlm.nih.gov/43250224/)** (PMID: 43250224)
     *   
 
-*   **[Predicting Active and Inactive Targets of Small Molecules From ChEMBL Data Using the Polypharmacology Browser PPB4.](https://pubmed.ncbi.nlm.nih.gov/43234617/)** (PMID: 43234617)
-    *   **摘要总结（4-6句）**
-    *   药物样分子常与多个生物靶点相互作用，因此在药物开发中需识别其多靶点活性谱。现有方法多基于查询分子与ChEMBL等药物-靶点数据库中已知活性分子的结构相似性，利用机器学习、深度学习和人工智能模型预测活性靶点。作者报道了基于ChEMBL 35训练的深度神经网络工具Polypharmacology Browser PPB4。与前代PPB3等仅返回“可能活性靶点”的工具不同，PPB4还可列出“可能非活性靶点”，并在查询分子同时相似于某靶点的活性和非活性化合物时，提示该靶点可能既活性又非活性。两个前瞻性案例研究展示了PPB4的用途，且每个预测靶点均附带训练数据中标记为活性或非活性的最近邻分子列表。PPB4可免费获取，提示其可作为多药理学和靶
+*   **[Concurrent risks of heat stress and multipollutant exposure.](https://pubmed.ncbi.nlm.nih.gov/43250218/)** (PMID: 43250218)
+    *   **简明中文总结**
+    *   该研究聚焦极端高温、空气质量与人类健康的交互作用，评估热浪条件下热应激与光化学过程对多种污染物的协同生成。研究发现，高湿球黑球温度所反映的极端/高热应激与臭氧及超细颗粒物（UFPs，<100 nm）升高持续共存，热浪会加速大气光化学并同时产生这些二次污染物。生物源异戊二烯排放在20–40 °C随温度呈指数增加，并在较低氮氧化物水平下仍驱动臭氧指数上升。UFPs虽对细颗粒物质量贡献很小，但数量浓度高且以酸为主导成分，提示纳米毒性可能加剧。在生物源排放主导条件下，严格管控人为氮氧化物排放对干预臭氧和
 
-*   **[Kinetics-optimized enhanced sampling using mean first passage times.](https://pubmed.ncbi.nlm.nih.gov/43231202/)** (PMID: 43231202)
+*   **[Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma.](https://pubmed.ncbi.nlm.nih.gov/43250199/)** (PMID: 43250199)
     *   
 
-*   **[Low-Energy Photoredox Catalysis in Biomedical Research.](https://pubmed.ncbi.nlm.nih.gov/43229566/)** (PMID: 43229566)
-    *   **简明中文总结：**
-    *   该综述指出，光氧化还原催化虽催生了许多新合成概念和创新反应，但仍存在反应效率不足、难以放大以及常使用高于反应所需能量的短波长光等问题。近年来发展的近红外至深红光催化剂（NIR-PCs）相较传统UV-vis光催化剂具有竞争吸收干扰更少、组织穿透更深等优势。文章系统总结了NIR光在活体系统中追踪及调控细胞过程时空动态方面的进展，并重点审视了其在再生医学和癌症诊疗中的应用。整体而言，该文强调长波长光催化/光敏化在提高深层组织适用性和治疗精准性方面的潜力。与药物科学的相关性在于，NIR-PCs和光敏化策略可为光动力治疗、诊疗一体化及活体细胞功能调控提供新工具，但反应效率、可放大性和安全性仍需优化。
+*   **[Geometric confinement regulates ERK signaling dynamics and collective migration through mechanochemical coupling.](https://pubmed.ncbi.nlm.nih.gov/43250194/)** (PMID: 43250194)
     *   
-    *   **创新性总结：**
-    *   - 系统整合近红外/深红光催化剂、光敏化治疗与活体时空调控，强调
 
-*   **[Design, Synthesis, and Biological Evaluation of New O-Prenylated Caffeic Acid Amides as Selective Agents Against Trypanosoma cruzi Amastigotes.](https://pubmed.ncbi.nlm.nih.gov/43229498/)** (PMID: 43229498)
+*   **[A competition-protection balance explains the evolution of resistance within simple microbial communities.](https://pubmed.ncbi.nlm.nih.gov/43250190/)** (PMID: 43250190)
     *   **简明总结：**
-    *   Chagas病是由克氏锥虫（*Trypanosoma cruzi*）感染引起的新发寄生虫病，目前仅有两种治疗药物。肉桂酸衍生物（酯类和酰胺类）具有结构简单、广谱生物活性，被视为抗Chagas病新药开发的潜力骨架，其中咖啡酸及其酯/酰胺类尤受关注。O-异戊烯基化可改善细胞膜透过性，适合设计靶向单细胞原虫的化合物。作者设计合成了咖啡酸酰胺及其新的4-O-异戊烯基化类似物，并评估其对克氏锥虫无鞭毛体的
+    *   该研究关注微生物群落中的生态互作如何影响抗生素抗性进化，并基于进化拯救理论建立数学模型，用大肠杆菌-呋喃妥因及液化微杆菌-氨苄西林两个实验系统验证。关键发现是，“竞争与保护”
 
-*   **[Small-Molecule Tools to Probe Kinase Activity: Fluorescent and Light-Responsive Approaches.](https://pubmed.ncbi.nlm.nih.gov/43224864/)** (PMID: 43224864)
+*   **[Compartment-resolved proteomics of the human insula reveals splicing, translational, and mitochondrial changes in alcohol use disorder.](https://pubmed.ncbi.nlm.nih.gov/43250188/)** (PMID: 43250188)
+    *   本研究对酒精使用障碍（AUD）患者与对照者前岛叶样本进行亚细胞分级结合高分辨质谱分析（24人、72个组分），构建了突触体、胞质和核富集组分的蛋白质组图谱。关键发现包括：AUD中核富集剪接体蛋白上调，胞质线粒体丙酸代谢和支链氨基酸降解改变；核糖体蛋白在胞质下调而在突触体上调，提示翻译机器向突触区室重分布。整合遗传数据发现AUD相关蛋白改变与风险
+
+*   **[Neural control of rapid systemic bone loss after fracture.](https://pubmed.ncbi.nlm.nih.gov/43250180/)** (PMID: 43250180)
+    *   **简明总结（4–6句）：**
+    *   该研究探讨骨折后快速全身骨丢失的神经机制，发现中年小鼠股骨骨折后4周内出现全身破骨细胞活化及松质骨、皮质骨量下降。通过共享循环但不共享神经的联体共生-骨折模型，骨丢失仅发生在骨折小鼠，提示神经信号而非循环因素起主要作用。普萘洛尔和胍乙啶可减轻骨折相关骨丢失，骨细胞特异性敲除β2肾上腺素受体（β2AR）可降低RANKL上调、破骨细胞活化和全身骨丢失，支持交感神经-骨细胞β2AR-RANKL轴的作用。中枢层面，骨折增加下丘脑室旁核（PVN）c-Fos表达，镇痛治疗可降低PVN c-Fos、循环去甲肾上腺素和全身骨丢失，提示骨折相关伤害性感受可能作为上游参与中枢自主反应。总体而言，该研究提出“骨折伤害
+
+*   **[A structural window into the guard cell CO2 sensor of plants.](https://pubmed.ncbi.nlm.nih.gov/43250172/)** (PMID: 43250172)
     *   
 
-*   **[Click-Engineered c-Met Receptor-Binding Aptamers Targeting Cancer Cells Show High Serum Stability.](https://pubmed.ncbi.nlm.nih.gov/43224634/)** (PMID: 43224634)
+*   **[Spice-derived phytochemicals as potential PDK1 Inhibitors for pancreatic cancer therapy: An integrated In Silico approach.](https://pubmed.ncbi.nlm.nih.gov/43250114/)** (PMID: 43250114)
     *   
+
+*   **[Population-level trends and determinants of lung cancer mortality in the United States, 1994-2020: An ecological time-series analysis.](https://pubmed.ncbi.nlm.nih.gov/43250108/)** (PMID: 43250108)
+    *   
+
+*   **[Compliance with iron-folic acid supplementation among pregnant women attending antenatal care services in Southern Afghanistan: Application of the Health Belief Model.](https://pubmed.ncbi.nlm.nih.gov/43250100/)** (PMID: 43250100)
+    *   **简明中文总结（约5句）**
+    *   该研究旨在评估阿富汗南部产前保健孕妇对铁-叶酸补充剂的依从性及其相关因素，并采用健康信念模型（HBM）进行分析。研究随机纳入6家综合卫生中心的588名孕妇，将依从性定义为过去7天内至少服用4片铁-叶酸。结果显示，总体依从率仅为47.6%（95%CI 43.5%–51.7%），处于临界偏低水平。多因素分析发现，孕妇本人或丈夫受过正规教育、家庭月收入
+
+*   **[Understanding and improving care with medicines provided by pharmacist prescribers for people with mental illness in the community: A sequential multi-method study.](https://pubmed.ncbi.nlm.nih.gov/43250099/)** (PMID: 43250099)
+    *   **摘要总结（5句）：**
+    *   该研究采用两阶段多方法设计，探讨精神疾病患者及其照护者对社区药师处方服务的体验，并识别服务改进的优先领域。第一阶段对13名曾接受社区药师处方者照护的患者/照护者进行远程半结构访谈，归纳出咨询体验、照护环境与可及性、对药师处方服务的认知三大主题。多数参与者重视更长的咨询时间，认为其有助于更全面、整体化的讨论，并普遍认为药师处方服务比标准照护更易获得。尽管总体反馈积极，部分患者/照护者报告个人获益有限，并感到被排除在自身照护之外。第二阶段
+
+*   **[Effect of individual positive end-expiratory pressure on postoperative atelectasis and oxygenation in patients undergoing esophagectomy: A randomized controlled trial.](https://pubmed.ncbi.nlm.nih.gov/43250097/)** (PMID: 43250097)
+    *   
+
+*   **[An Aloe vera-functionalized nano-hydroxyapatite hybrid hydrogel for biomimetic remineralization of dental enamel: An in vitro study.](https://pubmed.ncbi.nlm.nih.gov/43250082/)** (PMID: 43250082)
+    *   
+
+*   **[Effect of hot spring bathing in infancy on skin barrier function and food allergy: A prospective pilot cohort study.](https://pubmed.ncbi.nlm.nih.gov/43250081/)** (PMID: 43250081)
+    *   **摘要总结（约5句）**
+    *   该前瞻性试点队列研究纳入28名有过敏性疾病家族史的新生儿，按家庭沐浴环境分为温泉组（n=14）和自来水组（n=14），两组均执行标准化润肤剂护肤方案。主要
+
+*   **[The association between household use of unclean cooking fuels and depression symptoms among older adults in India: A cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43250077/)** (PMID: 43250077)
+    *   
+
+*   **[Personal, cultural, and religious determinants of medication adherence among older adults with chronic diseases in Addis Ababa, Ethiopia.](https://pubmed.ncbi.nlm.nih.gov/43250071/)** (PMID: 43250071)
+    *   
+
+*   **[Integrated single-cell transcriptomics and weighted gene co-expression network analysis identify T-cell-associated diagnostic markers and drug-repurposing candidates for interstitial cystitis.](https://pubmed.ncbi.nlm.nih.gov/43250069/)** (PMID: 43250069)
+    *   
+
+*   **[The heart-liver axis in cardiometabolic disease: immunometabolic crosstalk, multi-omics insights, and therapeutic frontiers.](https://pubmed.ncbi.nlm.nih.gov/43250047/)** (PMID: 43250047)
+    *   **中文总结（4–6句）**
+    *   该综述指出，心-肝轴是连接心脏与肝脏的重要器官间通讯网络，其失调是心血管代谢疾病（CMDs）的核心环节。肝脏作为中心代谢枢纽，代谢功能障碍相关脂肪性肝病与心血管疾病高共病，构成重大公共卫生负担。作者系统总结了心-肝双向相互作用的临床证据，并整合多组学进展，阐明支持CMDs中心-肝对话的分子、细胞和组织水平机制。文章还评述了靶向心-肝轴的新兴治疗策略，以及针对跨器官信号通路的精准干预新方法。总体而言，该文为理解心-肝互作在CMDs中的病理生理作用及治疗靶点开发提供了整合性框架，与药物科学中靶点发现、跨器官药效/安全性评价和精准治疗策略高度相关。
+    *   
+    *   **创新性总结**
+    *   - 系统整合心-肝双向作用的临床证据与多组学机制，形成跨器官层面的CMDs病理框架。
+    *   - 强调从“单器官”转向“心-肝轴/跨器官信号”的治疗与精准干预视角。
+
+*   **[Artificial intelligence in antibiotic stewardship: A protocol for a systematic review and meta-analysis of clinical outcomes, algorithmic accuracy, and implementation in resource-limited settings.](https://pubmed.ncbi.nlm.nih.gov/43250042/)** (PMID: 43250042)
+    *   **简明中文总结（4-6句）**
+    *   该文是一项系统综述与Meta分析研究方案，而非已报告结果的原研论文；其背景是抗菌药物耐药（AMR）主要由抗生素误用和过度使用驱动，传统抗菌药物管理项目（ASP）依赖人工审核与反馈，
 
 
 <!-- DAILY_PAPERS_END -->
