@@ -12,106 +12,102 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2026-12-30
-*Fetched and summarized 24 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2026-12-31
+*Fetched and summarized 25 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Distinct DNA repair-associated transcriptional interactions of two HDAC inhibitors with doxorubicin in 143B osteosarcoma cells.](https://pubmed.ncbi.nlm.nih.gov/43253589/)** (PMID: 43253589)
-    *   **摘要总结：**
-    *   该探索性研究比较了多柔比星联合PCI-24781（abexinostat）或PXD101（
-
-*   **[Clinical risks and safety mitigation in local and regional hyperthermia for cancer: a narrative review.](https://pubmed.ncbi.nlm.nih.gov/43253583/)** (PMID: 43253583)
+*   **[Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation.](https://pubmed.ncbi.nlm.nih.gov/43258125/)** (PMID: 43258125)
     *   
 
-*   **[Development and validation of an explainable machine learning model for early functional voice dysfunction after thyroid surgery.](https://pubmed.ncbi.nlm.nih.gov/43253581/)** (PMID: 43253581)
-    *   **简明总结（约5句）**
-    *   该单中心前瞻性研究开发并时间验证了甲状腺术后第2天（POD2）声学复合嗓音功能障碍的预测模型，开发队列249例、验证队列198例，功能障碍发生率分别为40.6%和37.4%。在12个独立模型和26个堆叠集成模型中，PLSDA+Logit+RF表现最佳，时间验证AUC为0.866、敏感度
+*   **[Zidesamtinib in Previously Treated ROS1 Fusion-Positive Non-Small-Cell Lung Cancer.](https://pubmed.ncbi.nlm.nih.gov/43258102/)** (PMID: 43258102)
+    *   **中文总结（约4–6句）**
+    *   Zidesamtinib是一种ROS1酪氨酸激酶抑制剂（TKI），临床前显示对多种ROS1融合及耐药突变（包括G2032R）有活性，具有脑穿透性，并对ROS
 
-*   **[Teclistamab in a Case Report of Refractory Chronic Inflammatory Demyelinating Polyneuropathy.](https://pubmed.ncbi.nlm.nih.gov/43253572/)** (PMID: 43253572)
-    *   **中文总结（5句）**
-    *   1. 难治性慢性炎性脱髓鞘性多发性神经病（CIDP）治疗选择有限，BCMA靶向治疗可能是一种新策略。
-
-*   **[Immune Remodeling and Tumor-Intrinsic STING Signaling Shape Response to Trastuzumab Deruxtecan and Define Actionable Therapeutic Vulnerabilities.](https://pubmed.ncbi.nlm.nih.gov/43253571/)** (PMID: 43253571)
+*   **[Consensus Document of the Romanian Association for Crohn Disease and Ulcerative Colitis (RCCC) Regarding the Role of Rifaximin-α in the Management of Inflammatory Bowel Disease Associated Chronic Diarrhea due to Intestinal Dysbiosis.](https://pubmed.ncbi.nlm.nih.gov/43258082/)** (PMID: 43258082)
     *   
 
-*   **[Safety assessment of gelatin nanoparticle encapsulated antidiabetic Murraya koenigii (L.) Spreng. leaf extract: acute and sub-acute toxicity studies in healthy Wistar rats.](https://pubmed.ncbi.nlm.nih.gov/43253561/)** (PMID: 43253561)
-    *   **简明中文总结（5句）**
-    *   该研究按OECD指南评估了咖喱叶（*Murraya koenigii*）70%乙醇提取物明胶纳米粒（M70GNP）在健康Wistar大鼠中的急性与亚急性毒性，
-
-*   **[A guide map to the selectivity filter and its surrounding frameworks in prokaryotic cation channels.](https://pubmed.ncbi.nlm.nih.gov/43253551/)** (PMID: 43253551)
+*   **[Defining the Role of Alginate Therapy in GERD Management: A Romanian Expert Position Paper.](https://pubmed.ncbi.nlm.nih.gov/43258081/)** (PMID: 43258081)
     *   **简明总结（4–6句）**
-    *   该综述以原核电压门控阳离子通道作为理解真核Nav/Cav通道离子选择性和门控的结构模型。作者强调，选择性过滤器并非单纯的被动渗透通路，而是与周围框架整合的多功能单元。高度保守的过滤器基序通过关键亚基间相互作用形成“结构桥”，锁定孔道几何支架
+    *   该罗马尼亚专家工作组立场文件指出，GERD管理仍以PPI酸抑制为主，但需在个体化、表型导向框架下明确藻酸盐的治疗定位，并回应未满足需求、PPI减停及特殊人群管理。作者综述国际指南和近期临床试验，按照护层级形成表型特异性推荐。关键发现是：藻酸盐单药对轻度、发作性典型症状及非糜烂性反流病有效，在部分队列中疗效与标准剂量PPI相当；对PPI不完全应答者，尤其伴持续容积性反流、弱酸反流或夜间突破症状者，加用藻酸盐可显著缓解症状。由于藻酸盐为非全身性物理作用，孕期和哺乳期可作为一线药物选择，并可作为PPI规范阶梯减量/停药期间的桥接策略。藻
 
-*   **[Hetrombopag (rafutrombopag) in patients with chemotherapy-induced thrombocytopenia: study design of the global phase III, randomized, double-blind ExCIT trial.](https://pubmed.ncbi.nlm.nih.gov/43253549/)** (PMID: 43253549)
+*   **[Tumescent Anesthesia in Oculofacial Plastic Surgery: A Review of the Literature and Proposed Protocol.](https://pubmed.ncbi.nlm.nih.gov/43258073/)** (PMID: 43258073)
+    *   **摘要总结（中文）**
+    *   该文综述了肿胀麻醉（高容量、稀释局部麻醉）在眼面部整形外科中的应用，指出该领域此前研究不足。作者通过PubMed和Embase进行叙述性文献综述，并依据已发表的安全指南提出适用于眼面部整形的手术室或门诊肿胀麻醉方案。多数肿胀液以利多卡因、肾上腺素和生理盐水为基础，碳酸氢钠和氨甲环酸可作为有用添加剂。文章系统探讨了药代动力学、配方、给药技术、安全性及眼面部整形外科医生的具体用途。其核心贡献是建立眼面部整形肿胀麻醉的应用框架，并为未来前瞻性研究提供计划。与药物科学的相关性在于：局麻药配方组成、添加剂选择、给药剂量/浓度与全身毒性风险管理直接影响临床安全性和疗效。
+    *   
+    *   **创新性总结**
+
+*   **[Developing an Equitable Machine Learning-Based Music Intervention for Older Adults At Risk for Alzheimer Disease: Pilot Algorithm Development and Validation Study.](https://pubmed.ncbi.nlm.nih.gov/43258059/)** (PMID: 43258059)
     *   **简明中文总结（4–6句）**
-    *   化疗所致血小板减少症（CIT）常见，常迫使化疗减量、延迟或停药；现有管理主要依赖血小板输注或注射用TPO受体激动剂，但受全球供应和临床便利性限制。Hetrombopag（IN
+    *   1. 本研究针对痴呆高风险老年人（尤其农村人群），开发并初步评估了一种文化响应、基于机器学习的治疗性音乐推荐系统，作为更广泛痴呆风险降低项目中的情绪干预模块。
+    *   2. Ⅰ期纳入988名≥55岁美国参与者（农村210名），通过问卷、痴呆风险和歌曲评分数据，基于音乐流派偏好进行聚类并开发知识图谱嵌入
 
-*   **[A qualitative study exploring patient experiences and views on disease-modifying ALS therapies.](https://pubmed.ncbi.nlm.nih.gov/43253546/)** (PMID: 43253546)
+*   **[Reconstitution of Kintamdin Reveals Pseudokinase-Catalyzed Macrocyclization and F420H2-Dependent Reduction.](https://pubmed.ncbi.nlm.nih.gov/43258049/)** (PMID: 43258049)
+    *   **摘要总结（约5句）**
+    *   1. Kintamdin是一种独特的核糖体合成与翻译后修饰肽（RiPP），具有前所未有的双硫醚大环和罕见的β-烯氨基酸结构。
+    *   2. 虽然其早期生物合成步骤已被鉴定，但完整途径的重构此前仍未实现。
+    *   3. 本研究阐明了kintamdin的最终成熟步骤：黄素依赖型脱羧酶KinI独立生成反应性烯硫醇中间体，随后由假激酶KinH将其转化为双环骨架。
+    *   4. 研究还利用异源F420
+
+*   **[Total Synthesis of Bauhinoxepins A and B via Tandem Aldol and SNAr Reactions of Hydroxybenzyl Nitriles with Fluorobenzaldehydes.](https://pubmed.ncbi.nlm.nih.gov/43258048/)** (PMID: 43258048)
+    *   **中文总结（约5句）：**
+    *   本研究首次完成了bauhinoxepins A和B的全合成。关键策略是先由2-羟基苄腈与2-氟苯甲醛经碱介导的串联羟醛缩合/SNAr反应构建dibenzo[b,f]oxepine核心前体。随后分别通过亲电芳香取代和Claisen重排引入bauhinoxepins A、B共有的异戊二烯基片段。该工作解决了这类天然
+
+*   **[Dosing and Pharmacokinetics of Isoniazid, Rifampin, Pyrazinamide, and Ethambutol in North American Patients with Tuberculosis.](https://pubmed.ncbi.nlm.nih.gov/43258027/)** (PMID: 43258027)
     *   
 
-*   **[Association of Prior Operative History With Operative Management in Patients Presenting With Small Bowel Obstruction.](https://pubmed.ncbi.nlm.nih.gov/43253545/)** (PMID: 43253545)
-    *   **简明中文总结（4–6句）**
-    *   1. 该单中心回顾性队列纳入2022年1月至2024年4月因小肠梗阻（SBO）入院的244例成人患者，其中146例（59.8%）接受手术管理，既往腹部手术史极为常见（90.9%）。
-    *   2. 主要多变量分析
-
-*   **[Clinical Outcomes After Switching to Tocilizumab Following Inadequate Response to Janus Kinase Inhibitors in Patients with Rheumatoid Arthritis: A Prospective Multicenter Study.](https://pubmed.ncbi.nlm.nih.gov/43253525/)** (PMID: 43253525)
-    *   该前瞻性、多中心观察研究纳入42例对JAK抑制剂应答不足后换用皮下托珠单抗（TCZ）的类风湿关节炎患者，评估换药后的临床结局及相关因素。第12周主要终点ACR20应答率为47.6%（95% CI 33.4%–62.3%）；第52周ACR20和ACR50分别为47.6%和38.1%，CDAI缓解率为19.0%。基线ESR、CRP、RF和CDAI较高分别与ACR20应答相关，而基线IL-6、sIL-6R、s-gp130
-
-*   **[A Wearable Ferroptosis-Photodynamic Microneedle-Integrated Electroluminescent Device for Home-Based Tumor Therapy.](https://pubmed.ncbi.nlm.nih.gov/43253501/)** (PMID: 43253501)
-    *   **简明总结（5
-
-*   **[Ginseng-Derived Carbon Dot-Based Cerium Nanozymes Alleviate Chemotherapy-Induced Neuropathic Pain by Targeting the Microglial Senescence-Ferroptosis Positive Feedback Loop.](https://pubmed.ncbi.nlm.nih.gov/43253485/)** (PMID: 43253485)
-    *   **简明中文总结（5句）**
-    *   1. 化疗诱导的神经病理性疼痛（CIPN）是肿瘤治疗中难以处理且限制治疗的关键并发症，但基于机制靶向的干预手段仍很缺乏。
-    *   2. 脊髓背角中枢敏化及其驱动的微胶质细胞异常激活是CIPN发生和维持的关键环节。
-    *   3. 该研究发现，奥沙利铂诱导的脊髓微胶质细胞衰老与铁死亡并非独立或
-
-*   **[A GAPDH-RPL13A Translational Checkpoint Suppresses MRE11 and Contributes to Intestinal Anastomotic Leakage.](https://pubmed.ncbi.nlm.nih.gov/43253481/)** (PMID: 43253481)
-    *   **摘要总结（4–6句）**
-    *   1. 该研究针对肠道吻合口漏（AL）这一严重术后并发症，揭示其分子基础在于患者AL来源成纤维细胞出现MRE11翻译起始选择性受抑，导致DNA双链断裂修复缺陷和组织修复能力下降。
-    *   2. 机制上，K194乳酸化GAPDH结合MRE11 mRNA的3'UTR，稳定S77磷酸化RPL13A，破坏eIF4G1-eIF3e偶联，阻止MRE11 mRNA进入43S加载，从而抑制MRE11翻译。
-    *   3. 在AL成纤维细胞中，去乳酸化酶SIRT2缺失是该通路具有临床相关性的上游驱动因素。
-    *   4. 遗传学或药理学抑制GAPDH–RPL13A轴可恢复MRE11翻译、挽救DNA修复，并在体内改善吻合口愈合。
-    *   5. 该研究定义了一个限制MRE11翻译的转录本选择性翻译检查点，并解释其如何
-
-*   **[Bioorthogonal Fluorogenic Recording of Cell-Cell Contacts Through Covalent Interfacial Locking.](https://pubmed.ncbi.nlm.nih.gov/43253478/)** (PMID: 43253478)
+*   **[Integrated chemical profiling, bioactivity assessment and multicomponent quality evaluation of Sanweiguanjie gel patch.](https://pubmed.ncbi.nlm.nih.gov/43258025/)** (PMID: 43258025)
     *   
 
-*   **[Online Buffer Exchange Coupled to Ion Mobility-Mass Spectrometry for the Rapid, Automated Analysis of Antibodies from Formulation.](https://pubmed.ncbi.nlm.nih.gov/43253476/)** (PMID: 43253476)
-    *   **简明总结（4–6句）：**
-    *   该研究针对天然离子迁移-质谱（nIM-MS）在生物治疗开发中受限于离线缓冲液置换和手动静态nESI、通量低的问题，将微流控切向流过滤装置DynaChip X1与漂移管IM-qTOF在线耦合，直接从单抗制剂缓冲液中进行分析。结果表明，在线脱盐可保持天然样离子结构，获得单峰电荷态分布及与离线缓冲液置换/静态nESI一致的碰撞截面。系统考察多种制剂缓冲组分及完整商业制剂后，简单稀释单抗至0.1 mg/mL即可获得分辨良好的nIM-MS谱，许多组分在5–10倍制剂浓度下仍可充分脱盐。在线碰撞诱导去折叠（CIU）在约6.5 min稳定洗脱窗口内可用约1 μg蛋白完成重复实验，气相稳定性和批间
+*   **[Optimization of Antithymocyte Globulin Dosing in Allogeneic Hematopoietic Stem Cell Transplant Recipients With Varying Body Weights.](https://pubmed.ncbi.nlm.nih.gov/43258023/)** (PMID: 43258023)
+    *   **简明总结（5句）**
+    *   该研究针对异基因造血干细胞移植中用于GVHD预防的抗胸腺细胞球蛋白（ATG）常规按总体重（TBW）给药、肥胖患者易系统过暴露的问题，评估肥胖人群的最佳体重描述符。作者用已发表群体PK模型进行6万人蒙特卡洛模拟，比较5种体重给药策略在6类BMI中的暴露与治疗目标达成情况，并开展单中心回顾性队列（19例按AdjBW25给药肥胖
 
-*   **[Facilitators and barriers to oral anticancer agent self-management behavior among Arab American adults with cancer: A qualitative study using the COM-B model.](https://pubmed.ncbi.nlm.nih.gov/43253475/)** (PMID: 43253475)
-    *   **简明中文总结（6句）**
-    *   1. 该研究聚焦口服抗癌药（OAA）家庭化后，阿拉伯裔美国癌症患者自我管理的文化与结构性影响因素。
-    *   2. 采用描述性解释性定性设计，结合半结构化访谈与适配的光声法（photovoice），并以COM-B模型指导主题分析。
-    *   3. 共纳入10名患者，中位年龄60.2岁，多为女性、黎巴嫩裔、居住在密歇根州，半数接受靶向OAA治疗。
-    *   4. 研究发现自我管理决定因素可分为三个文化层级：第一
+*   **[Population Pharmacokinetics Model and Limited Sampling Strategy of Mycophenolic Acid in Adult Heart Transplant Patients.](https://pubmed.ncbi.nlm.nih.gov/43258022/)** (PMID: 43258022)
+    *   **简明总结（4–6句）**
+    *   该研究针对心脏移植患者中使用霉酚酸（MPA）的群体药代动力学（POPPK）开展建模，并开发基于有限采样策略（LSS）的最大后验贝叶斯估计器（MAP-BE）。研究纳入43例患者的334个稳态浓度，比较不同
 
-*   **[Alkali-Ion Uptake Modulates Electronic Structure and Redox Reactivity in Mixed-Valence Open Frameworks.](https://pubmed.ncbi.nlm.nih.gov/43253474/)** (PMID: 43253474)
+*   **[Aspirin use is not associated with major liver and cardiovascular outcomes in metabolic dysfunction-associated steatotic liver disease.](https://pubmed.ncbi.nlm.nih.gov/43258017/)** (PMID: 43258017)
+    *   **简明总结（4–6句）**
+    *   该研究基于UK Biobank中121,914例MASLD参与者，其中55,255例有可用基层处方数据，采用时间变化暴露定义（当前处方覆盖且前365天内覆盖≥180天）评估阿司匹林使用与主要不良肝脏结局（MALO）及新发ASCVD的关系。主要分析纳入约5.2万例MALO分析人群和4.8万例ASCVD分析人群，分别观察到91例MALO和1158例ASCVD事件。结果显示，阿司匹林使用与MALO无显著关联（校正HR 0.51，95%CI 0.23–1.11），与新发ASCVD也无显著关联（校正HR 1.01，95%CI 0.79–1.29）；延迟进入和敏感性分析均未显示显著风险降低。探索性分析提示全因死亡可能降低、胃肠道出血风险可能升高，但敏感性分析结果不一致。总体而言，在MASLD成人中，阿司匹林未显示降低MALO或新发ASCVD风险，因此仅基于MASLD状态使用
+
+*   **[Ribonucleotide-regulated Cas12a activation enables programmable DNAzyme-CRISPR sensing of extracellular vesicle microRNAs.](https://pubmed.ncbi.nlm.nih.gov/43258002/)** (PMID: 43258002)
+    *   **简明总结（4–6句）**
+    *   该研究揭示Cas12a激活的一个新特征：在单链DNA激活剂中掺入核糖核苷酸，可显著改变Cas12a激活效率，并增强其对序列错配和激活剂片段化的敏感性。作者据此构建了DNAzyme介导的可编程CRISPR传感策略，使靶标识别触发DNA/RNA激活剂顺序切割，从而调控Cas12a的反式切割活性。该DNAzyme-CRISPR系统无需扩增和额外酶，即可实现多种miRNA的飞摩尔级、高序列选择性检测。研究进一步将该系统与肽功能化凹面TiO₂纳米球整合，用于细胞外囊泡miRNA的快速富集和热释放。在65例临床血清样本中分析4种EV
+
+*   **[SmdA controls division-site placement in Staphylococcus aureus by inhibiting FtsZ.](https://pubmed.ncbi.nlm.nih.gov/43258001/)** (PMID: 43258001)
     *   
 
-*   **[Trends in Medication Use Among Nursing Home Residents at End of Life.](https://pubmed.ncbi.nlm.nih.gov/43253472/)** (PMID: 43253472)
-    *   **摘要总结（5句）**
-    *   1. 该回顾性队列研究利用2015—2020年美国养老院Minimum Data Set 3.0与Medicare理赔链接数据，纳入死亡前在养老院居住12个月、≥66岁且连续参加Medicare A/B
+*   **[ASIC1b contributes to hair cell maturation and cochlear function.](https://pubmed.ncbi.nlm.nih.gov/43257999/)** (PMID: 43257999)
+    *   
 
-*   **[Evolutionary Exploration of Drug-like Chemical Space Utilizing Generative AI and Virtual Screening.](https://pubmed.ncbi.nlm.nih.gov/43253461/)** (PMID: 43253461)
+*   **[Quantum-guided ensemble generation for accurate drug-binding pocket prediction: Application to KRAS.](https://pubmed.ncbi.nlm.nih.gov/43257995/)** (PMID: 43257995)
+    *   
+
+*   **[A three-factor model can explain symmetry breaking and the n - 1 rule during X chromosome inactivation.](https://pubmed.ncbi.nlm.nih.gov/43257994/)** (PMID: 43257994)
+    *   
+
+*   **[Pathogenic DRP1 variants reveal a role for biomolecular condensation in mitochondrial fission.](https://pubmed.ncbi.nlm.nih.gov/43257988/)** (PMID: 43257988)
+    *   
+
+*   **[Complementary Flavin-Dependent Halogenases Control Pyrrolic and Phenolic Chlorination in Pyrrolomycin Biosynthesis.](https://pubmed.ncbi.nlm.nih.gov/43257918/)** (PMID: 43257918)
+    *   
+
+*   **[Voltage-guided stepwise versus conventional circumferential pulmonary vein isolation in atrial fibrillation: A multicenter randomized non-inferiority trial.](https://pubmed.ncbi.nlm.nih.gov/43257912/)** (PMID: 43257912)
     *   **摘要总结：**
-    *   药物发现中化学空间巨大，虚拟库已超过10²⁰化合物，直接枚举和虚拟筛选计算上不可行。作者提出一种进化算法框架，整合分子生成AI、基于反应的子结构搜索和迭代模型微调，以靶向、高效地探索化学片段空间。该方法结合大规模虚拟筛选，可从Enamine约10¹⁴个按需合成化合物空间中基于构建块识别靶标特异性候选分子。研究
+    *   该前瞻性、多中心、随机非劣效试验纳入130例首次接受房颤消融的患者，比较电压引导阶梯式肺静脉隔离与
 
-*   **[Radiation Safety Considerations for Research Radiopharmaceutical Therapy Trials in the United States: A Multicenter Health Physics Experience.](https://pubmed.ncbi.nlm.nih.gov/43253458/)** (PMID: 43253458)
-    *   **摘要总结（5句）**
-    *   该文指出，放射性诊疗和试验性放射性药物治疗（RPT）快速扩展，带来了方案文件和一般临床试验指南中不易识别的操作层面辐射安全挑战。作者汇总多机构辐射安全与医学物理专业人员支持试验性RPT研究的实践经验，重点不是制定统一标准，而是识别在方案可行性评估、中心启动、入组、治疗和随访各阶段需审查的操作问题。具体问题包括扫描设备占用时间延长、计数设备
-
-*   **[A Metabolic Shunting Strategy Enables the Production of Diverse Farnesyl Phenol Derivatives from Stachybotrys chartarum.](https://pubmed.ncbi.nlm.nih.gov/43253457/)** (PMID: 43253457)
-    *   该研究以法尼基酚 grifolic acid（1）为关键中间体，针对其抑制人电压门控钠通道 hNaV 1.2（癫痫治疗靶点）的活性，采用代谢分流策略敲除 *Stachybotrys chartarum* CGMCC 3.5365 中参与 phenylspirodrimane 生物合成的关键 NR
-
-*   **[Multi-target molecular profile of the macrocyclic ellagitannin PHMEC against coagulation, metabolic and oncogenic proteins: A theoretical study.](https://pubmed.ncbi.nlm.nih.gov/43253449/)** (PMID: 43253449)
-    *   ### 摘要总结（5句）
-    *   1. 该研究针对大环鞣花单宁 methylvescalagin（PHMEC）开展计算机靶点预测与分子对接，以部分表征其抗炎、抗氧化和抗癌作用的人蛋白靶点。
-    *   2. SwissTargetPrediction提示PHMEC具有多靶点特征，富集于蛋白酶、激酶
-
-*   **[Loa loa and Mansonella sp. microfilaraemia three years after albendazole treatment in individuals living in onchocerciasis endemic foci of Southern Gabon: A community-based observational cohort study.](https://pubmed.ncbi.nlm.nih.gov/43253445/)** (PMID: 43253445)
+*   **[Point prevalence survey on antibiotic use in selected hospitals in Busia County, Kenya.](https://pubmed.ncbi.nlm.nih.gov/43257906/)** (PMID: 43257906)
     *   
+
+*   **[Comprehensive multi-omics analysis of lenvatinib response in preclinical models of hepatocellular carcinoma.](https://pubmed.ncbi.nlm.nih.gov/43257899/)** (PMID: 43257899)
+    *   **摘要总结（4–6句）**
+    *   1. 肝细胞癌（HCC）多在晚期确诊，系统治疗是主要选择；乐伐替尼（lenvatinib）一线疗效不劣于索拉非尼，但耐药是临床难题。
+    *   2. 该研究采用二乙基亚硝胺诱导的HCC大鼠模型，整合转录组、代谢组和微生物组分析，发现乐伐替尼耐药与血管生成、代谢重编程、缺氧相关通路失调及肠道菌群改变有关，
+
+*   **[Development and psychometric validation of a new knowledge attitude practice (KAP) questionnaire on materiovigilance (Nu-KAP-MvPI) among healthcare professionals.](https://pubmed.ncbi.nlm.nih.gov/43257890/)** (PMID: 43257890)
+    *   
+
+*   **[Longitudinal changes in cardiovascular risk factors according to workplace size and alcohol use behaviors in Korean working women: A retrospective analysis.](https://pubmed.ncbi.nlm.nih.gov/43257885/)** (PMID: 43257885)
+    *   该研究基于韩国国民健康保险服务女性雇员数据库（2009—2015年，56,652名15—64岁无基线CVD的工作女性），按年龄和甘油三酯水平1:1匹配小中型企业（SMSE）与大型企业（LSE）各28,326人，纵向评估工作场所规模与饮酒行为对CVD风险因素的影响。基线高风险饮酒（单次≥5标准杯且每周至少2次）患病率在SMSE
 
 
 <!-- DAILY_PAPERS_END -->
