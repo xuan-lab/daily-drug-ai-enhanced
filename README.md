@@ -12,119 +12,112 @@
 
 <!-- DAILY_PAPERS_START -->
 
-### Summary for 2027-01-01
-*Fetched and summarized 24 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
+### Summary for 2027-01-02
+*Fetched and summarized 23 papers matching 'network pharmacology OR pharmacy OR pharmaceutical sciences OR drug discovery OR drug development OR clinical pharmacy OR pharmacogenomics OR nanomedicine OR biotechnology drugs OR personalized medicine OR drug interactions OR traditional Chinese medicine OR pharmacokinetics OR pharmacodynamics OR drug delivery OR drug formulation OR drug metabolism OR drug safety OR drug efficacy OR drug design OR drug repurposing OR drug resistance OR drug toxicity OR drug side effects OR drug therapy OR drug monitoring OR drug regulation OR drug policy'.*
 
-*   **[Chiral Patterning Drives Peptide Coacervate Formation in Coarse-Grained SIRAH Simulations.](https://pubmed.ncbi.nlm.nih.gov/43262664/)** (PMID: 43262664)
-    *   **简明中文总结（5句）**
-    *   该
-
-*   **[Super El Niño and reproductive health in Africa: Preparing health systems for climate-related threats to women and newborns.](https://pubmed.ncbi.nlm.nih.gov/43262650/)** (PMID: 43262650)
+*   **[Design, Synthesis, and Biological Evaluation of Tetrahydronaphthalene-Based LSD1 Inhibitors for Acute Lung Injury.](https://pubmed.ncbi.nlm.nih.gov/43265508/)** (PMID: 43265508)
     *   **简明总结（4–6句）**
-    *   该文指出，随着太平洋强厄尔尼诺事件发展，非洲面临潜在的严重气候相关公共卫生挑战。2026年10月预测显示，当前厄尔尼诺可能于年底增强并持续至2027年初；虽然世界气象组织不正式使用“超级厄尔尼诺”分类，但其预计强度足以要求非洲各国政府、卫生专业人员和发展伙伴紧急关注。作者强调，其潜在后果不仅限于农业和经济发展，还延伸至孕产妇健康、新生儿生存以及性与生殖健康权利（SRHR）。从药物科学角度看，这意味着基本药物、孕产妇和新生儿用药、SRHR相关药物与器械的可及性、供应链韧性和冷链保障可能面临压力。文章本身更偏向公共卫生预警与政策呼吁，而非药物研发或临床研究，但提示药学系统需提前纳入气候风险评估与应急准备。其核心价值在于将厄尔尼诺预警与母婴及生殖健康服务连续性联系起来，强调跨部门早期行动。
-    *   
-    *   **创新性总结**
-    *   - 将厄尔尼诺气候预警与孕产妇、新生儿及SRHR
+    *   急性肺损伤（ALI）缺乏有效且广泛接受的药物治疗，而LSD1是有潜力的治疗靶点，但LSD1抑制剂用于ALI尚少被探索。该研究开发了一系列基于四氢萘骨架的可逆LSD1抑制剂，并首次评估可逆LSD1抑制作为ALI治疗策略。经广泛构效关系优化，获得最有前景的候选化合物YW32。在LPS刺激的RAW 264.7巨噬细胞中，YW32通过抑制NF-κB和p38 MAPK激活而减少促炎细胞因子产生。小鼠腹腔给药后YW32表观终末半衰期达25.9 h，短期血液学耐受性良好，并在L
 
-*   **[Antifungal activity of Moringa oleifera extract-incorporated polymethyl methacrylate denture base resin at graded concentrations (0.5%, 1%, and 2% wt/wt) against Candida albicans : An in vitro study.](https://pubmed.ncbi.nlm.nih.gov/43262643/)** (PMID: 43262643)
-    *   
-
-*   **[Clozapine-Associated Aspiration Pneumonia: Recognition, Prevention, and Management.](https://pubmed.ncbi.nlm.nih.gov/43262629/)** (PMID: 43262629)
-    *   
-
-*   **[Lowered-Symmetry Prismatic Triazine Cages with Differentiated Rims.](https://pubmed.ncbi.nlm.nih.gov/43262615/)** (PMID: 43262615)
-    *   **简明总结（5句）**
-    *   该研究开发了一种逐步片段偶联策略，用于构建一系列对称性降低、上下边缘可差异化的棱柱形三嗪笼。通过在间苯三酚帽上引入位阻和电子性质可调的芳基，打破原有D3h对称性，获得C3v对称且上下边缘不同的笼状分子，产率中等至良好。单晶X射线
-
-*   **[Structural Exploration Around 2-Guanidine-quinazoline and -quinaxoline as Ionotropic GABAA Receptor Modulators.](https://pubmed.ncbi.nlm.nih.gov/43262610/)** (PMID: 43262610)
-    *   
-
-*   **[Discovery of a Potent, Selective, and In Vivo-Active KRAS Degrader through Structure-Activity Relationship Studies.](https://pubmed.ncbi.nlm.nih.gov/43262609/)** (PMID: 43262609)
-    *   **摘要总结（5句）**
-    *   该研究通过系统性构效关系优化，开发出新型泛KRAS PROTAC降解剂1M。1M可广谱降解KRAS G12C、G12D、G12V和G13D等多种突变体，依赖蛋白酶体及三元复合物形成，具有纳摩尔级效力和时间依赖性降解特征。功能上，1M能有效抑制KRAS-MAPK信号并诱导KRAS突变肿瘤细胞凋亡。在获批KRAS G12C抑制剂获得性耐药模型中，1M可克服耐药并对耐药细胞显示强效抗肿瘤活性。体内NCI-H358异种移植和患者来源异种移植（PDX）模型中，1M抑瘤率达53.8%–63.2%且无明显毒性，提示其作为泛KRAS降解剂及克服耐药策略的转化潜力。
-    *   
-    *   **创新性总结**
-    *   - 开发出可广谱降解多种KRAS突变体的pan-KRAS PROTAC降解剂1
-
-*   **[SIRT5 Deficiency Promotes Fibroblast NID1 Secretion to Induce EMT and Aggravate Pulmonary Fibrosis in Rats.](https://pubmed.ncbi.nlm.nih.gov/43262600/)** (PMID: 43262600)
-    *   
-
-*   **[Covalent Ceramide Anchoring Modulates Cholesterol Phase Behavior in Skin Barrier Lipid Assemblies.](https://pubmed.ncbi.nlm.nih.gov/43262599/)** (PMID: 43262599)
+*   **[Real-Time Characterization of Catecholamine Dynamics in Rat Adrenal Tissue Using Fast-Scan Cyclic Voltammetry.](https://pubmed.ncbi.nlm.nih.gov/43265500/)** (PMID: 43265500)
     *   **摘要总结（4–6句）**
-    *   该研究关注富胆固醇脂质组装体如何在维持有序结构的同时容纳高浓度胆固醇，以及界面机制如何调控其相行为。研究利用化学定义的角质细胞脂质包膜（CLE）模拟界面，
+    *   1. 肾上腺髓质是循环儿茶酚胺的主要来源，既维持基础分泌，又在急性应激时增强分泌以驱动“战斗或逃跑”反应。
+    *   2. 既往研究多采用解离的嗜铬细胞，虽利于解析单个胞吐事件，但脱离了肾上腺组织的生理结构。
+    *   3. 本研究在大鼠急性肾上腺切片（含髓质）中应用快速扫描循环伏安法（FSCV），以亚秒级时间分辨率解析连续及诱发儿茶酚胺释放动态，并系统考察刺激脉宽、串时长和频率的影响。
+    *   4
 
-*   **[Hyperpolarized 1 3C-Pyruvate Reveals Enhanced Metabolic Activity in Acid-Adapted Pancreatic Tumors in Vivo.](https://pubmed.ncbi.nlm.nih.gov/43262595/)** (PMID: 43262595)
-    *   
+*   **[Monitoring sphingomyelin biosynthesis at nanoscale resolution by expansion microscopy.](https://pubmed.ncbi.nlm.nih.gov/43265488/)** (PMID: 43265488)
+    *   **简明中文总结（4–6句
 
-*   **[Exosomal circA2ML1 Suppresses ESCC Progression by Decreasing IGF2BP3-Stabilized AKT1 mRNA and Promoting TRIM25-Mediated IGF2BP3 Degradation.](https://pubmed.ncbi.nlm.nih.gov/43262594/)** (PMID: 43262594)
-    *   **中文总结（5句）**
-    *   1. 该研究首次发现circA2ML1在食管鳞癌（ESCC）组织和血浆外泌体中显著下调，其低表达与患者不良预后相关，提示其可能作为潜在生物标志物。
-    *   2. 功能上，circA2ML1可在体内外抑制ESCC进展，并减弱M2样肿瘤相关巨噬细胞极化，其作用依赖于对IGF2BP3/AKT1调控通路的失稳。
-    *   3. 机制上，circA2ML1通过其80–160 nt区域竞争性结合IGF2BP3的KH3-4结构域以置换AKT1 mRNA，同时作为分子支架招募E3泛素连接酶TRIM25，促进IGF2BP3的K48连接多泛素化及蛋白酶体降解，协同降低AKT1 mRNA稳定性并削弱下游致癌信号。
-    *   4. 研究进一步构建了PLPC纳米载体系统，共递
-
-*   **[Crinis Carbonisatus-Derived Carbon Dots Promote Hematopoietic Recovery in Cyclophosphamide and N-Acetylphenylhydrazine-Induced Anemia.](https://pubmed.ncbi.nlm.nih.gov/43262591/)** (PMID: 43262591)
-    *   **简明总结：**
-    *   该研究从血余炭（Crinis Carbonisatus）制备了约2.6 nm的超小碳点（CrCi-CDs），具有良好的水分散性和内在抗氧化活性。体外实验显示，CrCi-CDs可促进K562细胞红系分化（CD235a/CD71上调、血红蛋白积累），并抑制巨噬细胞TNF-α、IL-1β和IL-6等促炎因子。在环
-
-*   **[Echinacoside Mitigates Radiation-Induced Brain Injury by Suppressing MAPK/Th17-Driven Neuroinflammation and Preserving Blood-Brain Barrier Integrity.](https://pubmed.ncbi.nlm.nih.gov/43262589/)** (PMID: 43262589)
+*   **[A unifying mechanism for synaptic amyloid β toxicity: β Adrenergic potentiation of the Ca2+ channel CaV1.2 by amyloid β.](https://pubmed.ncbi.nlm.nih.gov/43265485/)** (PMID: 43265485)
     *   **简明总结（4–6句）**
-    *   该研究针对颅脑放疗或辐射暴露所致辐射性脑损伤（RBI）缺乏有效治疗的问题，评估了中药小分子松果菊苷（ECH）的神经保护作用。体外多种脑细胞模型显示，ECH可减轻辐射诱导的氧化应激、DNA损伤、凋亡及炎症激活；全脑照射小鼠中，全身给予ECH可改善认知、情感和运动功能，减轻皮层/海马病理及胶质细胞异常激活，并恢复神经发生、增强紧密连接蛋白以稳定血脑屏障。人血脑屏障芯片模型显示ECH具有良好通透性。组学分析提示辐射广泛激活免疫/细胞因子程序并抑制神经元/突触特征，而ECH可逆转这些改变，突出表现为抑制STAT3/RORγt相关Th17分化和MAP
-
-*   **[Bacteriophages for treating drug resistant gram-positive infections in humans: a patent review.](https://pubmed.ncbi.nlm.nih.gov/43262583/)** (PMID: 43262583)
-    *   **中文总结（4–6句）**
-    *   该综述系统梳理了2010—2025年针对人类革兰阳性菌感染的噬菌体技术专利景观，检索Espacenet并限定IPC分类A61P31，最终纳入25项专利。专利主要来自中国和韩国，申请人以生物技术公司为主，主要靶标为金黄色葡萄球菌和肠球菌属。专利技术覆盖噬菌体表征、抗生物膜活性、稳定性、药物制剂及不同给药途径。作者认为噬菌体对多重耐药革兰阳性感染具有较大治疗潜力，但临床转化仍受限于生产标准化、质量控制、药敏检测、剂量确定和监管路径等问题。未来方向包括优化制剂、噬菌体鸡尾酒、工程化噬菌体及个性化噬菌体选择；噬菌体更可能作为精准抗菌治疗的补充而非替代抗生素。
+    *   该研究探讨Aβ肽引发阿尔茨海默病（AD）突触毒性的早期机制。作者发现Aβ通过刺激β2肾上腺素受体（β2AR），与L型钙通道CaV1.2形成独特信号复合物并急性增强CaV1.2活性。该过程在数分钟内促使海马培养神经元突触后募集Ca²⁺通透性AMPAR，并损害海马切片的长期增强（LTP）。长期后果是谷氨酸能突触后结构丢失和神经毒性。使用高特异性工具阻断该信号级联可阻止上述全部效应，从而统一了Aβ突触毒性中AMPAR失调和突触可塑性异常等分歧发现。该机制为AD早期突触功能障碍提供了可干预的分子轴，与靶向β2AR–CaV1.2–AMPAR信号通路的药物开发高度相关。
     *   
     *   **创新性总结**
-    *   - 以专利视角聚焦2010—2025年噬菌体抗革兰阳性菌感染技术，识别地域分布、主要申请人、靶标菌及技术类别。
-    *   - 将专利技术归纳为噬菌体表征、抗生物膜、稳定性、制剂和给药途径等转化关键环节。
-    *   
-    *   **药学启示**
-    *   - 制剂开发需重点
+    *   -
 
-*   **[Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa.](https://pubmed.ncbi.nlm.nih.gov/43262576/)** (PMID: 43262576)
+*   **[ALDH2 drives immunotherapy resistance in colorectal cancer by inducing SPP1 secretion to regulate macrophage polarization.](https://pubmed.ncbi.nlm.nih.gov/43265483/)** (PMID: 43265483)
     *   **简明总结（4–6句）**
-    *   该文关注拟除虫菊酯抗性上升背景下，杀虫剂处理蚊帐（ITN）公共卫生效果难以准确评估的问题。作者提出一种新的预测方法，将野生蚊种群中抗性异质性（如遗传变异）纳入模型，并整合新推荐的强度剂量敏感性生物测定数据。模型拟合了非洲各地区分剂量生物测定、布基纳法索
+    *   该研究揭示结直肠癌（CRC）细胞高表达ALDH2可通过分泌型磷蛋白1（SPP1）此前未被认识的核内功能，重编程单核细胞为免疫
 
-*   **[Computational screening of phytochemicals as potential EGFR inhibitors for non-small cell lung cancer: Targeting EGFR exon 19 deletion (del 747-749) and T790M/C797S variants.](https://pubmed.ncbi.nlm.nih.gov/43262573/)** (PMID: 43262573)
+*   **[An interferon-γ pulse induces a mitotically heritable switch to increase transcription probability of innate immune genes.](https://pubmed.ncbi.nlm.nih.gov/43265482/)** (PMID: 43265482)
+    *   **简明总结（4–6句）**
+    *   该研究显示，人细胞经IFN-γ暴露后，部分IFN-γ靶基因会形成可遗传的“记忆”状态，并可通过细胞分裂维持一周以上。作者用单细胞和时间分辨分析GBP1、GBP5，发现这种可遗传的预激活状态可在没有持续转录的情况下维持。IFN-γ预激活后的过度激活主要来自转录起始概率增加，而与初始表达水平无关。尽管预激活基因位于基因组基因簇中，记忆可在局部编码，并能与
+
+*   **[IFN-γ drives ZBP1-dependent death of alveolar macrophages during influenza infection.](https://pubmed.ncbi.nlm.nih.gov/43265471/)** (PMID: 43265471)
     *   
 
-*   **[Feedback Loops and mechanism bundles in schistosomiasis prevention and mass drug administration participation in five districts of Zambia.](https://pubmed.ncbi.nlm.nih.gov/43262571/)** (PMID: 43262571)
-    *   **摘要总结（约5句）**
-    *   该研究在赞比亚5个血吸虫病流行区开展多地区定性研究，访谈/焦点小组覆盖儿童、家长、教师、社区领袖和卫生工作者，并采用主题编码与系统思维映射分析。研究识别出11个相互作用的假设性反馈回路，包括5个增强回路、3个平衡回路和3个侵蚀回路，用以解释影响社区参与血吸虫病预防和
-
-*   **[Pulmonary surfactants as biomimetic components in liposomal drug delivery systems for pulmonary applications: A scoping review protocol.](https://pubmed.ncbi.nlm.nih.gov/43262560/)** (PMID: 43262560)
-    *   **简明中文总结（约5句）**
-    *   该文是一项范围综述方案，关注炎症性和感染性肺病中肺递药受限的问题，以及脂质体因生物相容性和与肺表面活性剂结构相似而作为仿生递药平台的潜力。由于现有文献在制剂策略和治疗情境上较为异质、分散，
-
-*   **[CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning.](https://pubmed.ncbi.nlm.nih.gov/43262545/)** (PMID: 43262545)
+*   **[Individual-level variable selection with false discovery rate control for genetic studies under continuous heterogeneity.](https://pubmed.ncbi.nlm.nih.gov/43265470/)** (PMID: 43265470)
     *   **摘要总结（4–6句）**
-    *   该研究提出 CancerText，一种面向癌症亚型预测的多模态超图增强框架，通过语义表示学习整合 mRNA、miRNA、DNA 甲基化与拷贝数变异等多组学数据。该方法将组学特征编码为上下文化文本序列以建模跨模态依赖，同时构建患者特异性图与超图，分别捕捉成对关系和高阶相关性。超图模块还引入自适应门控机制，动态加权不同模态的贡献。乳腺癌基准实验显示，CancerText 优于所评估的现有先进方法，四分类亚型预测的 Macro F1 相对提升 12.44%，并在多项指标及高度相似亚型的二分类任务中保持稳定。结果表明该方法能更有效捕捉复杂分子异质性，为精准肿瘤学中的可靠癌症亚型划分提供支持。
-    *   
-    *   **创新性总结**
-    *   - 将多组学特征“文本化”为上下文化序列，增强跨模态语义依赖建模。
-    *   - 联合患者特异性图与超图，同时刻画成对关系和高阶分子交互。
-    *   - 引入自适应门控机制，动态调整多模态贡献，提高异质性数据整合能力。
-    *   
-    *   **药学启示**
-    *   - 有助于精准肿瘤学中的患者分层与分子亚型识别
+    *   该研究提出 PFstatistics 框架，用于在连续异质性条件下进行个体水平变量选择，并对每位受试者实施正式的错误发现率（FDR）控制。方法结合 Lasso 惩罚回归、基因型×异质性交互项和 model-X knockoffs，通过个体化阈值输出每个个体的特异变异集合。模拟显示，该框架可在完整祖先连续谱上控制个体 FDR，并恢复祖先同质及祖先依赖的因果信号。将其应用于阿尔茨海默病测序计划中 51,665 名祖先多样个体的全基因组测序数据，可在个体分辨率刻画变异效应从祖先同质到祖先依赖的连续谱。研究重现了已知 APOE 异质性，并解释了欧洲人群训练的 polygenic risk score 在非欧洲人群中表现较差的原因。该框架虽以遗传
 
-*   **[Real-time ultrasound-guided dynamic pressure-controlled lung recruitment in gynecological laparoscopic surgery: A randomized controlled trial protocol.](https://pubmed.ncbi.nlm.nih.gov/43262543/)** (PMID: 43262543)
-    *   该文是一项评估者盲法、双中心随机对照试验方案，旨在验证实时超声引导的动态压力控制肺复张策略能否预防妇科腹腔镜全麻术后肺不张。研究纳入176例患者，按1:1随机分为超声引导阶梯式肺复张组（88例）和常规持续充气对照组（88例）。干预组在插管后5 min及手术结束时，依据12区肺超声监测，从10 cmH2O起以5 cmH2O递增至30 cmH2
+*   **[Heterotypic osteoclast-tumor syncytia contribute to bone metastasis via RANKL-JAK/STAT signaling.](https://pubmed.ncbi.nlm.nih.gov/43265458/)** (PMID: 43265458)
+    *   **简明总结（5句）：**
+    *   1. 骨转移在晚期癌症中致残率高，但RANKL抑制剂疗效有限。
+    *   2. 该研究发现骨溶解性转移灶中存在此前未识别的骨吸收细胞群——异型破骨细胞-肿瘤合胞体（HOTS），由肿瘤细胞与巨噬细胞/破骨前体持续相互作用形成。
+    *   3. HOTS的形成始于一种“trogocrine”机制，即预组装RANKL::RANK复合物经膜转移，最终融合为异型合胞体。
+    *   4. HOTS同时利用破骨生成通路和JAK1/pSTAT3生存通路，可能形成加速骨破坏的自增强循环；RANKL抑制虽阻断HOTS成熟，却留下JAK1依赖的持久祖
 
-*   **[Heterometallic Ln8Mn4 (Ln = DyIII, GdIII) Nanoclusters: HRESI-MS-Elucidated Assembly Mechanism and Bifunctional Bioapplications.](https://pubmed.ncbi.nlm.nih.gov/43262530/)** (PMID: 43262530)
-    *   
+*   **[Alpha cell inflammation during human pancreas aging and type 2 diabetes and its reversal by calorie restriction in mice.](https://pubmed.ncbi.nlm.nih.gov/43265457/)** (PMID: 43265457)
+    *   **简明总结（5句）：**
+    *   衰老通过代谢应激和胰岛炎症导致β细胞身份与功能丧失，从而增加2型糖尿病（T2D）风险。该研究利用SCENIC调控子和多组学分析发现，衰老人类胰岛α细胞呈现协调的炎症表型，以干扰素-γ信号为特征，并增强MHC-I类分子呈递及CD8+ T细胞向胰岛的募集和活化。在T2D中，CD8+ T
 
-*   **[Endogenous glucagon-like peptide-1, intensive insulin therapy, and inflammatory subphenotype in critically ill children: A biomarker ancillary analysis of the HALF-PINT trial.](https://pubmed.ncbi.nlm.nih.gov/43262529/)** (PMID: 43262529)
+*   **[An epitranscriptomic barrier to antigen presentation disrupts coordinated tumor immunity in osteosarcoma.](https://pubmed.ncbi.nlm.nih.gov/43265454/)** (PMID: 43265454)
     *   
 
-*   **[Association between hip disorders and sagittal spinal deformity: A 10-year nationwide cohort study.](https://pubmed.ncbi.nlm.nih.gov/43262522/)** (PMID: 43262522)
+*   **[Crystallinity-controlled nanocapsules enable sustained delivery of bioactive volatile compounds for plant defense.](https://pubmed.ncbi.nlm.nih.gov/43265452/)** (PMID: 43265452)
+    *   该研究
+
+*   **[Myeloid Gi signaling acts as a weight-independent immunometabolic switch controlling systemic insulin sensitivity.](https://pubmed.ncbi.nlm.nih.gov/43265448/)** (PMID: 43265448)
     *   **简明中文总结（4–6句）**
-    *   该研究利用韩国国民健康保险服务2002–2013年数据，开展全国性匹配队列研究，纳入29,008例新诊断髋部疾病成人及58,016例按年龄、性别和筛查年份匹配的对照，探讨髋部疾病与后续矢状面脊柱
+    *   该研究指出代谢功能障碍并非总与肥胖相关，并发现髓系免疫细胞的Gi信号是全身葡萄糖稳态此前未被认识的决定因素。通过髓系特异性Gi抑制（百日咳毒素）和Gi偶联DREADD激活模型，作者证明Gi抑制可在普通饮食和高脂饮食下改善糖耐量与胰岛素敏感性，且不依赖体重、体成分和能量消耗。相反，急性Gi激活在瘦小鼠中仅轻度改善葡萄糖处置，却在肥胖状态下显著损害葡萄糖稳态，提示该通路功能具有环境依赖性。机制上，Gi抑制增强巨噬细胞cAMP-CREB信号和IL-6产生，经脂肪组织和骨骼肌中的STAT3/AMPK通路促进胰岛素作用；Gi激活则经Gβ
 
-*   **[Withdrawal after inpatient buprenorphine initiation with versus without recent full-agonist opioid exposure: A retrospective cohort study.](https://pubmed.ncbi.nlm.nih.gov/43262520/)** (PMID: 43262520)
-    *   **简明中文总结**
-    *   该单中心回顾性队列纳入2017—2023年810例住院阿片使用障碍成人，均在无戒断前提条件下以舌下丁丙诺啡≥2 mg起始（中位4 mg），评估首剂前24小时内住院全激动阿片暴露与起始后3天内记录戒断的关系。结果显示
+*   **[Hepatic FBXO21 integrates nutritional and circadian dynamics to control glucose homeostasis.](https://pubmed.ncbi.nlm.nih.gov/43265441/)** (PMID: 43265441)
+    *   **简明中文总结（5句）**
+    *   1. 该研究聚焦肝脏如何整合营养线索调控葡萄糖稳态，发现肝脏泛素化在禁食—进食转换及肥胖状态下发生重塑。
+    *   2. 通过原创发现流程，作者鉴定出FBXO21是受禁食和昼夜节律诱导、但在肥胖肝脏中受抑制的E3泛素连接酶。
+    *   3. FBXO21缺失小鼠可存活，但在糖异生底物挑战后循环葡萄糖升高，肥胖会加重该表型；反之，肝特异性过表达FBXO21可改善肥胖小鼠的血糖稳态，提示其负向调控糖异生能力。
+    *   4. 泛素化组和全蛋白组分析显示FBXO21缺失重塑肝脏泛素化并改变中间代谢相关蛋白
+
+*   **[Reconciling the Absolute Configuration of Karlotoxin-2, a Marine HAB Toxin, via Modern Computational Approaches.](https://pubmed.ncbi.nlm.nih.gov/43265437/)** (PMID: 43265437)
+    *   
+
+*   **[Triphenylphosphine as a Lipophilic Co-Ligand Improves the Pharmacokinetics and Tumor Uptake of [99mTc]Tc-HYNIC-SSSLTVPWY.](https://pubmed.ncbi.nlm.nih.gov/43265436/)** (PMID: 43265436)
+    *   **简明中文总结（4–6句）**
+    *   本研究针对HER2靶向肽SSSLTVPWY（LY）血液清除快、肿瘤滞留有限的问题，将三苯基膦（PPh3）作为亲
+
+*   **[Linezolid-Induced Black Hairy Tongue During Treatment of Intestinal Tuberculosis: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43265432/)** (PMID: 43265432)
+    *   **中文总结：**
+    *   本文报告一例33岁男性肠结核患者在调整为含利奈唑胺方案后2周出现黑毛舌（BHT），表现为舌背黑色变，无疼痛或味觉异常；停用利奈唑胺并加强口腔卫生后3周内完全消退，Naranjo算法提示利奈唑胺为很可能致病药物。作者指出，利奈唑胺诱发的BHT虽罕见且良性自限，但可因卫生相关污名带来心理社会影响。关键发现是：对于急性舌变色患者应考虑到利奈唑胺这一罕见不良反应，停药通常可缓解，但可能干扰基础疾病治疗，需结合患者偏好与临床情境权衡管理。该病例与药物科学的相关性在于提示临床药师和医师在含利奈唑胺方案中应监测口腔不良反应，并掌握因果关系评估与停药决策。
+    *   
+    *   **创新性总结：**
+    *   以肠结核患者使用利奈唑胺后发生BHT的罕见病例，结合Naranjo算法进行药物因果评价，并强调在抗结核治疗中需平衡不良反应处理与基础病管理。
+    *   
+    *   **药学启示：**
+    *   1. 利奈唑胺治疗期间应关注舌部色素改变，尤其是急性出现的黑毛舌。
+    *   2. 怀疑药物相关BHT时，应及时评估因果关系，停药并加强口腔卫生多可自愈。
+    *   3. 停药决策需综合基础感染控制需求与患者心理社会影响，必要时个体化调整方案。
+
+*   **[Proximity Directs Microbial Transglutaminase Site Selectivity in Native Antibody Modification.](https://pubmed.ncbi.nlm.nih.gov/43265381/)** (PMID: 43265381)
+    *   **简明总结（4-6句）**
+    *   定点蛋白修饰可在减少蛋白质结构与活性扰动的同时引入多种功能。作者此前利用EzMTG-pG(Fab)融合蛋白选择性修饰天然IgG1抗体曲妥珠单抗的Lys
+
+*   **[Living with risk: Uncertainty, safety, and shared decision-making in allergy practice.](https://pubmed.ncbi.nlm.nih.gov/43265375/)** (PMID: 43265375)
+    *   
+
+*   **[Benchmarking Docking Protocols for GPCR Allosteric Modulators.](https://pubmed.ncbi.nlm.nih.gov/43265340/)** (PMID: 43265340)
+    *   
+
+*   **[Characteristics of Inhaled Nitric Oxide Discontinuation Failure in Adult Cardiovascular Critical Care: A Retrospective Exploratory Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43265339/)** (PMID: 43265339)
+    *   **简明总结（4–6句）：**
+    *   该单中心回顾性探索性队列纳入126例心血管重症监护中接受吸入一氧化氮（iNO）>12小时且至少尝试撤药1次的成人患者（中位年龄72岁，78%为心脏术后）。iNO撤药失败率为24.6%（31/126；95%CI 17.9–32.8%），且发生很早，中位时间为首次撤药后82分钟（IQR 42–126分钟），几乎所有事件均发生在数小时内。失败原因主要为氧合恶化（28/31，90
+
+*   **[Population impact and opportunity costs of introducing a finite-course functional cure for chronic hepatitis B: a global dynamic modelling study.](https://pubmed.ncbi.nlm.nih.gov/43265147/)** (PMID: 43265147)
+    *   
+
+*   **[Carfilzomib resistance is mediated by alterations in apoptosis, proteasome activity, and autophagy in multiple myeloma.](https://pubmed.ncbi.nlm.nih.gov/43265121/)** (PMID: 43265121)
+    *   **简明中文总结（5句）**
+    *   该研究针对多发性骨髓瘤（MM）卡非佐米耐药问题，开展全基因组CRISPR-Cas9敲除筛选，鉴定出PSME1、RPS6KB1和UBE4A缺失可导致MM细胞对卡非佐米耐药。单基因敲除验证显示，这些基因缺失引起对蛋白酶体抑制剂（PI）的类药物特异性交叉耐药，并减少卡非佐米诱导的细胞凋亡。机制上，PSME1和UBE4A缺失增强蛋白酶体活性，而RPS6KB1和UBE4A缺失增强自噬，提示不同生物学通路共同促进耐药表型。整合Co
 
 
 <!-- DAILY_PAPERS_END -->
